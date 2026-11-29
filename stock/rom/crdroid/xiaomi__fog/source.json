@@ -1,0 +1,57 @@
+{
+  "branch": "17.0",
+  "clone_url": "https://github.com/crdroidandroid/android_device_xiaomi_fog.git",
+  "codename": "fog",
+  "commit": "f07110503b7d4e5082d48673252ee76e85b5d141",
+  "file_count": 8,
+  "files": [
+    {
+      "path": "Android.bp",
+      "sha256": "0f6b2f7b80a5566badd4845afd9acad80766be0d9587cbb1b27f9738d9a7803f",
+      "size": 801
+    },
+    {
+      "path": "AndroidProducts.mk",
+      "sha256": "5b5276f0e28b74beab1acefdd43253b4fbc9e438eb9f312eb207a6e5f73d1d33",
+      "size": 143
+    },
+    {
+      "path": "BoardConfig.mk",
+      "sha256": "0cab7d7c7ccb7b01b79020c64f2c7c77e0622ed82437eddde897cb6806ff7710",
+      "size": 6932
+    },
+    {
+      "path": "device.mk",
+      "sha256": "fe25229729746d99c8c8b24d012be811560a66f488e89131b1cf9e2041779d8d",
+      "size": 21730
+    },
+    {
+      "path": "extract-files.py",
+      "sha256": "360ed96895ba7c1024d1fb4e8c697885671dc5d55f078f0798ee9f7cdbdbbb13",
+      "size": 2536
+    },
+    {
+      "path": "proprietary-files.txt",
+      "sha256": "71169801a721c0b920ff83c0c9f68fa5ddeffbf3085f5f4a9724b16e7a3949a8",
+      "size": 52680
+    },
+    {
+      "path": "sepolicy/vendor/mi_thermald.te",
+      "sha256": "ef1fbdd7b8479e6a74ba6c95c02e3564e60df80646e2e4fc91e79b7d08702671",
+      "size": 1673
+    },
+    {
+      "path": "sepolicy/vendor/thermal-engine.te",
+      "sha256": "ac75929faacf03e895491c5e31bdd62151df985a73e8895d5bba9cc94138cc8a",
+      "size": 273
+    }
+  ],
+  "kind": "device",
+  "repo": "android_device_xiaomi_fog",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [],
+  "skipped_large": [],
+  "source_id": "crdroid",
+  "upstream_pushed_at": "2026-11-26T18:15:30Z",
+  "vendor": "xiaomi"
+}

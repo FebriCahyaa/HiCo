@@ -1,0 +1,62 @@
+{
+  "branch": "lineage-24.0",
+  "clone_url": "https://github.com/LineageOS/android_device_amazon_tungsten.git",
+  "codename": "tungsten",
+  "commit": "9396b4d772b451a7d11cf2ad5f808e2dc50e6870",
+  "file_count": 9,
+  "files": [
+    {
+      "path": "Android.bp",
+      "sha256": "7b2e3367c2497b086ff890f59946e6df59ce635c144e755d9c55c590742bece7",
+      "size": 115
+    },
+    {
+      "path": "AndroidProducts.mk",
+      "sha256": "d22e18415c78983264ef912f1a8094c7bffe5091a71e5f73bd20c17547ca9e14",
+      "size": 151
+    },
+    {
+      "path": "BoardConfig.mk",
+      "sha256": "1321d1a679ad0517743c4d25698a14c44bdb177f85d6123187717d2d8a2e4099",
+      "size": 876
+    },
+    {
+      "path": "configs/thermal_info_config.json",
+      "sha256": "111de60d34907b3269350f82550b943c6f707beba5322e996a1ad25848dc1da8",
+      "size": 1898
+    },
+    {
+      "path": "device.mk",
+      "sha256": "1cebf15205f1208c03461032fe74ddfc3a45edc5f89bb7283f09566631b8fb60",
+      "size": 1091
+    },
+    {
+      "path": "extract-files.py",
+      "sha256": "9079649b5e8295550c4e0e5b11e0f245907e05ab3b9db67a1f4b56966ec0dc21",
+      "size": 3119
+    },
+    {
+      "path": "lineage.dependencies",
+      "sha256": "36b1240a705adf92b61622d4d6debdc74a50d3f6c2fa1bdf83b279d6783d286e",
+      "size": 118
+    },
+    {
+      "path": "proprietary-files.txt",
+      "sha256": "55117af4eec876689c9b4b2592c92880aea07eb66cd278e666cbb7185c46c245",
+      "size": 18719
+    },
+    {
+      "path": "vendor.prop",
+      "sha256": "0bb770184ee9041694bfeae0d4b4d97c298861d72ce4ca44b347a55bfa106576",
+      "size": 117
+    }
+  ],
+  "kind": "device",
+  "repo": "android_device_amazon_tungsten",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [],
+  "skipped_large": [],
+  "source_id": "lineageos",
+  "upstream_pushed_at": "2026-11-25T22:36:10Z",
+  "vendor": "amazon"
+}

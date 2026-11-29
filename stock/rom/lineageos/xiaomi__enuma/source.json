@@ -1,0 +1,57 @@
+{
+  "branch": "lineage-24.0",
+  "clone_url": "https://github.com/LineageOS/android_device_xiaomi_enuma.git",
+  "codename": "enuma",
+  "commit": "10c856f6e85bc6a26e9497efc5b05435e0c8f793",
+  "file_count": 8,
+  "files": [
+    {
+      "path": "Android.bp",
+      "sha256": "7b2e3367c2497b086ff890f59946e6df59ce635c144e755d9c55c590742bece7",
+      "size": 115
+    },
+    {
+      "path": "AndroidProducts.mk",
+      "sha256": "444ffdd077f46d2211c71a487053165468178e8a836395767c761b5d32ca56a9",
+      "size": 148
+    },
+    {
+      "path": "BoardConfig.mk",
+      "sha256": "252adaf651be731aa17234b8b45ebd1afba47a6f7b527f7b229e36cbe8a9a1b2",
+      "size": 1097
+    },
+    {
+      "path": "device.mk",
+      "sha256": "da197422c09802bf46163de5bff5fef16d45e6b7f1ecb911d711901770de87f0",
+      "size": 2024
+    },
+    {
+      "path": "extract-files.py",
+      "sha256": "c38e5f5f4a6492c1b6854519c3609982759f60e18767811a8129111c23c6c4fe",
+      "size": 2432
+    },
+    {
+      "path": "lineage.dependencies",
+      "sha256": "1e1e67873fff1c797e81fbf56fde23cb32f01ccfb149c340c6265d7e5907b36c",
+      "size": 118
+    },
+    {
+      "path": "proprietary-files.txt",
+      "sha256": "4082c3d097e8efaa04db3ecb0588f9566699516c042c016cdb7a94f46308bcd2",
+      "size": 25700
+    },
+    {
+      "path": "vendor.prop",
+      "sha256": "f491ae99d104d9febffa41233113c45bb9248ce6ecafa7934632304708ba0de4",
+      "size": 2589
+    }
+  ],
+  "kind": "device",
+  "repo": "android_device_xiaomi_enuma",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [],
+  "skipped_large": [],
+  "source_id": "lineageos",
+  "upstream_pushed_at": "2026-11-29T02:17:17Z",
+  "vendor": "xiaomi"
+}

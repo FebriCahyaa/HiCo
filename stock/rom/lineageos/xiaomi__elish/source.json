@@ -1,0 +1,57 @@
+{
+  "branch": "lineage-24.0",
+  "clone_url": "https://github.com/LineageOS/android_device_xiaomi_elish.git",
+  "codename": "elish",
+  "commit": "43af1a03dda4dfe3bc3b1157ba5a9c16efb5344f",
+  "file_count": 8,
+  "files": [
+    {
+      "path": "Android.bp",
+      "sha256": "7b2e3367c2497b086ff890f59946e6df59ce635c144e755d9c55c590742bece7",
+      "size": 115
+    },
+    {
+      "path": "AndroidProducts.mk",
+      "sha256": "d6d724d31e37664ea9c164675eff36389f38f69d2f6592f3a5e383c89a328537",
+      "size": 148
+    },
+    {
+      "path": "BoardConfig.mk",
+      "sha256": "08fe17940a4cefc794f3961d0a85d6f0f04d4ba40cbee5ae864fd260bee7d51e",
+      "size": 1097
+    },
+    {
+      "path": "device.mk",
+      "sha256": "1aa21e3f6353f7519246f47931f2007d99b7374fc386cb306b11f8b787438aad",
+      "size": 2029
+    },
+    {
+      "path": "extract-files.py",
+      "sha256": "7863b5efb5e557bd7ea0b3504ec376b3336b598e35a738cc8f94e6ddda36c25e",
+      "size": 2432
+    },
+    {
+      "path": "lineage.dependencies",
+      "sha256": "1e1e67873fff1c797e81fbf56fde23cb32f01ccfb149c340c6265d7e5907b36c",
+      "size": 118
+    },
+    {
+      "path": "proprietary-files.txt",
+      "sha256": "3b9c42c3ad48d4e1b396ddbe592fbd258f8b6df83c7da359c5a295b37845f971",
+      "size": 25746
+    },
+    {
+      "path": "vendor.prop",
+      "sha256": "4bbe2595b416914154a95c8e3bf031f3de49aac3491fd83265aeeddf30aec3d7",
+      "size": 2589
+    }
+  ],
+  "kind": "device",
+  "repo": "android_device_xiaomi_elish",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [],
+  "skipped_large": [],
+  "source_id": "lineageos",
+  "upstream_pushed_at": "2026-11-28T17:32:19Z",
+  "vendor": "xiaomi"
+}

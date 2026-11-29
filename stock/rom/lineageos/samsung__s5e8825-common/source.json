@@ -1,0 +1,42 @@
+{
+  "branch": "lineage-24.0",
+  "clone_url": "https://github.com/LineageOS/android_device_samsung_s5e8825-common.git",
+  "codename": "s5e8825-common",
+  "commit": "0ef224b19d4c631e5404e738d3c4d08842a9f7d1",
+  "file_count": 5,
+  "files": [
+    {
+      "path": "Android.bp",
+      "sha256": "39c819fa65e1b4d92265ab8fd24c8e8125a10c3538bd72f4c006d2bdaff70efe",
+      "size": 163
+    },
+    {
+      "path": "BoardConfigCommon.mk",
+      "sha256": "31dc12756c052d65d449c515d4552b314594d5389902d49664b8e4049c0370d3",
+      "size": 3844
+    },
+    {
+      "path": "extract-files.py",
+      "sha256": "e3162de76a659dce852979981ec1ce40faceafefa9363391f50af995e84e2d4b",
+      "size": 4436
+    },
+    {
+      "path": "lineage.dependencies",
+      "sha256": "5295df3f1364b020d8b99292694056be3244bb41fc53177dacdaf165adbf7dd7",
+      "size": 1676
+    },
+    {
+      "path": "proprietary-files.txt",
+      "sha256": "81870b47850c0ac6b1429ab21a80db0c065d692d75efeab78a6f7c1bff0adc0e",
+      "size": 5517
+    }
+  ],
+  "kind": "common",
+  "repo": "android_device_samsung_s5e8825-common",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [],
+  "skipped_large": [],
+  "source_id": "lineageos",
+  "upstream_pushed_at": "2026-11-28T20:11:51Z",
+  "vendor": "samsung"
+}
