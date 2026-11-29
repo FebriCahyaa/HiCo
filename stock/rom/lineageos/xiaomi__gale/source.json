@@ -1,0 +1,77 @@
+{
+  "branch": "lineage-24.0",
+  "clone_url": "https://github.com/LineageOS/android_device_xiaomi_gale.git",
+  "codename": "gale",
+  "commit": "2473f44b293ac25570a54fcdc742caa176184e67",
+  "file_count": 12,
+  "files": [
+    {
+      "path": "Android.bp",
+      "sha256": "a774d75ade99ccd2460e4e369c7ad13210cf6b2a7b4c9f8670430e0655a90fa4",
+      "size": 108
+    },
+    {
+      "path": "AndroidProducts.mk",
+      "sha256": "171e4c441479e38b427d9254ea990ea231684634e8f78ec1188be503b58e2373",
+      "size": 139
+    },
+    {
+      "path": "BoardConfig.mk",
+      "sha256": "eb5cf31a7344d52d6fc319764af6a3f4ed844b37590120df683f73f03eab9d78",
+      "size": 7989
+    },
+    {
+      "path": "configs/thermal_info_config.json",
+      "sha256": "cc709d2c2931e9cf4edf90d786ab335dfed8ab42f85f7ce555709f8ba79e1424",
+      "size": 1962
+    },
+    {
+      "path": "device.mk",
+      "sha256": "09a7d304edfb266e504bcaa062aa666336581182f1723dfabdac1653165ab60e",
+      "size": 15692
+    },
+    {
+      "path": "extract-files.py",
+      "sha256": "4f2a805d7b690c36783ce35a4a6d36f6d31f47fdef35fa1704752f9380c28961",
+      "size": 6496
+    },
+    {
+      "path": "init/init.mt6768.thermal.rc",
+      "sha256": "14922e7573aa0b450282dacbcfebeffde6dd32019692ff7e0d04acfba20dfd51",
+      "size": 581
+    },
+    {
+      "path": "lineage.dependencies",
+      "sha256": "657c4db9ab9092ef5eed213bb416c66b84979599ba4b1445f714533705c02338",
+      "size": 421
+    },
+    {
+      "path": "proprietary-files.txt",
+      "sha256": "5c23cc006f586fae9b2d7e18410a995306404daf6fe79ce4e4b8319d0194baac",
+      "size": 62922
+    },
+    {
+      "path": "sepolicy/vendor/vendor_mi_thermald.te",
+      "sha256": "c685fb42fbd73c64e79fa910d0a4442cf7c2b0d52cd208ed8a97431e1ee02043",
+      "size": 948
+    },
+    {
+      "path": "system.prop",
+      "sha256": "53aa5873952e5c9b05ef5a0254cdf1820a7154bc337f61b0ea7151da31df6750",
+      "size": 91
+    },
+    {
+      "path": "vendor.prop",
+      "sha256": "4b59b858fcb5c21c8e25cb353e2b558ccbd08bc4f678c3bd35ac39c5f679802a",
+      "size": 12428
+    }
+  ],
+  "kind": "device",
+  "repo": "android_device_xiaomi_gale",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [],
+  "skipped_large": [],
+  "source_id": "lineageos",
+  "upstream_pushed_at": "2026-11-26T22:05:06Z",
+  "vendor": "xiaomi"
+}

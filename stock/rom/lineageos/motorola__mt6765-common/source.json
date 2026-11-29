@@ -1,0 +1,57 @@
+{
+  "branch": "lineage-24.0",
+  "clone_url": "https://github.com/LineageOS/android_device_motorola_mt6765-common.git",
+  "codename": "mt6765-common",
+  "commit": "72535a4451fd82a0a1d0706ddd580546e4a86ada",
+  "file_count": 8,
+  "files": [
+    {
+      "path": "Android.bp",
+      "sha256": "1559c66cb3df79360b3aedca8afc774edf86e97a034f0a2bc4e1e1fa5493239e",
+      "size": 166
+    },
+    {
+      "path": "BoardConfigCommon.mk",
+      "sha256": "cd98b25c5073080fb3b45f6f5b7367a40d65d66d3dfe143d1ca6d788a1648a18",
+      "size": 5092
+    },
+    {
+      "path": "configs/thermal_info_config.json",
+      "sha256": "49d1135c078c5e7dd9f52e64768f9bb786e61b124d1f7e3cf91c795d4c86948a",
+      "size": 9603
+    },
+    {
+      "path": "extract-files.py",
+      "sha256": "bff828e1a40acf440a33b292a8289056cd96cffa31f4e50b3ea638c2430072ea",
+      "size": 8193
+    },
+    {
+      "path": "lineage.dependencies",
+      "sha256": "aa42f6f0253e0d99cde65eb38bab4fcd9ee5ccb099aa7371e430dfc797c9e984",
+      "size": 417
+    },
+    {
+      "path": "proprietary-files.txt",
+      "sha256": "b7c1c4c44077df72a74ed2ffb531806a73fd38671ffc082d429b59ea2bbea255",
+      "size": 29571
+    },
+    {
+      "path": "system.prop",
+      "sha256": "e84df33e18acdd24b3b881b7cba59510c12b8671898e21f86861ec27f35a0cf1",
+      "size": 85
+    },
+    {
+      "path": "vendor.prop",
+      "sha256": "c0590a36461478a2b46701af37a7a462cc62196aa83f8cabc99b4832dc4af9a7",
+      "size": 5658
+    }
+  ],
+  "kind": "common",
+  "repo": "android_device_motorola_mt6765-common",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [],
+  "skipped_large": [],
+  "source_id": "lineageos",
+  "upstream_pushed_at": "2026-11-28T18:08:59Z",
+  "vendor": "motorola"
+}

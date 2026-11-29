@@ -1,0 +1,62 @@
+{
+  "branch": "lineage-24.0",
+  "clone_url": "https://github.com/LineageOS/android_device_xiaomi_mt6895-common.git",
+  "codename": "mt6895-common",
+  "commit": "3d3f6bfbcb8d07f1e00b0e50dcb6452f3a333632",
+  "file_count": 9,
+  "files": [
+    {
+      "path": "Android.bp",
+      "sha256": "7b2e3367c2497b086ff890f59946e6df59ce635c144e755d9c55c590742bece7",
+      "size": 115
+    },
+    {
+      "path": "BoardConfigCommon.mk",
+      "sha256": "c5570ba0d767684b59850dc44985201880e156202b66182ac47ac9462583e69b",
+      "size": 7063
+    },
+    {
+      "path": "configs/thermal_info_config.json",
+      "sha256": "463c654d9cfcb79211623098b198a68d89f015f3bbf58957f656bd4845428083",
+      "size": 2936
+    },
+    {
+      "path": "extract-files.py",
+      "sha256": "dbb2f9d18344cb93f8e60927971e205760ca942f9d763d2d428fbaadb3d1a97d",
+      "size": 9332
+    },
+    {
+      "path": "init/init.mi_thermald.rc",
+      "sha256": "8b2afaa8fc87e22cebcb649532b9f3714e3defe342daf72a637b90e8fa3eda52",
+      "size": 245
+    },
+    {
+      "path": "lineage.dependencies",
+      "sha256": "1cecd0772f6258fe4538fda7a31649969c0654d1970d3eaf84e47a932bdebdb2",
+      "size": 409
+    },
+    {
+      "path": "proprietary-files.txt",
+      "sha256": "ffad4f3ec4de03ae3bfdc44c9b8141fc11335606f671f222b538279a7b8c7f9b",
+      "size": 28601
+    },
+    {
+      "path": "sepolicy/vendor/vendor_mi_thermald.te",
+      "sha256": "9a887945da52c04835c5e5903b651d88f1217e177ee6aea7f80ba428b081c77c",
+      "size": 1098
+    },
+    {
+      "path": "vendor.prop",
+      "sha256": "2a5f82e8307230d17a2e8b32446ebf738d9d759f59d1b041a5b948d44de4339b",
+      "size": 7366
+    }
+  ],
+  "kind": "common",
+  "repo": "android_device_xiaomi_mt6895-common",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [],
+  "skipped_large": [],
+  "source_id": "lineageos",
+  "upstream_pushed_at": "2026-11-26T19:02:57Z",
+  "vendor": "xiaomi"
+}

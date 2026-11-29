@@ -1,0 +1,104 @@
+{
+  "branch": "lineage-24.0",
+  "clone_url": "https://github.com/TheMuppets/proprietary_vendor_xiaomi_gale.git",
+  "codename": "gale",
+  "commit": "66b0a9cd1fb2046a3a566e04748f3d643f773ae0",
+  "file_count": 17,
+  "files": [
+    {
+      "path": "proprietary/vendor/etc/thermal-camera.conf",
+      "sha256": "cd0812f6602ddd7d869e250218caa4129503ead3d3f48bf7968ed25c36c85a0a",
+      "size": 1984
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-chg-only.conf",
+      "sha256": "262e87084a3a04738e195027ab7bd06c8bc561662ac54e82048474b825670453",
+      "size": 1224
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-class0.conf",
+      "sha256": "cfa79e8533621bab5a86b933d64ca949fac4973f79bafe23fce8d2677342d9a9",
+      "size": 1904
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-hp-mgame.conf",
+      "sha256": "d801710b0238dcc1bdb03768c0a678b8c13e2e89b56414d18fb4106d54fc85af",
+      "size": 1856
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-hp-normal.conf",
+      "sha256": "e4ff6456afaa8ba16c83c9744daa51f72918e57089c9de4b1bda6f1bbb4d9f80",
+      "size": 1920
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-huanji.conf",
+      "sha256": "ea05f8ef08e90f8d651f1d82260deee967ddc8ac35953f9f04d251d80fe37330",
+      "size": 1840
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-map.conf",
+      "sha256": "c7eda28114ee4d3c7c3858c3d4269a45640e32fa6bcc2bea52b8bc48c070357f",
+      "size": 528
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-mgame.conf",
+      "sha256": "e34c79c595347fd88304e5f221c364fbc8fdcdd5d925fe1a10552252c3a69a75",
+      "size": 1840
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-navigation.conf",
+      "sha256": "61f7516c6eee532203f06d37a0663696d6cd6fdae6558f1ecee3731f3741eca6",
+      "size": 1776
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-nolimits.conf",
+      "sha256": "5a1dca81fcc15f8aec7b37e32ca12e1dfb413a51a04e8f9c885a3e9da53686f6",
+      "size": 1168
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-normal.conf",
+      "sha256": "785a370950adb98ace7bc25b0ed58d223a40c6e62fd2121c87320bb6dde99789",
+      "size": 2112
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-phone.conf",
+      "sha256": "045d2e26aefe063be1740693ce87fd30f29564514b11b2f49b6b75cf6afa4867",
+      "size": 1904
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-tgame.conf",
+      "sha256": "7bc9c7301c0a3f3334b33e8f1ee8364a26a66e8672b0fd04dd3b95f23fdbb609",
+      "size": 1840
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-video.conf",
+      "sha256": "1105394e1b73f2eba3da13472789eff7e0fec271a61241c190357b4b4e774010",
+      "size": 1888
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-videochat.conf",
+      "sha256": "45f205c65bcd4b0a131bc02ea44c7205b1f6f90b7db547fd72dca0367ab05c31",
+      "size": 2000
+    },
+    {
+      "path": "proprietary/vendor/etc/thermalbreakboostconfig.xml",
+      "sha256": "3f2f1ff0246bbec8d994fa2c17531cbf7b20ebb39a84e18d5450b5332ff5c407",
+      "size": 2901
+    },
+    {
+      "path": "proprietary/vendor/etc/thermald-devices.conf",
+      "sha256": "dfc8a84863177db4fb5b919a1cd097d1486fd44c360cf0baabb5451026d83b70",
+      "size": 813
+    }
+  ],
+  "kind": "device",
+  "repo": "proprietary_vendor_xiaomi_gale",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [
+    "gale"
+  ],
+  "skipped_large": [],
+  "source_id": "themuppets",
+  "upstream_pushed_at": null,
+  "vendor": "xiaomi"
+}

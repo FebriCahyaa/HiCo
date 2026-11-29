@@ -1,0 +1,84 @@
+{
+  "branch": "lineage-24.0",
+  "clone_url": "https://github.com/TheMuppets/proprietary_vendor_xiaomi_enuma.git",
+  "codename": "enuma",
+  "commit": "77d40cec75fe00c7a8df9edc965c65d7d3baa15d",
+  "file_count": 13,
+  "files": [
+    {
+      "path": "proprietary/vendor/etc/thermal-4k.conf",
+      "sha256": "25690faf4432dc6781385e6165e715c1ac1f33b38c4432653aedfe3086f5cf3d",
+      "size": 2064
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-camera.conf",
+      "sha256": "898bd0746147b9bff83aa918b37bb49a4a13ad556b21d48d63a526d99ba59fea",
+      "size": 2112
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-chg-only.conf",
+      "sha256": "0fec79a3015a4766f5888118b1b1d784719c5818fd330e0c94a325c3aa7ff04e",
+      "size": 974
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-class0.conf",
+      "sha256": "fde4f859851ea8d33bf98d51e73dd56bf69e61918c56d1a2d50ed3619c917abf",
+      "size": 2128
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-engine.conf",
+      "sha256": "c32b39af7a19759a7db7f8b2d92d069a0534848aa7a195ca2cec24aa6c317cb3",
+      "size": 84
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-map.conf",
+      "sha256": "0e0744e6bcbf80291957681de68f0deb0089361f8f19d66ca958c0dce6573c1a",
+      "size": 960
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-mgame.conf",
+      "sha256": "77279d4221f2621d8e270feb71bc4ffc017ff6384980aa68850027e14d69b5fa",
+      "size": 1536
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-navigation.conf",
+      "sha256": "a3718e2e89ed24182524c8e1f0cf4f062becc1ea35ca417b999ef473d3467f66",
+      "size": 2048
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-nolimits.conf",
+      "sha256": "9344805ce84912e173f7af4bce79c40146f9823493d99c0697cde3d342b2f822",
+      "size": 832
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-normal.conf",
+      "sha256": "126d01ba6ba3560fb376e1ba516862ffbde772054bb1552b40a646492efa7f6b",
+      "size": 2640
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-tgame.conf",
+      "sha256": "a698dbcfb7d9a0e8a92aa5822833de14f9b408b8d44a7ee6b59f4446c31c2812",
+      "size": 1488
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-video.conf",
+      "sha256": "70f08b803df98effa4fe29b434561acd6f6ab47f869727f267205c683cdad08a",
+      "size": 2112
+    },
+    {
+      "path": "proprietary/vendor/etc/thermald-devices.conf",
+      "sha256": "e6e3777a45e586770f3d2966da207f64180e5b3aad36b97e8beacbf47353473f",
+      "size": 1049
+    }
+  ],
+  "kind": "device",
+  "repo": "proprietary_vendor_xiaomi_enuma",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [
+    "enuma"
+  ],
+  "skipped_large": [],
+  "source_id": "themuppets",
+  "upstream_pushed_at": null,
+  "vendor": "xiaomi"
+}
