@@ -1,0 +1,52 @@
+{
+  "branch": "lineage-24.0",
+  "clone_url": "https://github.com/LineageOS/android_device_amazon_mt8169-common.git",
+  "codename": "mt8169-common",
+  "commit": "bde4fd5a030a187a0e95a3d8016726648be5957e",
+  "file_count": 7,
+  "files": [
+    {
+      "path": "Android.bp",
+      "sha256": "7b2e3367c2497b086ff890f59946e6df59ce635c144e755d9c55c590742bece7",
+      "size": 115
+    },
+    {
+      "path": "BoardConfigCommon.mk",
+      "sha256": "b9aa72a46bafb713216e53594cc2da8838ddc9aaad4619ec80d397010f5c2730",
+      "size": 5134
+    },
+    {
+      "path": "extract-files.py",
+      "sha256": "3f160694b6d591c73e71691969b6fe237e1b12f46d948419d66fa74d0e7c5d50",
+      "size": 4362
+    },
+    {
+      "path": "lineage.dependencies",
+      "sha256": "f85a33b1dfbfd3a3f68cbadf9870e72028691a6d38d55f48ffd27df5d17958cb",
+      "size": 409
+    },
+    {
+      "path": "proprietary-files.txt",
+      "sha256": "3aa147381b5882b0b8ae2bfdaf0c3b609ca488e53941498fe9c8d169dee0048e",
+      "size": 30840
+    },
+    {
+      "path": "sepolicy/vendor/hal_thermal_default.te",
+      "sha256": "6006519b4069f922daa996e46b7e39ecba5ee5ab3b0875914cb079cea161cdf6",
+      "size": 32
+    },
+    {
+      "path": "vendor.prop",
+      "sha256": "01062f60dd21d8b7b722280bf41afb31f036b1926763450afa0ef08d5004d81f",
+      "size": 2090
+    }
+  ],
+  "kind": "common",
+  "repo": "android_device_amazon_mt8169-common",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [],
+  "skipped_large": [],
+  "source_id": "lineageos",
+  "upstream_pushed_at": "2026-12-01T15:34:50Z",
+  "vendor": "amazon"
+}

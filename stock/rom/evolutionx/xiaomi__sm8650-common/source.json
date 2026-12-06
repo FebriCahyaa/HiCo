@@ -1,0 +1,42 @@
+{
+  "branch": "cnb",
+  "clone_url": "https://github.com/Evolution-X-Devices/device_xiaomi_sm8650-common.git",
+  "codename": "sm8650-common",
+  "commit": "a92e51483be220f484f97f34212e3f40e4dc285f",
+  "file_count": 5,
+  "files": [
+    {
+      "path": "Android.bp",
+      "sha256": "825485e783be86c1bbd1af2ee37cd05a5d61ed5c2474ba68caf1f096a294b2a0",
+      "size": 1111
+    },
+    {
+      "path": "BoardConfigCommon.mk",
+      "sha256": "256bd138002e694831fbb3445d74c0d0e2f7c2d36a5fb4b9e248203138683562",
+      "size": 7132
+    },
+    {
+      "path": "extract-files.py",
+      "sha256": "0d0eab95547ee664bbef198d936c3804b364a032f774d21a47791d6e7262ad43",
+      "size": 5825
+    },
+    {
+      "path": "proprietary-files.txt",
+      "sha256": "d0ff89fb24fdecad4ea64a032e453ed3923da97d43719467c3567b0124f46e4e",
+      "size": 66647
+    },
+    {
+      "path": "sepolicy/vendor/mi_thermald.te",
+      "sha256": "14f24bc42fb6f3044b4777cb12ede05bc98bb1aa5e9c2234671d016c17a01358",
+      "size": 1829
+    }
+  ],
+  "kind": "common",
+  "repo": "device_xiaomi_sm8650-common",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [],
+  "skipped_large": [],
+  "source_id": "evolutionx",
+  "upstream_pushed_at": "2026-12-05T11:47:48Z",
+  "vendor": "xiaomi"
+}

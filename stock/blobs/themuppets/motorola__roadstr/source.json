@@ -1,0 +1,69 @@
+{
+  "branch": "lineage-24.0",
+  "clone_url": "https://github.com/TheMuppets/proprietary_vendor_motorola_roadstr.git",
+  "codename": "roadstr",
+  "commit": "b2529c4df9f1ced2333cc01570a11feb12c4f8f2",
+  "file_count": 10,
+  "files": [
+    {
+      "path": "proprietary/vendor/etc/thermal-engine-roadstr-aifastc.conf",
+      "sha256": "b08fae1fab19a0066476a05732fa20cecf02b803bcf915f9b37b1104957e5d74",
+      "size": 6816
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-engine-roadstr-auto.conf",
+      "sha256": "0f88ed6e715aa375b944c4d1e491a93659116c997682987916b6ebcbc6215e9d",
+      "size": 6860
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-engine-roadstr-camera.conf",
+      "sha256": "8d6adcb489621212d48ba789c25dab669b90042b99f532f550fd01dc8a577eab",
+      "size": 7049
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-engine-roadstr-fact.conf",
+      "sha256": "8a177795d0273fc3b511a57766d31202cec6ba0d9d3d25ed62ec1e63d0f7871b",
+      "size": 6667
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-engine-roadstr-fastc.conf",
+      "sha256": "b08fae1fab19a0066476a05732fa20cecf02b803bcf915f9b37b1104957e5d74",
+      "size": 6816
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-engine-roadstr-game-perf.conf",
+      "sha256": "7721251681a7deeab42925ba868121b4a7074a8f2d4e1c9673ea221095099e39",
+      "size": 6838
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-engine-roadstr-gb.conf",
+      "sha256": "53a9cb111d591e302cf5abac902bc869bdbd2f820c5c8af7da8cd3d78d9f9bbd",
+      "size": 6838
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-engine-roadstr-perf.conf",
+      "sha256": "46174d2bf7145bb2aee509781ac2f4b471f4a2eebb23045f9f6077ed3005eea4",
+      "size": 6840
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-engine-roadstr.conf",
+      "sha256": "6d2d87a8188f647d6d1e4d62ef3698632893b571648c3ef169c960e54fecfdaf",
+      "size": 6838
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-engine.conf",
+      "sha256": "c32b39af7a19759a7db7f8b2d92d069a0534848aa7a195ca2cec24aa6c317cb3",
+      "size": 84
+    }
+  ],
+  "kind": "device",
+  "repo": "proprietary_vendor_motorola_roadstr",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [
+    "roadstr"
+  ],
+  "skipped_large": [],
+  "source_id": "themuppets",
+  "upstream_pushed_at": null,
+  "vendor": "motorola"
+}

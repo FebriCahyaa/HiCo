@@ -1,0 +1,62 @@
+{
+  "branch": "lineage-24.0",
+  "clone_url": "https://github.com/LineageOS/android_device_amazon_sunstone.git",
+  "codename": "sunstone",
+  "commit": "b9851338dc5eae147da94af90b211aeabcce2922",
+  "file_count": 9,
+  "files": [
+    {
+      "path": "Android.bp",
+      "sha256": "7b2e3367c2497b086ff890f59946e6df59ce635c144e755d9c55c590742bece7",
+      "size": 115
+    },
+    {
+      "path": "AndroidProducts.mk",
+      "sha256": "8b06504770d47059edcbb1001996b4e7ed8575e944dc5bcb2cdac3821c2d95f1",
+      "size": 151
+    },
+    {
+      "path": "BoardConfig.mk",
+      "sha256": "19d7c0f85d4e21dcb7b9045474117de04704206564f58ede5712e2098a3e00bd",
+      "size": 5315
+    },
+    {
+      "path": "configs/thermal_info_config.json",
+      "sha256": "b9f8241e2c07678dc3215367c953b51abd5534ff306f2de0c0f7a444de981819",
+      "size": 1910
+    },
+    {
+      "path": "device.mk",
+      "sha256": "4e4ad84be25cc2d09de0480c01bc60e3676d8fd1d4a655cfc62a6dff5e86c6df",
+      "size": 9105
+    },
+    {
+      "path": "extract-files.py",
+      "sha256": "f2ef169c3fafbb976103368f54c03a762092d9b33ddb6ab58c3a95c44d481743",
+      "size": 5970
+    },
+    {
+      "path": "lineage.dependencies",
+      "sha256": "0ba69954d2e0ae64f6dcc397baf94070ad2e1d2801dcbde974ae8f6121bb444e",
+      "size": 409
+    },
+    {
+      "path": "proprietary-files.txt",
+      "sha256": "c46387a3636d96926b6f7184c6a55aa440766da57c2dd3b0c2b81a73025d547f",
+      "size": 51693
+    },
+    {
+      "path": "vendor.prop",
+      "sha256": "2059dd2b44b44662bdb8cb17b21811d6f1b2ca1792eac0f502ad3a78415d4f2b",
+      "size": 2157
+    }
+  ],
+  "kind": "device",
+  "repo": "android_device_amazon_sunstone",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [],
+  "skipped_large": [],
+  "source_id": "lineageos",
+  "upstream_pushed_at": "2026-12-01T15:35:03Z",
+  "vendor": "amazon"
+}

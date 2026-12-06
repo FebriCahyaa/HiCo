@@ -1,0 +1,57 @@
+{
+  "branch": "lineage-24.0",
+  "clone_url": "https://github.com/LineageOS/android_device_onn_SNA.git",
+  "codename": "sna",
+  "commit": "6a4b94e59e0f786313d992ac3b11c02c72ea6116",
+  "file_count": 8,
+  "files": [
+    {
+      "path": "Android.bp",
+      "sha256": "d843104486d6251cc6f5cd37db30ecda7a45872fc67e213597af487b5cdbba0f",
+      "size": 114
+    },
+    {
+      "path": "AndroidProducts.mk",
+      "sha256": "76e45343a0ac714000a66af633a854c8c7d4ad0bd3e24751ae185b0e4ab5906c",
+      "size": 146
+    },
+    {
+      "path": "BoardConfig.mk",
+      "sha256": "22be29bab3e0bc22cd663a661d25f257cc748723e60a5f76d9936197abe6f279",
+      "size": 1318
+    },
+    {
+      "path": "device.mk",
+      "sha256": "1ad49eb38dca3627535d43a36ff7fd8965fd1e30c10342615dbfa5d6ca83b3ac",
+      "size": 1127
+    },
+    {
+      "path": "extract-files.py",
+      "sha256": "6ab819795808bb9df7aae0a1dba9a6ebaaf45727e1f3b9302945688415b435ad",
+      "size": 1431
+    },
+    {
+      "path": "lineage.dependencies",
+      "sha256": "a81b3218e5714ac5179d7cffbd8193edb52b87fdb737cebbc7f24584a6c76225",
+      "size": 499
+    },
+    {
+      "path": "proprietary-files.txt",
+      "sha256": "67525960dae51fe3ecba160bf2c0643364ffc74bb6c3dbc6b2dac631cab80ae0",
+      "size": 2975
+    },
+    {
+      "path": "vendor.prop",
+      "sha256": "326324546b040e940525b11a9140a9916ef3e6685f804bde147ba814f7136286",
+      "size": 881
+    }
+  ],
+  "kind": "device",
+  "repo": "android_device_onn_SNA",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [],
+  "skipped_large": [],
+  "source_id": "lineageos",
+  "upstream_pushed_at": "2026-12-04T19:47:18Z",
+  "vendor": "onn"
+}

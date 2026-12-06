@@ -91,6 +91,13 @@
       "pushed_at": "2018-04-07T20:49:48Z",
       "status": "ok"
     },
+    "amazon/mt8169-common": {
+      "branch": "lineage-24.0",
+      "commit": "bde4fd5a030a187a0e95a3d8016726648be5957e",
+      "file_count": 7,
+      "pushed_at": "2026-12-01T15:34:50Z",
+      "status": "ok"
+    },
     "amazon/omap4-common": {
       "branch": null,
       "commit": null,
@@ -126,6 +133,20 @@
       "pushed_at": "2018-04-07T20:49:58Z",
       "status": "ok"
     },
+    "amazon/raspite": {
+      "branch": "lineage-24.0",
+      "commit": "8c63660f0d24e92f7cf1f00e30aba5e17e3671a2",
+      "file_count": 8,
+      "pushed_at": "2026-12-01T15:35:18Z",
+      "status": "ok"
+    },
+    "amazon/sunstone": {
+      "branch": "lineage-24.0",
+      "commit": "b9851338dc5eae147da94af90b211aeabcce2922",
+      "file_count": 9,
+      "pushed_at": "2026-12-01T15:35:03Z",
+      "status": "ok"
+    },
     "amazon/tate": {
       "branch": "cm-11.0",
       "commit": "81fa0347bdd42afb41785412434c5d1ca2a46f32",
@@ -140,46 +161,53 @@
       "pushed_at": "2018-04-07T20:50:01Z",
       "status": "ok"
     },
+    "amazon/tungsten": {
+      "branch": "lineage-24.0",
+      "commit": "381524a99a85e0ba8129d65915afc357f646d1e0",
+      "file_count": 9,
+      "pushed_at": "2026-12-01T15:35:10Z",
+      "status": "ok"
+    },
     "amlogic/common": {
       "branch": "lineage-24.0",
-      "commit": "1c17e24c278f720aa38f7bd9c4d14d6fcdb92e0a",
+      "commit": "3f194b2b8cc980c847d7601bae3b4fdeea9e4e72",
       "file_count": 4,
-      "pushed_at": "2026-09-21T21:36:28Z",
+      "pushed_at": "2026-12-05T23:34:40Z",
       "status": "ok"
     },
     "amlogic/g12-common": {
       "branch": "lineage-24.0",
-      "commit": "e4e364e9dceafca38f8fdb9281c461d54ff11323",
-      "file_count": 7,
-      "pushed_at": "2026-09-17T00:01:10Z",
+      "commit": "8df6533787b8d832b0ceee31a55ef59c7dab6793",
+      "file_count": 6,
+      "pushed_at": "2026-12-05T18:11:04Z",
       "status": "ok"
     },
     "amlogic/gx-common": {
-      "branch": "lineage-22.2",
-      "commit": "df2a41b7f34e92e337501aa6421fb58785d88200",
-      "file_count": 7,
-      "pushed_at": "2026-09-14T16:36:29Z",
+      "branch": "lineage-24.0",
+      "commit": "8df6533787b8d832b0ceee31a55ef59c7dab6793",
+      "file_count": 6,
+      "pushed_at": "2026-12-05T18:29:10Z",
       "status": "ok"
     },
     "amlogic/ne-common": {
       "branch": "lineage-24.0",
-      "commit": "9d6bb25040e457df8616929dfb3ff3796f979f1d",
+      "commit": "b978cfd99b2b0c70860d3ba7276fd9df969562c4",
       "file_count": 6,
-      "pushed_at": "2026-09-25T17:23:54Z",
+      "pushed_at": "2026-12-04T20:42:44Z",
       "status": "ok"
     },
     "amlogic/ohm": {
-      "branch": "lineage-23.2",
-      "commit": "26236bab3d5f95c2253351a7a2b0f3ef14574ee5",
+      "branch": "lineage-24.0",
+      "commit": "5197ce4ee026817f187cc9f31593a51ab4f2d55f",
       "file_count": 8,
-      "pushed_at": "2026-09-24T03:50:23Z",
+      "pushed_at": "2026-12-04T19:46:28Z",
       "status": "ok"
     },
     "amlogic/oppen": {
-      "branch": "lineage-23.2",
-      "commit": "369a7ce13711c0b07ded41a0ea93a9948811e49e",
+      "branch": "lineage-24.0",
+      "commit": "c438ab5113242046c1d76b89ba0fe7782eb8e418",
       "file_count": 8,
-      "pushed_at": "2026-09-24T03:50:13Z",
+      "pushed_at": "2026-12-04T19:46:50Z",
       "status": "ok"
     },
     "amlogic/sm1-common": {
@@ -190,10 +218,10 @@
       "status": "ok"
     },
     "apple/snowcastle": {
-      "branch": "lineage-23.2",
-      "commit": "0b43c0629a7813dc533a8ad4d1a537f70b8aa576",
+      "branch": "lineage-24.0",
+      "commit": "4004579eaaf4b2e81fbfb5806d701f1d2ae8dab2",
       "file_count": 5,
-      "pushed_at": "2026-09-21T06:27:13Z",
+      "pushed_at": "2026-10-03T16:58:40Z",
       "status": "ok"
     },
     "ark/msm8916-common": {
@@ -211,24 +239,24 @@
       "status": "ok"
     },
     "askey/deadpool": {
-      "branch": "lineage-23.2",
-      "commit": "85934803d44e7c94a565e3f02638c5b894d0d694",
+      "branch": "lineage-24.0",
+      "commit": "a89ea9a6ab1c5c310ea287d7a64ffb6ab8b08380",
       "file_count": 8,
-      "pushed_at": "2026-08-30T00:09:15Z",
+      "pushed_at": "2026-12-03T03:30:54Z",
       "status": "ok"
     },
     "askey/dopinder": {
-      "branch": "lineage-22.2",
-      "commit": "0a572bb7875b58b7f8a2193c6f9d74c35c259b86",
+      "branch": "lineage-24.0",
+      "commit": "4556750fa0d4e80d89d7805f210d60eff0acc9c5",
       "file_count": 8,
-      "pushed_at": "2026-09-16T20:55:13Z",
+      "pushed_at": "2026-12-05T17:33:19Z",
       "status": "ok"
     },
     "askey/wade": {
-      "branch": "lineage-22.2",
-      "commit": "64f6c576ca121830fb17ce54c4926f10d7b059f1",
+      "branch": "lineage-24.0",
+      "commit": "0e12d990d203348ff7232b7fabe82db436fa610a",
       "file_count": 8,
-      "pushed_at": "2026-09-16T20:54:55Z",
+      "pushed_at": "2026-12-05T17:33:50Z",
       "status": "ok"
     },
     "asus/deb": {
@@ -330,17 +358,17 @@
       "status": "ok"
     },
     "asus/sake": {
-      "branch": "lineage-23.2",
-      "commit": "c86e4cdaa2b5a7d184c90982b01473a7475fa7d0",
+      "branch": "lineage-24.0",
+      "commit": "f125771f22eae4c3baaf595876266202f639db02",
       "file_count": 10,
-      "pushed_at": "2026-09-22T02:24:57Z",
+      "pushed_at": "2026-11-29T02:47:10Z",
       "status": "ok"
     },
     "asus/sdm660-common": {
       "branch": "lineage-24.0",
-      "commit": "3c9fa259844f55a35f1e9d0e2b8e8c24b9838610",
+      "commit": "0bc7aea0213567f1c5bf4fa37a16d95d20ced9f9",
       "file_count": 9,
-      "pushed_at": "2026-09-15T17:38:29Z",
+      "pushed_at": "2026-10-14T14:07:46Z",
       "status": "ok"
     },
     "asus/sm8250-common": {
@@ -464,9 +492,9 @@
     },
     "asus/z01r": {
       "branch": "lineage-23.2",
-      "commit": "ae4d7eb7d1818c6270794a730121115a377957ac",
+      "commit": "de56a35ec57acf18971963983442510eaf390973",
       "file_count": 10,
-      "pushed_at": "2026-09-17T02:27:26Z",
+      "pushed_at": "2026-10-21T20:17:14Z",
       "status": "ok"
     },
     "asus/zenfone3": {
@@ -477,17 +505,17 @@
       "status": "ok"
     },
     "ayn/cq8725s-common": {
-      "branch": "lineage-23.2",
-      "commit": "6d1a4214540c91a914a2726346eb58203bfa631c",
-      "file_count": 0,
-      "pushed_at": "2026-04-20T02:23:21Z",
-      "status": "empty"
+      "branch": "lineage-24.0",
+      "commit": "d78c45578f8ceaf5cc4fd109875019cbe98548ea",
+      "file_count": 5,
+      "pushed_at": "2026-12-06T11:18:44Z",
+      "status": "ok"
     },
     "ayn/odin2": {
-      "branch": "lineage-23.2",
-      "commit": "0d74f78c034466b5ac572b11d595213a42b4d7db",
+      "branch": "lineage-24.0",
+      "commit": "c308bfd75ea610a20d229559a9afbcd2b79355eb",
       "file_count": 7,
-      "pushed_at": "2026-08-18T22:05:43Z",
+      "pushed_at": "2026-12-01T03:31:41Z",
       "status": "ok"
     },
     "ayn/odin2_ack": {
@@ -505,31 +533,38 @@
       "status": "ok"
     },
     "ayn/odin2mini": {
-      "branch": "lineage-23.2",
-      "commit": "c8d84276b0329581ca13dee7cc1413f10c4cc80b",
+      "branch": "lineage-24.0",
+      "commit": "d589cd0325c125ed6dd49d255eceefcdd3203bb2",
       "file_count": 7,
-      "pushed_at": "2026-08-02T22:06:15Z",
+      "pushed_at": "2026-12-01T23:03:28Z",
       "status": "ok"
     },
     "ayn/odin2portal": {
-      "branch": "lineage-23.2",
-      "commit": "0dd8353484545276c592f805199f712d45ee394b",
+      "branch": "lineage-24.0",
+      "commit": "ee240e4cd010e1ddc85775cb5e60b6b8b02a787e",
       "file_count": 7,
-      "pushed_at": "2026-09-16T01:06:32Z",
+      "pushed_at": "2026-12-01T03:36:11Z",
       "status": "ok"
     },
     "ayn/odin2thor": {
-      "branch": "lineage-23.2",
-      "commit": "cc40a46f269f753fe926cce660b8ec8697e8746d",
+      "branch": "lineage-24.0",
+      "commit": "ebbd45da12786b008788014fe0ba9727ddf1b04c",
       "file_count": 7,
-      "pushed_at": "2026-09-21T21:20:01Z",
+      "pushed_at": "2026-11-30T23:07:48Z",
       "status": "ok"
     },
     "ayn/odin3": {
-      "branch": "lineage-23.2",
-      "commit": "25a991e2885d1b0b078bf256f987f76400519650",
+      "branch": "lineage-24.0",
+      "commit": "7d1ea4e72590073a6ed808408e56c02fa8e70581",
+      "file_count": 7,
+      "pushed_at": "2026-12-06T10:16:06Z",
+      "status": "ok"
+    },
+    "ayn/odin3portal": {
+      "branch": "lineage-24.0",
+      "commit": "aaf5e6ccae23c6c5fc528c6523e0ae32bc741a2d",
       "file_count": 0,
-      "pushed_at": "2026-09-06T06:25:12Z",
+      "pushed_at": "2026-12-06T10:21:48Z",
       "status": "empty"
     },
     "ayn/odin_m0": {
@@ -555,9 +590,9 @@
     },
     "ayn/qcs8550-common": {
       "branch": "lineage-24.0",
-      "commit": "0a1f87ca483ad55dbc41c34ac295c64fad05a674",
+      "commit": "9223cd806601dba561e34294c4828bc7fc5e59da",
       "file_count": 5,
-      "pushed_at": "2026-09-29T01:03:14Z",
+      "pushed_at": "2026-12-06T06:43:34Z",
       "status": "ok"
     },
     "ayn/sdm845-common": {
@@ -568,17 +603,17 @@
       "status": "ok"
     },
     "bananapi/m5": {
-      "branch": "lineage-22.2",
-      "commit": "c989e9eced6e6f182c2f9c108f8b3489d7fdd80e",
+      "branch": "lineage-24.0",
+      "commit": "322caec7c9aabd5146a9af6ad2437cc8794da445",
       "file_count": 8,
-      "pushed_at": "2026-09-13T12:30:37Z",
+      "pushed_at": "2026-12-03T04:19:09Z",
       "status": "ok"
     },
     "bananapi/m5_tab": {
-      "branch": "lineage-22.2",
-      "commit": "40d713e84d116ebd1f6e0ee76d948c764a959cc4",
+      "branch": "lineage-24.0",
+      "commit": "65b7423943430ab6e008ffa5f255349a71074a76",
       "file_count": 5,
-      "pushed_at": "2026-08-29T05:21:34Z",
+      "pushed_at": "2026-11-18T21:48:55Z",
       "status": "ok"
     },
     "bn/acclaim": {
@@ -757,11 +792,11 @@
       "status": "empty"
     },
     "daylight/jagar": {
-      "branch": null,
-      "commit": null,
-      "file_count": 0,
-      "pushed_at": "2026-08-23T21:35:30Z",
-      "status": "empty"
+      "branch": "lineage-24.0",
+      "commit": "2a5ffce6de367d62c6945f9b9552d98c62950b10",
+      "file_count": 8,
+      "pushed_at": "2026-11-28T18:42:16Z",
+      "status": "ok"
     },
     "dell/streak7": {
       "branch": null,
@@ -786,9 +821,9 @@
     },
     "essential/mata": {
       "branch": "lineage-22.2",
-      "commit": "bc8ec8ef78c22824ef34ade41cfcd7cdfcb7b86b",
+      "commit": "c9768b8dc218ed1818069bb5b415230fc42433bf",
       "file_count": 11,
-      "pushed_at": "2026-09-08T14:16:44Z",
+      "pushed_at": "2026-10-08T17:27:20Z",
       "status": "ok"
     },
     "fairphone/fp2": {
@@ -807,30 +842,30 @@
     },
     "fairphone/fp4": {
       "branch": "lineage-24.0",
-      "commit": "5e457df37b105e4e11cba607b2bc6fe8862c18af",
+      "commit": "3b0a221be9a5aff4024817ced4b6891ad6805654",
       "file_count": 8,
-      "pushed_at": "2026-09-29T01:27:20Z",
+      "pushed_at": "2026-11-30T16:40:19Z",
       "status": "ok"
     },
     "fairphone/fp5": {
       "branch": "lineage-24.0",
-      "commit": "3df8fea86f0231855bf7676cc1c28afea5bea96d",
+      "commit": "55f29c31d10ec583fadd464a80c9ba5d5937d70e",
       "file_count": 8,
-      "pushed_at": "2026-09-29T02:00:59Z",
+      "pushed_at": "2026-12-04T13:19:36Z",
       "status": "ok"
     },
     "fairphone/fp6": {
       "branch": "lineage-24.0",
-      "commit": "ea712d58bdeb926c788ccfd244a5dcb28821a781",
+      "commit": "85d886e133906af7e70b038247b6e7e16d592d02",
       "file_count": 7,
-      "pushed_at": "2026-09-28T21:29:47Z",
+      "pushed_at": "2026-12-04T14:06:27Z",
       "status": "ok"
     },
     "freebox/nicepool": {
-      "branch": "lineage-23.2",
-      "commit": "7b857ec83aded79c20f9aff0b456b7332ea5b96f",
+      "branch": "lineage-24.0",
+      "commit": "34fd8aee6d03057bdfe122fcd71774652780f9f3",
       "file_count": 8,
-      "pushed_at": "2026-09-18T22:35:56Z",
+      "pushed_at": "2026-12-05T19:27:33Z",
       "status": "ok"
     },
     "freebox/nicepool_rtk": {
@@ -848,10 +883,10 @@
       "status": "ok"
     },
     "fxtec/pro1x": {
-      "branch": "lineage-23.2",
-      "commit": "78b1d79dc184b9697bf1fcd143d880be50eae958",
+      "branch": "lineage-24.0",
+      "commit": "df0ed7482a6592c2fe26ad5b0a94d791f28dc8dd",
       "file_count": 8,
-      "pushed_at": "2026-08-30T17:41:36Z",
+      "pushed_at": "2026-10-30T19:12:51Z",
       "status": "ok"
     },
     "geeksphone/one": {
@@ -883,17 +918,17 @@
       "status": "ok"
     },
     "google/akita": {
-      "branch": "lineage-23.2",
-      "commit": "23990e90363e322b4f2bbc87937d8d7ff5e5c42e",
+      "branch": "lineage-24.0",
+      "commit": "858f7569eeca987d2c577ceb6a1a8cc78fdc377a",
       "file_count": 5,
-      "pushed_at": "2026-09-20T16:10:26Z",
+      "pushed_at": "2026-12-01T23:52:41Z",
       "status": "ok"
     },
     "google/akita-kernels": {
-      "branch": "lineage-23.2",
-      "commit": "0a9f010c794e29189a7f46ca6d96656ca4fbe293",
+      "branch": "lineage-24.0",
+      "commit": "9c7be52761626f737a0db4d3a2b8dbc89e70a121",
       "file_count": 0,
-      "pushed_at": "2026-07-12T04:11:53Z",
+      "pushed_at": "2026-10-22T02:24:24Z",
       "status": "empty"
     },
     "google/atv": {
@@ -918,17 +953,17 @@
       "status": "ok"
     },
     "google/barbet": {
-      "branch": "lineage-23.2",
-      "commit": "97f77d17d3081ed1b5dc31792c3678c02de5f444",
+      "branch": "lineage-24.0",
+      "commit": "24101a383bb1951952adcd6f62668338dd048f03",
       "file_count": 10,
-      "pushed_at": "2026-09-20T07:11:14Z",
+      "pushed_at": "2026-11-14T18:39:54Z",
       "status": "ok"
     },
     "google/beast": {
-      "branch": "lineage-22.1",
-      "commit": "91c796eb41e464f980dccc56c1d3c6cc61dce30b",
+      "branch": "lineage-24.0",
+      "commit": "127ba6138315dec038753301b7cc250ff9a3efff",
       "file_count": 8,
-      "pushed_at": "2026-09-14T01:19:09Z",
+      "pushed_at": "2026-12-05T07:29:02Z",
       "status": "ok"
     },
     "google/blazer": {
@@ -939,10 +974,10 @@
       "status": "ok"
     },
     "google/bluejay": {
-      "branch": "lineage-23.2",
-      "commit": "7744308a0695ad0d6c67aba4fccc259495f2de77",
+      "branch": "lineage-24.0",
+      "commit": "febc18673db3c8ce9416cba8d02135093e9b15ac",
       "file_count": 5,
-      "pushed_at": "2026-09-20T16:10:32Z",
+      "pushed_at": "2026-12-01T23:51:38Z",
       "status": "ok"
     },
     "google/bluejay-kernels": {
@@ -967,10 +1002,10 @@
       "status": "ok"
     },
     "google/bramble": {
-      "branch": "lineage-23.2",
-      "commit": "676df0476645f2ff05a43082b678063935ebaf18",
+      "branch": "lineage-24.0",
+      "commit": "1150c87dd5469365004b9339aff3339821490be5",
       "file_count": 9,
-      "pushed_at": "2026-09-20T07:12:41Z",
+      "pushed_at": "2026-11-14T18:39:32Z",
       "status": "ok"
     },
     "google/caiman": {
@@ -981,10 +1016,10 @@
       "status": "ok"
     },
     "google/caimito": {
-      "branch": "lineage-23.2",
-      "commit": "d5aa7e94e363474f4272ee6ee318c5a9cc93c710",
+      "branch": "lineage-24.0",
+      "commit": "cceac3fb397ab27894c44ae30bb8894e64e64aff",
       "file_count": 7,
-      "pushed_at": "2026-09-20T06:54:38Z",
+      "pushed_at": "2026-12-06T03:33:04Z",
       "status": "ok"
     },
     "google/caimito-kernels": {
@@ -1009,10 +1044,10 @@
       "status": "ok"
     },
     "google/comet": {
-      "branch": "lineage-23.2",
-      "commit": "dbc4a6cc10414e004fdd24641b0182e9eaf2f5c6",
+      "branch": "lineage-24.0",
+      "commit": "25bbf17df9bd27dbde92ca71c849145273a47af6",
       "file_count": 8,
-      "pushed_at": "2026-09-20T07:03:38Z",
+      "pushed_at": "2026-12-06T03:19:29Z",
       "status": "ok"
     },
     "google/comet-kernels": {
@@ -1030,10 +1065,10 @@
       "status": "ok"
     },
     "google/coral": {
-      "branch": "lineage-23.2",
-      "commit": "daf43120b62106607878a2d2f0709f902e6c21dd",
+      "branch": "lineage-24.0",
+      "commit": "ce61689265d8c798371574110e1c145e4d2dc2e6",
       "file_count": 28,
-      "pushed_at": "2026-08-30T06:14:43Z",
+      "pushed_at": "2026-12-04T04:11:19Z",
       "status": "ok"
     },
     "google/crosshatch": {
@@ -1051,10 +1086,10 @@
       "status": "ok"
     },
     "google/felix": {
-      "branch": "lineage-23.2",
-      "commit": "0e3215c1febcc192d3e1171544417d4fd51ec08a",
+      "branch": "lineage-24.0",
+      "commit": "f92ddd58d7b49597fb7b58ae07f5142cf79d391c",
       "file_count": 5,
-      "pushed_at": "2026-09-23T16:44:52Z",
+      "pushed_at": "2026-12-01T23:52:25Z",
       "status": "ok"
     },
     "google/felix-kernels": {
@@ -1086,17 +1121,17 @@
       "status": "ok"
     },
     "google/gs101": {
-      "branch": "lineage-23.2",
-      "commit": "6c99df235f8bb1b09c954e493fcaea1edc7ceef3",
-      "file_count": 10,
-      "pushed_at": "2026-09-20T16:10:45Z",
+      "branch": "lineage-24.0",
+      "commit": "6435625e902a97eab772b826b371ad0e9af003fb",
+      "file_count": 9,
+      "pushed_at": "2026-10-30T19:05:31Z",
       "status": "ok"
     },
     "google/gs201": {
-      "branch": "lineage-23.2",
-      "commit": "3fdd30fee0fa02628a77e9fa5416a8be2ff3adec",
-      "file_count": 10,
-      "pushed_at": "2026-09-20T16:10:19Z",
+      "branch": "lineage-24.0",
+      "commit": "a85a43259defd97966e6d4266dee9f5268853cf0",
+      "file_count": 9,
+      "pushed_at": "2026-11-24T08:16:15Z",
       "status": "ok"
     },
     "google/husky": {
@@ -1114,24 +1149,24 @@
       "status": "ok"
     },
     "google/laguna": {
-      "branch": "lineage-23.2",
-      "commit": "1451ffef595d9d3f6c6aa8a1527e2c72fde74de2",
-      "file_count": 11,
-      "pushed_at": "2026-07-10T23:26:38Z",
+      "branch": "lineage-24.0",
+      "commit": "7ef3601320418d70f25509f4f1dd4895b6937fd2",
+      "file_count": 10,
+      "pushed_at": "2026-10-30T19:06:03Z",
       "status": "ok"
     },
     "google/lynx": {
-      "branch": "lineage-23.2",
-      "commit": "e87c6c3eccb02fce1a7b66caefba40d12aa9fc13",
+      "branch": "lineage-24.0",
+      "commit": "e578ecab2b82ea940bdcb7fafd3c7e2d464ae37e",
       "file_count": 5,
-      "pushed_at": "2026-09-20T16:10:09Z",
+      "pushed_at": "2026-12-01T23:52:11Z",
       "status": "ok"
     },
     "google/lynx-kernels": {
-      "branch": "lineage-23.2",
-      "commit": "3e72800e1de311d6af21f9b72684b4c08964e147",
+      "branch": "lineage-24.0",
+      "commit": "e215f5b2132e270ea2a97d263341d817f8727a85",
       "file_count": 0,
-      "pushed_at": "2026-07-12T04:12:06Z",
+      "pushed_at": "2026-11-24T04:32:24Z",
       "status": "empty"
     },
     "google/marlin": {
@@ -1170,10 +1205,10 @@
       "status": "ok"
     },
     "google/muzel": {
-      "branch": "lineage-23.2",
-      "commit": "1ac4c7e78b5900832453f06b5eb2a5bbf3ee0a48",
+      "branch": "lineage-24.0",
+      "commit": "60f3d1ade4062cec3609023357eba8fcccc9e74a",
       "file_count": 7,
-      "pushed_at": "2026-08-21T15:39:41Z",
+      "pushed_at": "2026-12-02T00:04:06Z",
       "status": "ok"
     },
     "google/muzel-kernels": {
@@ -1191,10 +1226,10 @@
       "status": "ok"
     },
     "google/pantah": {
-      "branch": "lineage-23.2",
-      "commit": "61cb811ad3ea448db698a1bf71fb3886fdd7d569",
+      "branch": "lineage-24.0",
+      "commit": "2d15f5f2d9a6938c0a8fc0f59d5951632fd40804",
       "file_count": 6,
-      "pushed_at": "2026-09-20T16:10:16Z",
+      "pushed_at": "2026-12-01T23:52:03Z",
       "status": "ok"
     },
     "google/pantah-kernels": {
@@ -1212,10 +1247,10 @@
       "status": "ok"
     },
     "google/rango": {
-      "branch": "lineage-23.2",
-      "commit": "cbbacda3915e416d795519d96de0af292d8fbcd7",
+      "branch": "lineage-24.0",
+      "commit": "55805a1451f37dc8589a2eeb041bcac40fbe8b8b",
       "file_count": 6,
-      "pushed_at": "2026-08-21T15:39:46Z",
+      "pushed_at": "2026-12-02T00:04:42Z",
       "status": "ok"
     },
     "google/rango-kernels": {
@@ -1233,10 +1268,10 @@
       "status": "ok"
     },
     "google/raviole": {
-      "branch": "lineage-23.2",
-      "commit": "2bb485707a08808028accfb12bee131a026b69f6",
+      "branch": "lineage-24.0",
+      "commit": "589be6b26c832b7c7256abee7591b5af9aca6bc4",
       "file_count": 6,
-      "pushed_at": "2026-09-20T16:10:29Z",
+      "pushed_at": "2026-10-26T02:56:24Z",
       "status": "ok"
     },
     "google/raviole-kernels": {
@@ -1247,31 +1282,31 @@
       "status": "empty"
     },
     "google/redbull": {
-      "branch": "lineage-23.2",
-      "commit": "2492bc3c555e43adc3579160a679d7d8d266aa48",
+      "branch": "lineage-24.0",
+      "commit": "9fdf5ccfc9dd1ca22ca4ea657e414cb35e95b770",
       "file_count": 18,
-      "pushed_at": "2026-08-30T02:01:13Z",
+      "pushed_at": "2026-11-14T18:39:20Z",
       "status": "ok"
     },
     "google/redfin": {
-      "branch": "lineage-23.2",
-      "commit": "4af0bace87a3ed9d9c4ebc8aaa5dbe598e88fa61",
+      "branch": "lineage-24.0",
+      "commit": "17d0f5eb70e977c37e8ed9fea60bf9daa7f74a45",
       "file_count": 9,
-      "pushed_at": "2026-09-20T07:12:22Z",
+      "pushed_at": "2026-11-14T18:39:43Z",
       "status": "ok"
     },
     "google/sabrina": {
-      "branch": "lineage-22.2",
-      "commit": "d1a88cf7e84636f38a83a38d61e064476c7d788f",
-      "file_count": 8,
-      "pushed_at": "2026-09-16T20:55:01Z",
+      "branch": "lineage-24.0",
+      "commit": "0a1364f9e7e181e5c286bf0df96988ff90c9a25e",
+      "file_count": 9,
+      "pushed_at": "2026-11-28T01:24:19Z",
       "status": "ok"
     },
     "google/sailfish": {
       "branch": "lineage-22.2",
-      "commit": "723a60de3807b0435a0db174d96527a73d99e9e5",
+      "commit": "71e751d380f9efcc5aa68300e470104b7c85c6c6",
       "file_count": 2,
-      "pushed_at": "2025-03-30T06:06:47Z",
+      "pushed_at": "2026-11-06T17:55:35Z",
       "status": "ok"
     },
     "google/sargo": {
@@ -1303,10 +1338,10 @@
       "status": "ok"
     },
     "google/shusky": {
-      "branch": "lineage-23.2",
-      "commit": "6cc483a07a85b115a0f0405817082f25cf356586",
+      "branch": "lineage-24.0",
+      "commit": "6382d480f69b8ed55e75dd31c094e4bc04795e89",
       "file_count": 6,
-      "pushed_at": "2026-09-20T16:10:34Z",
+      "pushed_at": "2026-12-01T23:52:33Z",
       "status": "ok"
     },
     "google/shusky-kernels": {
@@ -1352,17 +1387,17 @@
       "status": "ok"
     },
     "google/stallion": {
-      "branch": "lineage-23.2",
-      "commit": "a1583aadc6ef234d3833c0bc81ebfea5fec7027d",
+      "branch": "lineage-24.0",
+      "commit": "8c77ecc74121fb8d8123ca1dc94367758e111d07",
       "file_count": 5,
-      "pushed_at": "2026-09-20T07:04:44Z",
+      "pushed_at": "2026-12-06T03:20:19Z",
       "status": "ok"
     },
     "google/stallion-kernels": {
-      "branch": "lineage-23.2",
-      "commit": "65f0ac27deea159e24188c8adfaa26b47970d756",
+      "branch": "lineage-24.0",
+      "commit": "b2dd1eff4f197c0ad56dd80db63ea2b61bcdad03",
       "file_count": 0,
-      "pushed_at": "2026-08-06T11:31:36Z",
+      "pushed_at": "2026-10-22T02:30:27Z",
       "status": "empty"
     },
     "google/steelhead": {
@@ -1373,10 +1408,10 @@
       "status": "ok"
     },
     "google/sunfish": {
-      "branch": "lineage-23.2",
-      "commit": "52074bf3c0b66efcba89f557e605535feb29aaab",
+      "branch": "lineage-24.0",
+      "commit": "264006f592117995c554369ad8edc1febd34b97b",
       "file_count": 27,
-      "pushed_at": "2026-08-30T02:03:43Z",
+      "pushed_at": "2026-10-30T23:51:17Z",
       "status": "ok"
     },
     "google/taimen": {
@@ -1387,31 +1422,31 @@
       "status": "ok"
     },
     "google/tangorpro": {
-      "branch": "lineage-23.2",
-      "commit": "2872956e4a742f32069380507e3235f5f99c2b42",
+      "branch": "lineage-24.0",
+      "commit": "3b616c2483d623cbfe4418b6a22aadea9276531e",
       "file_count": 5,
-      "pushed_at": "2026-09-20T16:10:13Z",
+      "pushed_at": "2026-12-01T23:52:18Z",
       "status": "ok"
     },
     "google/tangorpro-kernels": {
-      "branch": "lineage-23.2",
-      "commit": "2ae9bc2a622cd14683f3aa4511e5df7a4d4ddb81",
+      "branch": "lineage-24.0",
+      "commit": "4e57df2895435e7d78e1ea82277495c064deeb0b",
       "file_count": 0,
-      "pushed_at": "2026-07-12T04:12:03Z",
+      "pushed_at": "2026-11-24T04:32:24Z",
       "status": "empty"
     },
     "google/tegu": {
-      "branch": "lineage-23.2",
-      "commit": "842f0c44ed7b3fd3610c6eb2f7f7c8f72e19d992",
+      "branch": "lineage-24.0",
+      "commit": "0df2d90b48370375f154ac7cf0bee96d1f372074",
       "file_count": 5,
-      "pushed_at": "2026-09-20T07:04:15Z",
+      "pushed_at": "2026-12-06T03:20:55Z",
       "status": "ok"
     },
     "google/tegu-kernels": {
-      "branch": "lineage-23.2",
-      "commit": "65f0ac27deea159e24188c8adfaa26b47970d756",
+      "branch": "lineage-24.0",
+      "commit": "06318d991a4a688cf281d69815143a8370e503b4",
       "file_count": 0,
-      "pushed_at": "2026-07-12T04:11:42Z",
+      "pushed_at": "2026-10-22T02:30:22Z",
       "status": "empty"
     },
     "google/tokay": {
@@ -1443,31 +1478,31 @@
       "status": "ok"
     },
     "google/zuma": {
-      "branch": "lineage-23.2",
-      "commit": "4152f4eeaf05865b6597ee02a82ff03cd2f2fa81",
-      "file_count": 11,
-      "pushed_at": "2026-09-20T16:10:22Z",
+      "branch": "lineage-24.0",
+      "commit": "749173a2057cd65c8edb2bae7169d082920c180f",
+      "file_count": 10,
+      "pushed_at": "2026-10-30T19:05:47Z",
       "status": "ok"
     },
     "google/zumapro": {
-      "branch": "lineage-23.2",
-      "commit": "63694e80c186548d31bb73fe2cc9bfcc714ce317",
-      "file_count": 11,
-      "pushed_at": "2026-07-10T23:26:29Z",
+      "branch": "lineage-24.0",
+      "commit": "c03df81e8fed84aeb4f2d26e9cef2ea5762d7c3f",
+      "file_count": 10,
+      "pushed_at": "2026-10-30T19:05:55Z",
       "status": "ok"
     },
     "hardkernel/odroidc4": {
-      "branch": "lineage-22.2",
-      "commit": "be48371d0667a8c79522d27c23dfe3a57ba6207f",
+      "branch": "lineage-24.0",
+      "commit": "12f8c5c6087f259b7d87430051ef5e0738cdc53b",
       "file_count": 8,
-      "pushed_at": "2026-09-13T12:30:41Z",
+      "pushed_at": "2026-11-07T04:16:41Z",
       "status": "ok"
     },
     "hardkernel/odroidc4_tab": {
-      "branch": "lineage-22.2",
-      "commit": "e84ae7a4ee3426108f419094ed6b6781db09465c",
+      "branch": "lineage-24.0",
+      "commit": "2eb9cb2261263eb89ac243756777c8aae2731975",
       "file_count": 5,
-      "pushed_at": "2026-08-29T05:21:08Z",
+      "pushed_at": "2026-11-18T21:49:06Z",
       "status": "ok"
     },
     "hardkernel/odroidu2": {
@@ -2269,10 +2304,10 @@
       "status": "ok"
     },
     "khadas/kvim": {
-      "branch": "lineage-22.2",
-      "commit": "cb84150a939becde77cb4e11d645a34eced61764",
+      "branch": "lineage-23.2",
+      "commit": "00ff2a9736837d4863d5c73c51a38127c1c15eed",
       "file_count": 8,
-      "pushed_at": "2026-09-21T21:58:03Z",
+      "pushed_at": "2026-10-18T13:17:38Z",
       "status": "ok"
     },
     "khadas/kvim1s": {
@@ -2283,17 +2318,17 @@
       "status": "ok"
     },
     "khadas/kvim3": {
-      "branch": "lineage-22.2",
-      "commit": "fcb464f3abf4f023d901483dbb3a03ea106d38ed",
+      "branch": "lineage-23.2",
+      "commit": "d8e452096db8d5d1f8a5f8fa684be1466c0f0daa",
       "file_count": 8,
-      "pushed_at": "2026-09-21T21:39:40Z",
+      "pushed_at": "2026-11-04T08:40:04Z",
       "status": "ok"
     },
     "khadas/kvim3l": {
-      "branch": "lineage-22.2",
-      "commit": "fcb464f3abf4f023d901483dbb3a03ea106d38ed",
+      "branch": "lineage-23.2",
+      "commit": "7af2befbc8ff993c9e2151703fac61ef61b8f913",
       "file_count": 8,
-      "pushed_at": "2026-09-21T21:38:59Z",
+      "pushed_at": "2026-11-04T08:34:12Z",
       "status": "ok"
     },
     "leeco/msm8996-common": {
@@ -2375,9 +2410,9 @@
     },
     "lenovo/sm8150-common": {
       "branch": "lineage-24.0",
-      "commit": "cb2310b962f52e8d64398fd6dfd8daa7a4a6a2c0",
+      "commit": "ad80a6f5272d843ced8c4cd734b35e2ea3a28cac",
       "file_count": 7,
-      "pushed_at": "2026-09-24T17:46:49Z",
+      "pushed_at": "2026-10-12T15:40:55Z",
       "status": "ok"
     },
     "lenovo/tb-common": {
@@ -2479,10 +2514,10 @@
       "status": "ok"
     },
     "lge/caymanlm": {
-      "branch": "lineage-23.2",
-      "commit": "30a04c4e6c3f720278584d8a3509efe9f7a7198f",
+      "branch": "lineage-24.0",
+      "commit": "c4e24e8e0b6345e7f5e582cd04a139db64e42ab1",
       "file_count": 9,
-      "pushed_at": "2026-09-26T21:47:56Z",
+      "pushed_at": "2026-12-03T03:19:47Z",
       "status": "ok"
     },
     "lge/caymanslm": {
@@ -3137,10 +3172,10 @@
       "status": "ok"
     },
     "lge/sm7250-common": {
-      "branch": "lineage-23.2",
-      "commit": "438e18df1858f091ae96274f83915ede77ba07c3",
+      "branch": "lineage-24.0",
+      "commit": "a7b6a8eb50e4fb61994864092ef9a53562366f0e",
       "file_count": 7,
-      "pushed_at": "2026-09-28T15:21:41Z",
+      "pushed_at": "2026-12-03T03:22:26Z",
       "status": "ok"
     },
     "lge/sm8150-common": {
@@ -3354,10 +3389,10 @@
       "status": "ok"
     },
     "lge/winglm": {
-      "branch": "lineage-23.2",
-      "commit": "92a2a1a8ec31ded58c8cab1619f2f1cba26e6ab2",
+      "branch": "lineage-24.0",
+      "commit": "49076e5e739291e5b6a1f559bc5c8fa0ddc801ea",
       "file_count": 9,
-      "pushed_at": "2026-09-26T21:53:06Z",
+      "pushed_at": "2026-12-03T03:19:35Z",
       "status": "ok"
     },
     "lge/zee": {
@@ -3368,31 +3403,31 @@
       "status": "ok"
     },
     "lineage/atv": {
-      "branch": "lineage-23.2",
-      "commit": "32c40894271f41483075e9e1215c2734c3dc9abe",
+      "branch": "lineage-24.0",
+      "commit": "24042ea763730b9968670b0f9bb6db3fc1a2b060",
       "file_count": 1,
-      "pushed_at": "2026-09-11T17:59:29Z",
+      "pushed_at": "2026-12-03T19:41:30Z",
       "status": "ok"
     },
     "lineage/car": {
-      "branch": "lineage-23.2",
-      "commit": "0f3b40241c5ceff1be0d19dd41bffca028e7c75c",
+      "branch": "lineage-24.0",
+      "commit": "8095b1eb352dec067adfedf892d14d06295c2d13",
       "file_count": 0,
-      "pushed_at": "2026-07-12T23:46:10Z",
+      "pushed_at": "2026-11-27T12:10:23Z",
       "status": "empty"
     },
     "mainline/common": {
       "branch": "lineage-24.0",
-      "commit": "8d10a7bb4bf017893c94de4c3465d341af5fd3d9",
+      "commit": "f1a2d4936a3680f76b4430c1701c563975e58990",
       "file_count": 3,
-      "pushed_at": "2026-09-26T22:46:32Z",
+      "pushed_at": "2026-12-02T03:15:41Z",
       "status": "ok"
     },
     "mainline/qcom-common": {
       "branch": "lineage-24.0",
-      "commit": "61dbf90ab5febffcde6e5cb5e734197c01def431",
-      "file_count": 7,
-      "pushed_at": "2026-09-26T17:21:13Z",
+      "commit": "0955fb711edbf4b5074732f86d9e7d4bc77dc4d9",
+      "file_count": 9,
+      "pushed_at": "2026-11-26T15:06:09Z",
       "status": "ok"
     },
     "malata/smb-common": {
@@ -3501,10 +3536,10 @@
       "status": "ok"
     },
     "motorola/avatrn": {
-      "branch": "lineage-23.2",
-      "commit": "691f9de0c1ad8b9f77cc6555f3dabedce78bbb5e",
+      "branch": "lineage-24.0",
+      "commit": "30b782dc44d262339bb9e48712c222473689ca89",
       "file_count": 8,
-      "pushed_at": "2026-09-17T19:42:08Z",
+      "pushed_at": "2026-11-18T19:18:13Z",
       "status": "ok"
     },
     "motorola/backflip": {
@@ -3515,73 +3550,73 @@
       "status": "empty"
     },
     "motorola/bangkk": {
-      "branch": "lineage-23.2",
-      "commit": "f760e91a4630ab5796c96403d011a8f4e7e6d27b",
+      "branch": "lineage-24.0",
+      "commit": "9446e89fdf018f51f54172fc292d87ad34dd7418",
       "file_count": 8,
-      "pushed_at": "2026-08-20T21:53:04Z",
+      "pushed_at": "2026-11-27T11:38:33Z",
       "status": "ok"
     },
     "motorola/bathena": {
-      "branch": "lineage-23.2",
-      "commit": "2595e576ba4c73df0568c175bcc1b1af54732f82",
+      "branch": "lineage-24.0",
+      "commit": "26c84de77d534d8eb6f2577fe96b0af3809d399f",
       "file_count": 8,
-      "pushed_at": "2026-08-06T12:44:40Z",
+      "pushed_at": "2026-11-23T22:34:39Z",
       "status": "ok"
     },
     "motorola/beckham": {
       "branch": "lineage-22.2",
-      "commit": "8770a2259fc200fd08bf45a55beeead038ca7643",
+      "commit": "3c2f6f671c9e0f78c80c6fddd53a498700912685",
       "file_count": 9,
-      "pushed_at": "2025-08-28T17:22:07Z",
+      "pushed_at": "2026-12-06T05:58:34Z",
       "status": "ok"
     },
     "motorola/berlin": {
-      "branch": "lineage-23.2",
-      "commit": "a379a28705592bcf184cc68acecf3ed62d4d70a2",
+      "branch": "lineage-24.0",
+      "commit": "231a46f59cf3ddde0363cb0568c9cfd15ae7e18c",
       "file_count": 8,
-      "pushed_at": "2026-09-12T16:14:51Z",
+      "pushed_at": "2026-11-28T23:32:09Z",
       "status": "ok"
     },
     "motorola/berlna": {
-      "branch": "lineage-23.2",
-      "commit": "4b98675ea205a7c605909ae0c48440c77ad513a6",
+      "branch": "lineage-24.0",
+      "commit": "fe76e9d5bc76dce002486e6ac7f045239a5ca0f6",
       "file_count": 8,
-      "pushed_at": "2026-09-09T04:03:28Z",
+      "pushed_at": "2026-11-29T16:12:21Z",
       "status": "ok"
     },
     "motorola/borneo": {
-      "branch": "lineage-23.2",
-      "commit": "78ce8e547c308f1c1d073e0f925b0d689818f021",
+      "branch": "lineage-24.0",
+      "commit": "264dbf4e78ce4654924ec82418896d51076ba846",
       "file_count": 8,
-      "pushed_at": "2026-08-06T12:44:45Z",
+      "pushed_at": "2026-11-23T22:35:55Z",
       "status": "ok"
     },
     "motorola/bronco": {
-      "branch": "lineage-23.2",
-      "commit": "50ee506c9243a015e21bf6646a140751afe76c06",
+      "branch": "lineage-24.0",
+      "commit": "b6974906c7aab5312610106034a02a1867a8cea5",
       "file_count": 8,
-      "pushed_at": "2026-09-23T01:16:54Z",
+      "pushed_at": "2026-11-26T20:03:31Z",
       "status": "ok"
     },
     "motorola/capri": {
-      "branch": "lineage-23.2",
-      "commit": "da1a52ed454cb43d31bfd5ac5681706ea693f190",
+      "branch": "lineage-24.0",
+      "commit": "a6c1979d4c2625d3742037b788bad76a067b7175",
       "file_count": 8,
-      "pushed_at": "2026-08-06T12:44:48Z",
+      "pushed_at": "2026-11-23T22:39:28Z",
       "status": "ok"
     },
     "motorola/caprip": {
-      "branch": "lineage-23.2",
-      "commit": "8db8dcd1161a5a58690ed2af95b3980a9d40b1a0",
+      "branch": "lineage-24.0",
+      "commit": "04e0943e2a7acb9d54646169ea35bd4160bb3c8d",
       "file_count": 8,
-      "pushed_at": "2026-08-06T12:44:52Z",
+      "pushed_at": "2026-11-23T22:42:04Z",
       "status": "ok"
     },
     "motorola/cebu": {
-      "branch": "lineage-23.2",
-      "commit": "f06d385097c93f74f56971d301132978cdf5fe4d",
+      "branch": "lineage-24.0",
+      "commit": "a58c079220af4195d5e309fcf2a095f05e1125f1",
       "file_count": 8,
-      "pushed_at": "2026-08-06T12:44:55Z",
+      "pushed_at": "2026-11-23T22:38:11Z",
       "status": "ok"
     },
     "motorola/cedric": {
@@ -3626,18 +3661,32 @@
       "pushed_at": "2018-07-24T18:47:36Z",
       "status": "ok"
     },
-    "motorola/denver": {
-      "branch": "lineage-23.2",
-      "commit": "692a418f6aa11c4ca6bd750267c8b4614f113a56",
+    "motorola/corfur": {
+      "branch": "lineage-24.0",
+      "commit": "f342f88a93581f84c69c27bc8e92ec1d08af2ecc",
       "file_count": 8,
-      "pushed_at": "2026-08-06T13:01:30Z",
+      "pushed_at": "2026-11-24T21:58:08Z",
+      "status": "ok"
+    },
+    "motorola/cypfq": {
+      "branch": "lineage-24.0",
+      "commit": "f342f88a93581f84c69c27bc8e92ec1d08af2ecc",
+      "file_count": 8,
+      "pushed_at": "2026-12-01T21:11:55Z",
+      "status": "ok"
+    },
+    "motorola/denver": {
+      "branch": "lineage-24.0",
+      "commit": "1bfddf517b6be43b33371ad2b27e60ce19504e3d",
+      "file_count": 8,
+      "pushed_at": "2026-11-23T23:06:57Z",
       "status": "ok"
     },
     "motorola/devon": {
-      "branch": "lineage-23.2",
-      "commit": "a329fdb9571538af3cfe8bf59f40c7eefdcc7af5",
+      "branch": "lineage-24.0",
+      "commit": "c5c55ad76a6969a27dbc2fdb52ce6b159e01ff7f",
       "file_count": 8,
-      "pushed_at": "2026-08-06T12:44:59Z",
+      "pushed_at": "2026-11-23T22:44:18Z",
       "status": "ok"
     },
     "motorola/droid2": {
@@ -3655,10 +3704,10 @@
       "status": "ok"
     },
     "motorola/dubai": {
-      "branch": "lineage-23.2",
-      "commit": "8995dd46866d8a62a067c382fc2a803a46c835cd",
+      "branch": "lineage-24.0",
+      "commit": "03ff95e4b5f0ee44e6408f308fb9f8b17d051620",
       "file_count": 9,
-      "pushed_at": "2026-09-25T15:12:50Z",
+      "pushed_at": "2026-11-27T22:41:54Z",
       "status": "ok"
     },
     "motorola/edison": {
@@ -3668,25 +3717,32 @@
       "pushed_at": "2016-12-27T19:42:45Z",
       "status": "ok"
     },
-    "motorola/eqs": {
-      "branch": "lineage-23.2",
-      "commit": "42c76fec0512d8dfbac3d5514111c55aec46e4a7",
+    "motorola/ellis": {
+      "branch": "lineage-24.0",
+      "commit": "6464b6eb860ac09c1aacf593a33a755a19694a96",
       "file_count": 8,
-      "pushed_at": "2026-09-07T18:02:48Z",
+      "pushed_at": "2026-11-28T18:11:25Z",
+      "status": "ok"
+    },
+    "motorola/eqs": {
+      "branch": "lineage-24.0",
+      "commit": "f5061b90eb76f4e42a9b8da01c6eb21c04d1e436",
+      "file_count": 8,
+      "pushed_at": "2026-11-03T12:01:17Z",
       "status": "ok"
     },
     "motorola/evert": {
       "branch": "lineage-22.2",
-      "commit": "7ff54a88ddb4cb507a59d3397f6cc82fe5c978b1",
+      "commit": "a8838dd4af58bc7f718bf2155f90b33a6b5c8ccb",
       "file_count": 9,
-      "pushed_at": "2025-08-28T17:22:17Z",
+      "pushed_at": "2026-12-06T06:00:21Z",
       "status": "ok"
     },
     "motorola/exynos9610-common": {
       "branch": "lineage-24.0",
-      "commit": "76fc75b4dacd4a7c823f4e7400020989e6a296cd",
+      "commit": "3b2b7a84a6668f86816858dc88cd2a32f34e3c30",
       "file_count": 12,
-      "pushed_at": "2026-09-23T19:29:20Z",
+      "pushed_at": "2026-12-06T07:28:22Z",
       "status": "ok"
     },
     "motorola/falcon": {
@@ -3698,23 +3754,23 @@
     },
     "motorola/fogo": {
       "branch": "lineage-24.0",
-      "commit": "ffbe40eb84f841fcaa64ff9f2c90cc96181fc6a6",
+      "commit": "f342f88a93581f84c69c27bc8e92ec1d08af2ecc",
       "file_count": 8,
-      "pushed_at": "2026-09-29T01:54:15Z",
+      "pushed_at": "2026-11-23T21:57:50Z",
       "status": "ok"
     },
     "motorola/fogos": {
       "branch": "lineage-24.0",
-      "commit": "29d1c503d70757e87c3f7fb7285f577febd29007",
+      "commit": "fcd0be731f83e5fb80e42be061d47b0d78f627ae",
       "file_count": 8,
-      "pushed_at": "2026-09-29T01:59:06Z",
+      "pushed_at": "2026-11-26T07:26:22Z",
       "status": "ok"
     },
     "motorola/genevn": {
-      "branch": "lineage-23.2",
-      "commit": "2949e6d355b226ad0350865719043560da2c021d",
+      "branch": "lineage-24.0",
+      "commit": "5ebcacf4ab2f68325568dedcc221bc6f72e56f88",
       "file_count": 8,
-      "pushed_at": "2026-09-17T19:30:48Z",
+      "pushed_at": "2026-11-18T19:18:16Z",
       "status": "ok"
     },
     "motorola/ghost": {
@@ -3732,24 +3788,24 @@
       "status": "ok"
     },
     "motorola/guam": {
-      "branch": "lineage-23.2",
-      "commit": "fd792868c7b412ca18d0a6e0ac8eb986472d465e",
+      "branch": "lineage-24.0",
+      "commit": "9a0e90df768026f987c12a0a36d44ae2c5206b2a",
       "file_count": 8,
-      "pushed_at": "2026-08-06T12:45:03Z",
+      "pushed_at": "2026-11-23T22:31:32Z",
       "status": "ok"
     },
     "motorola/guamna": {
-      "branch": "lineage-23.2",
-      "commit": "f0534bf1b4338ff816f017d561a501b1b299daf9",
+      "branch": "lineage-24.0",
+      "commit": "3a4a03c50e754e7946448aa8d51916731600e7f6",
       "file_count": 8,
-      "pushed_at": "2026-09-08T17:40:46Z",
+      "pushed_at": "2026-11-23T22:28:03Z",
       "status": "ok"
     },
     "motorola/guamp": {
-      "branch": "lineage-23.2",
-      "commit": "f0534bf1b4338ff816f017d561a501b1b299daf9",
+      "branch": "lineage-24.0",
+      "commit": "bc44a63fdeb6669c35d974d2b626afda1d5db777",
       "file_count": 8,
-      "pushed_at": "2026-08-06T12:45:06Z",
+      "pushed_at": "2026-11-23T22:32:59Z",
       "status": "ok"
     },
     "motorola/hannah": {
@@ -3774,17 +3830,17 @@
       "status": "ok"
     },
     "motorola/hawao": {
-      "branch": "lineage-23.2",
-      "commit": "bbcedf62dc2d6352d3a7d1a3928bd2d854042884",
+      "branch": "lineage-24.0",
+      "commit": "d32ee9d9943ce613e706ed6a338f293a11bd6f25",
       "file_count": 8,
-      "pushed_at": "2026-08-06T12:45:11Z",
+      "pushed_at": "2026-11-23T22:17:54Z",
       "status": "ok"
     },
     "motorola/ibiza": {
-      "branch": "lineage-23.2",
-      "commit": "ae18aa4554762f9e0ea16cf214ecb4d62e436afd",
+      "branch": "lineage-24.0",
+      "commit": "9c3cff612d1ca010dfa5b4418d5b82416e507a77",
       "file_count": 8,
-      "pushed_at": "2026-08-06T13:03:30Z",
+      "pushed_at": "2026-11-23T21:47:55Z",
       "status": "ok"
     },
     "motorola/jordan": {
@@ -3824,16 +3880,16 @@
     },
     "motorola/lake": {
       "branch": "lineage-22.2",
-      "commit": "dc6296f112e55eec56c284757c7caad5c716c8f1",
+      "commit": "11fc17691ae02479b601d4eb3fa3a4f6c6e26da1",
       "file_count": 9,
-      "pushed_at": "2025-08-28T17:22:24Z",
+      "pushed_at": "2026-12-06T05:58:22Z",
       "status": "ok"
     },
     "motorola/lamu": {
-      "branch": "lineage-23.2",
-      "commit": "7b565746e3ce434eb4c186949c5a8ea5fbd3d781",
+      "branch": "lineage-24.0",
+      "commit": "10b4a8610452f72d5706672e80d0a5e7767c288e",
       "file_count": 8,
-      "pushed_at": "2026-07-30T15:06:30Z",
+      "pushed_at": "2026-12-01T23:45:48Z",
       "status": "ok"
     },
     "motorola/lamu-kernels": {
@@ -3856,6 +3912,20 @@
       "file_count": 8,
       "pushed_at": "2022-11-20T08:03:33Z",
       "status": "ok"
+    },
+    "motorola/lyriq": {
+      "branch": "lineage-24.0",
+      "commit": "3ee3dee3c3e5dcf03863b9952578c25a7fbf2915",
+      "file_count": 10,
+      "pushed_at": "2026-12-04T19:14:54Z",
+      "status": "ok"
+    },
+    "motorola/lyriq-kernels": {
+      "branch": "lineage-24.0",
+      "commit": "89fb96a4ad8d770ef7b476495548b02a5037085a",
+      "file_count": 0,
+      "pushed_at": "2026-11-26T21:38:31Z",
+      "status": "empty"
     },
     "motorola/manaus": {
       "branch": "lineage-23.2",
@@ -3887,23 +3957,30 @@
     },
     "motorola/messi": {
       "branch": "lineage-22.2",
-      "commit": "5d5c172e1f95df49e83d63d59b0be8d07023e99c",
+      "commit": "406d7d0352a3e889531676ff7e4f2cd52111b919",
       "file_count": 8,
-      "pushed_at": "2025-08-28T17:22:01Z",
+      "pushed_at": "2026-12-06T05:58:29Z",
       "status": "ok"
     },
     "motorola/miami": {
-      "branch": "lineage-23.2",
-      "commit": "0f91d8022226efd3bf1e8d82143fe58a4b605fee",
+      "branch": "lineage-24.0",
+      "commit": "7f7d3793de5d99dc39e426475a4c64d7306d74d4",
       "file_count": 8,
-      "pushed_at": "2026-08-06T13:03:39Z",
+      "pushed_at": "2026-11-23T23:00:49Z",
       "status": "ok"
     },
     "motorola/milanf": {
-      "branch": "lineage-23.2",
-      "commit": "dd97fc272161d05f32c90ff2debb11a5e3f102ed",
+      "branch": "lineage-24.0",
+      "commit": "8e680a7ce568711330588394ea7b076560b89ce4",
       "file_count": 8,
-      "pushed_at": "2026-08-06T13:03:46Z",
+      "pushed_at": "2026-11-23T23:06:28Z",
+      "status": "ok"
+    },
+    "motorola/mona": {
+      "branch": "lineage-24.0",
+      "commit": "b41432100a054e1e47cb05e874e5154faa1c47ac",
+      "file_count": 8,
+      "pushed_at": "2026-11-16T19:48:14Z",
       "status": "ok"
     },
     "motorola/montana": {
@@ -3999,16 +4076,23 @@
     },
     "motorola/msm8998-common": {
       "branch": "lineage-22.2",
-      "commit": "ae6f229637962cb3815d6bb539910b337c4ff782",
+      "commit": "e303a51d2f21ab37cd76b45a004720f68e46699a",
       "file_count": 15,
-      "pushed_at": "2026-04-26T02:25:05Z",
+      "pushed_at": "2026-10-02T17:28:20Z",
+      "status": "ok"
+    },
+    "motorola/mt6765-common": {
+      "branch": "lineage-24.0",
+      "commit": "72535a4451fd82a0a1d0706ddd580546e4a86ada",
+      "file_count": 8,
+      "pushed_at": "2026-12-01T15:25:35Z",
       "status": "ok"
     },
     "motorola/mt6768-common": {
-      "branch": "lineage-23.2",
-      "commit": "9646fa5027ce562f91119a4f6d374499be804fed",
+      "branch": "lineage-24.0",
+      "commit": "9c60284e144fa94ae17bf4ffc1c3ed84195c086e",
       "file_count": 7,
-      "pushed_at": "2026-09-17T15:54:46Z",
+      "pushed_at": "2026-11-26T19:31:29Z",
       "status": "ok"
     },
     "motorola/mt6879-common": {
@@ -4019,17 +4103,17 @@
       "status": "ok"
     },
     "motorola/nairo": {
-      "branch": "lineage-23.2",
-      "commit": "6369c7974ded20ceea2ab9fffe672e92edd6558f",
+      "branch": "lineage-24.0",
+      "commit": "8366885f8cd99e20862132a7190ba93a1d614db7",
       "file_count": 8,
-      "pushed_at": "2026-09-14T11:43:20Z",
+      "pushed_at": "2026-12-04T14:39:26Z",
       "status": "ok"
     },
     "motorola/nash": {
       "branch": "lineage-22.2",
-      "commit": "08e83bdbd25fdd3778f8480cab84aa8e55b2a24e",
+      "commit": "9528255d1b791136ce75f84cfe39d6a372a3fda2",
       "file_count": 8,
-      "pushed_at": "2025-08-28T17:21:53Z",
+      "pushed_at": "2026-12-06T05:58:16Z",
       "status": "ok"
     },
     "motorola/nio": {
@@ -4103,10 +4187,10 @@
       "status": "ok"
     },
     "motorola/penang": {
-      "branch": "lineage-22.2",
-      "commit": "d4948e8be392232c386ac94f6234d147dbc60c3d",
+      "branch": "lineage-24.0",
+      "commit": "ffbe40eb84f841fcaa64ff9f2c90cc96181fc6a6",
       "file_count": 8,
-      "pushed_at": "2026-09-23T00:16:09Z",
+      "pushed_at": "2026-10-15T20:42:23Z",
       "status": "ok"
     },
     "motorola/peregrine": {
@@ -4152,10 +4236,10 @@
       "status": "ok"
     },
     "motorola/racer": {
-      "branch": "lineage-23.2",
-      "commit": "b8c530e4fa4169a02cdb6d1bfbff5dd2dd654377",
+      "branch": "lineage-24.0",
+      "commit": "06544723a9311a0515494718740467a27bb7e594",
       "file_count": 8,
-      "pushed_at": "2026-09-14T11:43:31Z",
+      "pushed_at": "2026-12-04T14:43:58Z",
       "status": "ok"
     },
     "motorola/rhannah": {
@@ -4166,17 +4250,17 @@
       "status": "ok"
     },
     "motorola/rhode": {
-      "branch": "lineage-23.2",
-      "commit": "6e757ba4a1be4bdf5c8db37192b17fa1d47a8bd8",
+      "branch": "lineage-24.0",
+      "commit": "65706381a40edbfa93934c32f1a8de258734aed9",
       "file_count": 8,
-      "pushed_at": "2026-09-22T21:26:47Z",
+      "pushed_at": "2026-11-23T22:44:47Z",
       "status": "ok"
     },
     "motorola/rhodep": {
-      "branch": "lineage-23.2",
-      "commit": "0d99d4a8a23360a5acf1d9546203ac139cd3da3d",
+      "branch": "lineage-24.0",
+      "commit": "2888749acd3db629a09b171971af3d8fac9dd051",
       "file_count": 8,
-      "pushed_at": "2026-08-06T13:03:52Z",
+      "pushed_at": "2026-11-23T23:11:44Z",
       "status": "ok"
     },
     "motorola/river": {
@@ -4186,11 +4270,18 @@
       "pushed_at": "2025-08-26T21:08:09Z",
       "status": "ok"
     },
+    "motorola/roadstr": {
+      "branch": "lineage-24.0",
+      "commit": "0f699850e8a2d30c717881f5e7f9a7aa0a3f61e1",
+      "file_count": 7,
+      "pushed_at": "2026-11-30T19:46:16Z",
+      "status": "ok"
+    },
     "motorola/rtwo": {
-      "branch": "lineage-23.2",
-      "commit": "e0c2b53fc1a49105014e95512bc6d6fea7741c4f",
+      "branch": "lineage-24.0",
+      "commit": "124abb4543b113b0a50b2574aa544f1aaaffea79",
       "file_count": 9,
-      "pushed_at": "2026-09-16T03:18:40Z",
+      "pushed_at": "2026-11-27T22:41:43Z",
       "status": "ok"
     },
     "motorola/sdm632-common": {
@@ -4230,65 +4321,79 @@
     },
     "motorola/sm6225-common": {
       "branch": "lineage-24.0",
-      "commit": "78b952f93518b0c97e69b678ff44b21e4f3fccdb",
+      "commit": "318dccdb5103a52b3f97264f839cf7de846c65c6",
       "file_count": 6,
-      "pushed_at": "2026-09-28T21:53:50Z",
+      "pushed_at": "2026-12-01T19:09:52Z",
       "status": "ok"
     },
     "motorola/sm6375-common": {
       "branch": "lineage-24.0",
-      "commit": "08b6b50ba78bfb545bd93314ce56e36936c7102a",
+      "commit": "ea3f75db6a3e037ed4286c0890ffb433072e0540",
       "file_count": 6,
-      "pushed_at": "2026-09-29T01:54:31Z",
+      "pushed_at": "2026-11-26T07:26:36Z",
+      "status": "ok"
+    },
+    "motorola/sm6475-common": {
+      "branch": "lineage-24.0",
+      "commit": "a0fe3968b045102f9892c27e5ecc611972eab49f",
+      "file_count": 6,
+      "pushed_at": "2026-12-03T17:05:40Z",
       "status": "ok"
     },
     "motorola/sm7250-common": {
       "branch": "lineage-24.0",
-      "commit": "b919da999e7aebb5973db8bc54a12959e3e792d0",
+      "commit": "00d99eeea92c9af4ff7afed9a3c61d84cc12cec6",
       "file_count": 7,
-      "pushed_at": "2026-09-19T06:43:32Z",
+      "pushed_at": "2026-11-08T07:43:26Z",
       "status": "ok"
     },
     "motorola/sm7325-common": {
       "branch": "lineage-24.0",
-      "commit": "968c855570c5a3032ec23bd9f6ace311532225d8",
+      "commit": "3782a85e0480943e40d9bf6dc4e7197a4d99df13",
       "file_count": 6,
-      "pushed_at": "2026-09-27T14:28:00Z",
+      "pushed_at": "2026-11-30T17:33:41Z",
       "status": "ok"
     },
     "motorola/sm7435-common": {
       "branch": "lineage-24.0",
-      "commit": "1578fae6fc9eeab310ab4dbef3ef6b49a3166296",
+      "commit": "922a22ac24cf14d6017a92e5d3d3ac31a8da0f5b",
       "file_count": 6,
-      "pushed_at": "2026-09-29T00:26:07Z",
+      "pushed_at": "2026-11-18T19:19:51Z",
       "status": "ok"
     },
     "motorola/sm8250-common": {
       "branch": "lineage-24.0",
-      "commit": "7beffc7ced5d89931ca33a0ca563ff0b0bb3986e",
+      "commit": "a93734e1c5d9638a61ca5aa73b5d03277f01415d",
       "file_count": 7,
-      "pushed_at": "2026-09-06T05:25:00Z",
+      "pushed_at": "2026-12-06T06:24:20Z",
       "status": "ok"
     },
     "motorola/sm8475-common": {
       "branch": "lineage-24.0",
-      "commit": "6be51bf5d80096ea00fc8e373df844d0427ffeea",
+      "commit": "57776ce8293e7f020fdec4a07dccd7389ea3a753",
       "file_count": 6,
-      "pushed_at": "2026-09-28T05:13:02Z",
+      "pushed_at": "2026-12-01T22:40:33Z",
       "status": "ok"
     },
     "motorola/sm8550-common": {
       "branch": "lineage-24.0",
-      "commit": "8be8899d2cbaa64ed7597fc6d0709d363e1c3bbd",
+      "commit": "51ead106196a331166b9242cfb74c04a42e5bcc6",
       "file_count": 6,
-      "pushed_at": "2026-09-24T17:42:22Z",
+      "pushed_at": "2026-11-28T12:51:36Z",
+      "status": "ok"
+    },
+    "motorola/sm8750-common": {
+      "branch": "lineage-24.0",
+      "commit": "4954b51eb5d4eb960ec054686223f09265e2c9c4",
+      "file_count": 5,
+      "pushed_at": "2026-12-05T20:21:50Z",
       "status": "ok"
     },
     "motorola/smith": {
-      "branch": "lineage-22.1",
-      "commit": "394ded5f437400dfb248a9883e57eb6151e60716",
-      "file_count": 10,
-      "pushed_at": "2026-09-26T02:14:35Z",
+      "branch": "lineage-24.0",
+      "commit": "36bfca63ad01ef6eb095c5cdb00a07098ff98b9f",
+      "file_count": 8,
+      "pushed_at": "2026-11-06T20:45:10Z",
       "status": "ok"
     },
     "motorola/solana": {
@@ -4362,10 +4467,10 @@
       "status": "ok"
     },
     "motorola/tundra": {
-      "branch": "lineage-23.2",
-      "commit": "561811089e11c7cbd23d235390ae4040fee98940",
+      "branch": "lineage-24.0",
+      "commit": "0977351a2b80826d0ffe5a1fd20a3583d5700ee8",
       "file_count": 9,
-      "pushed_at": "2026-09-09T03:56:14Z",
+      "pushed_at": "2026-11-27T22:42:20Z",
       "status": "ok"
     },
     "motorola/umts_spyder": {
@@ -4391,9 +4496,9 @@
     },
     "motorola/xpeng": {
       "branch": "lineage-24.0",
-      "commit": "b4ea50b824df2e76326d2cb57b55773eb02c3876",
+      "commit": "96fcd895a42960a4054d4c4cdf6235987167aedc",
       "file_count": 9,
-      "pushed_at": "2026-09-27T21:32:54Z",
+      "pushed_at": "2026-11-28T23:32:12Z",
       "status": "ok"
     },
     "motorola/xt1053": {
@@ -4502,10 +4607,10 @@
       "status": "ok"
     },
     "nokia/b2n": {
-      "branch": "lineage-22.2",
-      "commit": "24e02087a45c3759eaba06435c15dc1cee752814",
+      "branch": "lineage-24.0",
+      "commit": "2a67fd54a89e3b923ba238611daac9bce4d10d06",
       "file_count": 7,
-      "pushed_at": "2026-03-31T17:55:53Z",
+      "pushed_at": "2026-11-05T05:39:09Z",
       "status": "ok"
     },
     "nokia/drg": {
@@ -4537,17 +4642,17 @@
       "status": "ok"
     },
     "nokia/pl2": {
-      "branch": "lineage-22.2",
-      "commit": "1a2e081500ff8dca1f46bed71bb03ac40a27660c",
+      "branch": "lineage-24.0",
+      "commit": "c9726f03e45f0493ef84e8f40907ff3d3b8f2da4",
       "file_count": 7,
-      "pushed_at": "2026-03-31T11:27:55Z",
+      "pushed_at": "2026-11-23T00:52:57Z",
       "status": "ok"
     },
     "nokia/sdm660-common": {
-      "branch": "lineage-22.2",
-      "commit": "6021c4799f9df86d27809787e0e7758a09520907",
+      "branch": "lineage-24.0",
+      "commit": "8918c603ddab83ee2f3204b6deb9e9be1c61b84b",
       "file_count": 8,
-      "pushed_at": "2026-04-02T02:45:17Z",
+      "pushed_at": "2026-11-25T12:34:51Z",
       "status": "ok"
     },
     "nothing/pong": {
@@ -4558,10 +4663,10 @@
       "status": "ok"
     },
     "nothing/spacewar": {
-      "branch": "lineage-23.2",
-      "commit": "12105288a84b60468577c6e8ccaf410324d8033b",
+      "branch": "lineage-24.0",
+      "commit": "02595ffcc113f6664f87772cdbeedc30c74267f2",
       "file_count": 7,
-      "pushed_at": "2026-09-17T08:46:00Z",
+      "pushed_at": "2026-10-31T13:17:55Z",
       "status": "ok"
     },
     "nubia/msm8998-common": {
@@ -4587,16 +4692,16 @@
     },
     "nubia/nx563j": {
       "branch": "lineage-22.2",
-      "commit": "a0cc35e3839c7f26a0b297b0447165457f28cb8e",
+      "commit": "f9e0f008fb4c5add48846e409a9f896eaf7f46fd",
       "file_count": 8,
-      "pushed_at": "2025-08-26T13:43:26Z",
+      "pushed_at": "2026-11-28T16:33:15Z",
       "status": "ok"
     },
     "nubia/nx606j": {
       "branch": "lineage-22.2",
-      "commit": "bf7d7951a81bb3e010a39c36512d2f5f8a552af3",
+      "commit": "b166d199c3f77e0b5b5c484832c721405893de4e",
       "file_count": 8,
-      "pushed_at": "2026-08-07T08:46:16Z",
+      "pushed_at": "2026-12-03T18:05:15Z",
       "status": "ok"
     },
     "nubia/nx609j": {
@@ -4663,17 +4768,17 @@
       "status": "empty"
     },
     "nubia/tp1803": {
-      "branch": "lineage-23.2",
-      "commit": "1e3ac445b13ab4a9bc4c43703e59f9c4882bcdec",
+      "branch": "lineage-24.0",
+      "commit": "4411e44927ad77ecf4fe6d1fa72a358af06debb7",
       "file_count": 9,
-      "pushed_at": "2026-08-30T17:41:19Z",
+      "pushed_at": "2026-11-06T01:45:53Z",
       "status": "ok"
     },
     "nvidia/concord": {
-      "branch": "lineage-23.2",
-      "commit": "42bf2b7f0f6e40b31dd2b0fa94eaf84fb93f22ed",
+      "branch": "lineage-24.0",
+      "commit": "65701c9dde31ed0ffc25e15a2c9617cfc470d3b8",
       "file_count": 12,
-      "pushed_at": "2026-09-23T05:51:06Z",
+      "pushed_at": "2026-12-06T05:50:27Z",
       "status": "ok"
     },
     "nvidia/concord_tab": {
@@ -4691,10 +4796,10 @@
       "status": "ok"
     },
     "nvidia/foster": {
-      "branch": "lineage-23.2",
-      "commit": "aa1bf701c00a4febfd64a91ddc82b4a5af600b53",
+      "branch": "lineage-24.0",
+      "commit": "ddaf73b54ad6970daf51e2ed5e605c2f1ae5788f",
       "file_count": 9,
-      "pushed_at": "2026-09-23T05:51:29Z",
+      "pushed_at": "2026-12-01T07:11:29Z",
       "status": "ok"
     },
     "nvidia/foster_tab": {
@@ -4705,10 +4810,10 @@
       "status": "ok"
     },
     "nvidia/galen": {
-      "branch": "lineage-23.2",
-      "commit": "c40070db6e3a9f189081863e28db231983a3b512",
+      "branch": "lineage-24.0",
+      "commit": "7c4ae43b8a2f6c4e233f8090bada32ba8854d6a8",
       "file_count": 8,
-      "pushed_at": "2026-09-23T05:51:13Z",
+      "pushed_at": "2026-12-01T07:07:53Z",
       "status": "ok"
     },
     "nvidia/galen_tab": {
@@ -4754,10 +4859,10 @@
       "status": "ok"
     },
     "nvidia/porg": {
-      "branch": "lineage-23.2",
-      "commit": "0ad22210bf2dda73335615730cbf5e3ee44ea69f",
+      "branch": "lineage-24.0",
+      "commit": "c88207549549ee47949b2660a17c2988a6474034",
       "file_count": 5,
-      "pushed_at": "2026-08-26T18:57:58Z",
+      "pushed_at": "2026-12-01T07:13:21Z",
       "status": "ok"
     },
     "nvidia/porg_tab": {
@@ -4768,10 +4873,10 @@
       "status": "ok"
     },
     "nvidia/quill": {
-      "branch": "lineage-23.2",
-      "commit": "6f083b09eb0738171d9613504301cfd06c9e676a",
+      "branch": "lineage-24.0",
+      "commit": "691642152811cb2432d025ebfab6ff878dd532ce",
       "file_count": 7,
-      "pushed_at": "2026-09-23T05:51:20Z",
+      "pushed_at": "2026-12-01T07:09:00Z",
       "status": "ok"
     },
     "nvidia/quill_tab": {
@@ -4825,37 +4930,37 @@
     },
     "nvidia/t186-common": {
       "branch": "lineage-24.0",
-      "commit": "92ecc142c3375385cc12aca3535922c4b2dfd71f",
+      "commit": "777ee21402475fa45004a23534ff9b1b6e971343",
       "file_count": 5,
-      "pushed_at": "2026-08-14T22:12:14Z",
+      "pushed_at": "2026-11-24T05:03:04Z",
       "status": "ok"
     },
     "nvidia/t194-common": {
       "branch": "lineage-24.0",
-      "commit": "b896b72a8c48e45d30ed9661f89739d8e8d67c60",
+      "commit": "7c64e3f4c4b1b79b8cad6bb6869f3e580a2d3086",
       "file_count": 5,
-      "pushed_at": "2026-08-14T22:12:23Z",
+      "pushed_at": "2026-11-24T05:03:13Z",
       "status": "ok"
     },
     "nvidia/t210-common": {
       "branch": "lineage-24.0",
-      "commit": "c2c9cd3f3c3971af110a2a4d2cd7878b74fdec6d",
+      "commit": "bdeb3dfb420799ac5c15b25afa2ddc6a75b9fa13",
       "file_count": 5,
-      "pushed_at": "2026-09-29T00:41:29Z",
+      "pushed_at": "2026-11-30T22:28:31Z",
       "status": "ok"
     },
     "nvidia/t234-common": {
       "branch": "lineage-24.0",
-      "commit": "f93af25beffa2e7e4f948dd161f2844fc5f6d404",
+      "commit": "d229b1bc2abe61d2d63a78763cbb3b6b30bf9660",
       "file_count": 5,
-      "pushed_at": "2026-08-14T22:12:31Z",
+      "pushed_at": "2026-12-06T05:54:04Z",
       "status": "ok"
     },
     "nvidia/tegra-common": {
       "branch": "lineage-24.0",
-      "commit": "dbfa4e2527cab60b85e7e98fee52c4f1b2025f7a",
+      "commit": "e256f32db49307555e114fb2bbd55225fc3540fb",
       "file_count": 3,
-      "pushed_at": "2026-09-23T18:42:16Z",
+      "pushed_at": "2026-12-06T07:47:44Z",
       "status": "ok"
     },
     "nvidia/touch": {
@@ -4866,38 +4971,38 @@
       "status": "ok"
     },
     "oneplus/aston": {
-      "branch": "lineage-23.2",
-      "commit": "c87144bac8586c122dada16b1bd0f649a56652a4",
-      "file_count": 8,
-      "pushed_at": "2026-07-04T12:15:34Z",
+      "branch": "lineage-24.0",
+      "commit": "f97e78ddd25146d5d362f3fb8ad30662ac55ff38",
+      "file_count": 7,
+      "pushed_at": "2026-12-04T11:23:59Z",
       "status": "ok"
     },
     "oneplus/astonc": {
-      "branch": "lineage-23.2",
-      "commit": "12b7479df888c4dc0bb82a2e6bb3463f49d0307e",
-      "file_count": 8,
-      "pushed_at": "2026-07-04T12:15:44Z",
+      "branch": "lineage-24.0",
+      "commit": "9b66d5b8e22339329064ad14007b86ac62747cc9",
+      "file_count": 7,
+      "pushed_at": "2026-12-04T11:23:53Z",
       "status": "ok"
     },
     "oneplus/audi": {
       "branch": "lineage-23.2",
-      "commit": "7bf2d1454546f581e18cfafee8c2b0d4ac9bd180",
-      "file_count": 8,
-      "pushed_at": "2026-08-16T15:09:31Z",
+      "commit": "79b01db69a593d54035c6edadbb2f645e4c48b74",
+      "file_count": 7,
+      "pushed_at": "2026-10-03T21:43:42Z",
       "status": "ok"
     },
     "oneplus/avalon": {
-      "branch": "lineage-23.2",
-      "commit": "2d6bf3bfae392f5c7e66f12681121badb2d2be2d",
-      "file_count": 8,
-      "pushed_at": "2026-07-19T18:12:19Z",
+      "branch": "lineage-24.0",
+      "commit": "71b43a656e53aada95769d672b6894cd6930a8a6",
+      "file_count": 7,
+      "pushed_at": "2026-12-06T06:44:31Z",
       "status": "ok"
     },
     "oneplus/avicii": {
-      "branch": "lineage-22.1",
-      "commit": "3f1270c2871e9893332073eb0f8f5f9499abbf13",
-      "file_count": 9,
-      "pushed_at": "2026-01-02T22:00:18Z",
+      "branch": "lineage-24.0",
+      "commit": "b6a7771e08955c9b7c0ed57bbabfb5e321a551c5",
+      "file_count": 8,
+      "pushed_at": "2026-11-28T11:48:36Z",
       "status": "ok"
     },
     "oneplus/bacon": {
@@ -4908,17 +5013,17 @@
       "status": "ok"
     },
     "oneplus/benz": {
-      "branch": "lineage-23.2",
-      "commit": "84c4e9fd1864d191a5743e035b84c0293964b864",
-      "file_count": 8,
-      "pushed_at": "2026-06-21T17:38:58Z",
+      "branch": "lineage-24.0",
+      "commit": "ee181553b46cde508df9932e63f9ccc16c7ed1bf",
+      "file_count": 7,
+      "pushed_at": "2026-12-04T11:23:52Z",
       "status": "ok"
     },
     "oneplus/billie": {
-      "branch": "lineage-23.2",
-      "commit": "9498472e097ecd7f81b1087800bd697259962e8f",
+      "branch": "lineage-24.0",
+      "commit": "278b13909415894b46b62c80fddcf8ce3c14c939",
       "file_count": 9,
-      "pushed_at": "2026-09-16T08:27:50Z",
+      "pushed_at": "2026-11-07T14:26:34Z",
       "status": "ok"
     },
     "oneplus/billie2": {
@@ -4929,10 +5034,10 @@
       "status": "ok"
     },
     "oneplus/caihong": {
-      "branch": "lineage-23.2",
-      "commit": "04eea88db20ef8982e61d510ce7ae59b9ffe6ec7",
-      "file_count": 8,
-      "pushed_at": "2026-07-19T11:28:35Z",
+      "branch": "lineage-24.0",
+      "commit": "a42b9d72a6e92deeb76489a81eb0a09d9d20ff57",
+      "file_count": 7,
+      "pushed_at": "2026-11-28T06:06:14Z",
       "status": "ok"
     },
     "oneplus/cheeseburger": {
@@ -4958,16 +5063,16 @@
     },
     "oneplus/dodge": {
       "branch": "lineage-24.0",
-      "commit": "75c3a614086d78db259a5794ec38b3e929d80554",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
       "file_count": 7,
-      "pushed_at": "2026-09-28T20:49:43Z",
+      "pushed_at": "2026-12-05T14:32:16Z",
       "status": "ok"
     },
     "oneplus/dre": {
-      "branch": "lineage-23.2",
-      "commit": "cae7be6e63f386bdb9f82b52641c497fd3480941",
+      "branch": "lineage-24.0",
+      "commit": "895cd3ddaebea3b7c1283cbfa9c4363a7244e15f",
       "file_count": 8,
-      "pushed_at": "2026-09-04T15:07:36Z",
+      "pushed_at": "2026-12-03T18:19:41Z",
       "status": "ok"
     },
     "oneplus/dumpling": {
@@ -4977,32 +5082,39 @@
       "pushed_at": "2025-07-21T02:54:54Z",
       "status": "ok"
     },
-    "oneplus/enchilada": {
-      "branch": "lineage-23.2",
-      "commit": "11af130c3356ae736b16fd788a1070d9a1e3fad9",
+    "oneplus/ebba": {
+      "branch": "lineage-24.0",
+      "commit": "0bb74857f87ffb40d36841fe0ef5f6c86e36f381",
       "file_count": 8,
-      "pushed_at": "2026-03-08T19:01:27Z",
+      "pushed_at": "2026-11-28T11:58:03Z",
+      "status": "ok"
+    },
+    "oneplus/enchilada": {
+      "branch": "lineage-24.0",
+      "commit": "d531612f650e7bdc81b40f13cf2f074c554174b7",
+      "file_count": 8,
+      "pushed_at": "2026-10-30T15:58:02Z",
       "status": "ok"
     },
     "oneplus/erhai": {
       "branch": "lineage-24.0",
-      "commit": "5539cd06eef5bfa647c86f971137c8c2e6ca2577",
+      "commit": "9a7e7d6113294e49fc910f10da6ba4375601c749",
       "file_count": 7,
-      "pushed_at": "2026-09-28T20:50:24Z",
+      "pushed_at": "2026-12-05T09:51:11Z",
       "status": "ok"
     },
     "oneplus/fairlady": {
       "branch": "lineage-24.0",
-      "commit": "c529dddc06ad55e84b05572fd37d748fd314d0ed",
+      "commit": "844937fe11ad4df5f5261b1ee9053093cb63c87d",
       "file_count": 7,
-      "pushed_at": "2026-09-28T22:36:05Z",
+      "pushed_at": "2026-11-29T09:41:51Z",
       "status": "ok"
     },
     "oneplus/fajita": {
-      "branch": "lineage-23.2",
-      "commit": "63e45b838bb6707012f0eb8e39876c72552e3da2",
+      "branch": "lineage-24.0",
+      "commit": "de6df69576e5ba3d8fbbade35eeed864de6883f6",
       "file_count": 8,
-      "pushed_at": "2026-03-08T19:01:44Z",
+      "pushed_at": "2026-11-15T17:06:36Z",
       "status": "ok"
     },
     "oneplus/giulia": {
@@ -5034,101 +5146,108 @@
       "status": "ok"
     },
     "oneplus/gunnar": {
-      "branch": "lineage-23.2",
-      "commit": "76d4573825bb11b1d3a11df6d4cd0f7fca846820",
+      "branch": "lineage-24.0",
+      "commit": "b8d136148691628e8c4bcfb4a28bb472954b2669",
       "file_count": 8,
-      "pushed_at": "2026-09-17T14:21:29Z",
+      "pushed_at": "2026-12-04T11:24:00Z",
       "status": "ok"
     },
     "oneplus/hotdog": {
-      "branch": "lineage-23.2",
-      "commit": "e0f3e9d17ec069ba7c9fd9d1be2dab08e0c03a48",
+      "branch": "lineage-24.0",
+      "commit": "7ef4c9a23cdf7bd079325b54eaab180ab147bee6",
       "file_count": 8,
-      "pushed_at": "2026-09-15T12:28:10Z",
+      "pushed_at": "2026-10-31T17:36:57Z",
       "status": "ok"
     },
     "oneplus/hotdogb": {
-      "branch": "lineage-23.2",
-      "commit": "3005df7a67f212a9083a6ecee7ec8943b58bae37",
+      "branch": "lineage-24.0",
+      "commit": "71768c77ded9885479c1335b07d92bcda9569219",
       "file_count": 8,
-      "pushed_at": "2026-09-15T12:28:12Z",
+      "pushed_at": "2026-10-18T18:19:12Z",
       "status": "ok"
     },
     "oneplus/hummer": {
-      "branch": "lineage-23.2",
-      "commit": "2413612da7a0625e1f9e1a92f6539180c464d50f",
+      "branch": "lineage-24.0",
+      "commit": "3161208d9a3099365c1317c6d26f54aa9023e20a",
       "file_count": 7,
-      "pushed_at": "2026-09-26T14:20:18Z",
+      "pushed_at": "2026-12-05T09:51:48Z",
+      "status": "ok"
+    },
+    "oneplus/iceland": {
+      "branch": "lineage-24.0",
+      "commit": "5ac88d24f08f2ae43d8b86541a11cb593a8500d5",
+      "file_count": 7,
+      "pushed_at": "2026-11-27T10:21:24Z",
       "status": "ok"
     },
     "oneplus/infiniti": {
       "branch": "lineage-24.0",
-      "commit": "d56ed5fa8035961ecab8ae067061e20dc0a8f560",
+      "commit": "f75ef820b2a7310570f37af7394af0589b41276c",
       "file_count": 7,
-      "pushed_at": "2026-09-28T22:36:43Z",
+      "pushed_at": "2026-11-24T22:41:48Z",
       "status": "ok"
     },
     "oneplus/instantnoodle": {
-      "branch": "lineage-23.2",
-      "commit": "78968fcd1ba37e69436b1855c99a7e3da8738162",
+      "branch": "lineage-24.0",
+      "commit": "674e9026b7416d4a3664ebd07a0b975d6a1a0668",
       "file_count": 8,
-      "pushed_at": "2026-08-06T12:10:17Z",
+      "pushed_at": "2026-10-30T19:10:03Z",
       "status": "ok"
     },
     "oneplus/instantnoodlep": {
-      "branch": "lineage-23.2",
-      "commit": "f8fccb8f5ad96ac5b310692e4642d074a104c731",
+      "branch": "lineage-24.0",
+      "commit": "4187bfac8b4254754954971f735a88015a8d735d",
       "file_count": 8,
-      "pushed_at": "2026-08-18T22:00:19Z",
+      "pushed_at": "2026-10-30T19:10:11Z",
       "status": "ok"
     },
     "oneplus/kebab": {
-      "branch": "lineage-23.2",
-      "commit": "533c498e1df893fc433743d6f4dfd18e31aa8435",
+      "branch": "lineage-24.0",
+      "commit": "57fb7d1ca3860ac841d951893073ceaaf5dfdc77",
       "file_count": 8,
-      "pushed_at": "2026-08-31T09:38:45Z",
+      "pushed_at": "2026-11-07T11:31:09Z",
       "status": "ok"
     },
     "oneplus/ktm": {
-      "branch": "lineage-23.2",
-      "commit": "e755ac57ecc61f7b8a6d8daf729d2c1b8e575426",
+      "branch": "lineage-24.0",
+      "commit": "ad3a87a48d3a413efe451aae8652b78906459ffd",
       "file_count": 7,
-      "pushed_at": "2026-09-26T14:19:29Z",
+      "pushed_at": "2026-12-05T09:51:41Z",
       "status": "ok"
     },
     "oneplus/larry": {
-      "branch": "lineage-23.2",
-      "commit": "3a6d07128372207cf26dda1bf3fa0bde5f7b500b",
+      "branch": "lineage-24.0",
+      "commit": "c61f542b529d561e8b4e1d2dcf33027e437c3740",
       "file_count": 7,
-      "pushed_at": "2026-09-17T02:56:50Z",
+      "pushed_at": "2026-10-30T06:49:25Z",
       "status": "ok"
     },
     "oneplus/lemonade": {
-      "branch": "lineage-23.2",
-      "commit": "e8403ebb99b6141b2b9d523a913cbcdd6855836a",
+      "branch": "lineage-24.0",
+      "commit": "5fc83c86c00cf5593136fd6d14a148a6f3734658",
       "file_count": 8,
-      "pushed_at": "2026-07-25T16:50:28Z",
+      "pushed_at": "2026-11-15T23:31:15Z",
       "status": "ok"
     },
     "oneplus/lemonadep": {
-      "branch": "lineage-23.2",
-      "commit": "07728a70f2564788029b153354cef27d15d3e457",
+      "branch": "lineage-24.0",
+      "commit": "8a129d327148b573543c9032628e23eb212c1950",
       "file_count": 8,
-      "pushed_at": "2026-07-25T16:31:43Z",
+      "pushed_at": "2026-11-05T20:20:23Z",
       "status": "ok"
     },
     "oneplus/lemonades": {
-      "branch": "lineage-23.2",
-      "commit": "1ba0f06922a6c23852906d0cdcf7c0479e0e83da",
+      "branch": "lineage-24.0",
+      "commit": "6e55a60bb670dcf01cd634cebcabebda85fba96b",
       "file_count": 8,
-      "pushed_at": "2026-08-31T09:38:52Z",
+      "pushed_at": "2026-11-07T11:31:12Z",
       "status": "ok"
     },
     "oneplus/lexus": {
-      "branch": "lineage-23.2",
-      "commit": "fc0a5008f113b802f46fa24a447301c4dc80f38a",
-      "file_count": 8,
-      "pushed_at": "2026-07-29T08:38:33Z",
+      "branch": "lineage-24.0",
+      "commit": "ceef507e46ec4171146add68c49f0a21cd0eb3c7",
+      "file_count": 7,
+      "pushed_at": "2026-12-03T11:18:15Z",
       "status": "ok"
     },
     "oneplus/martini": {
@@ -5167,10 +5286,10 @@
       "status": "ok"
     },
     "oneplus/oscaro": {
-      "branch": "lineage-23.2",
-      "commit": "cc3cdfe0cbab52a99923ebade88c936493284be6",
+      "branch": "lineage-24.0",
+      "commit": "72187cc66407b50d4ccd8057eeaf770283fe41ac",
       "file_count": 8,
-      "pushed_at": "2026-09-17T02:59:23Z",
+      "pushed_at": "2026-10-30T04:23:42Z",
       "status": "ok"
     },
     "oneplus/ovaltine": {
@@ -5180,46 +5299,60 @@
       "pushed_at": "2025-01-29T17:36:32Z",
       "status": "empty"
     },
+    "oneplus/paganic": {
+      "branch": "lineage-24.0",
+      "commit": "87f33cbd0c42f861f9fe9307d6483be07f1dfb3b",
+      "file_count": 7,
+      "pushed_at": "2026-12-06T09:14:03Z",
+      "status": "ok"
+    },
     "oneplus/salami": {
       "branch": "lineage-24.0",
-      "commit": "ba39228718c28c8aa0e46c48f89f9e8ba9450467",
+      "commit": "3e9eb64e00859402b8c00b199035ea8c32317b59",
       "file_count": 7,
-      "pushed_at": "2026-09-28T20:32:10Z",
+      "pushed_at": "2026-12-05T23:10:27Z",
       "status": "ok"
     },
     "oneplus/sdm845-common": {
-      "branch": "lineage-23.2",
-      "commit": "ed71e26a59ddca84832c6b0a9c2e2079198fcd2a",
+      "branch": "lineage-24.0",
+      "commit": "07a63c51458fd379baeefb6cb09d09c4a4e8cb46",
       "file_count": 8,
-      "pushed_at": "2026-09-11T10:22:35Z",
+      "pushed_at": "2026-11-29T14:30:32Z",
       "status": "ok"
     },
     "oneplus/sm6375-common": {
       "branch": "lineage-24.0",
-      "commit": "b9de2fcbb26e1e3b136d664a74f9b8a541a8ccd0",
+      "commit": "16a0967e6b5a4a23aa35e1bf857e84c543733db7",
       "file_count": 7,
-      "pushed_at": "2026-09-17T02:55:08Z",
+      "pushed_at": "2026-10-30T06:56:15Z",
+      "status": "ok"
+    },
+    "oneplus/sm7250-common": {
+      "branch": "lineage-24.0",
+      "commit": "b91f137e20d0b9eaa1bf67faadd14c35f071a9fe",
+      "file_count": 6,
+      "pushed_at": "2026-12-04T11:23:51Z",
       "status": "ok"
     },
     "oneplus/sm8150-common": {
       "branch": "lineage-24.0",
-      "commit": "6cdabfa3f3c930975f6e1ac0916a2251610add65",
+      "commit": "6d062f42e64ac6878006ffca3234bd0043af3f8c",
       "file_count": 6,
-      "pushed_at": "2026-09-18T08:18:24Z",
+      "pushed_at": "2026-12-05T18:59:53Z",
       "status": "ok"
     },
     "oneplus/sm8250-common": {
       "branch": "lineage-24.0",
-      "commit": "97cc8701359f2554225d0761e3f285311b27dd95",
+      "commit": "911bec59a23a2608cf3bba25b0153a41111a8f63",
       "file_count": 6,
-      "pushed_at": "2026-09-13T17:10:34Z",
+      "pushed_at": "2026-12-04T11:23:58Z",
       "status": "ok"
     },
     "oneplus/sm8350-common": {
       "branch": "lineage-24.0",
-      "commit": "88ef16a01303b36544633ee55c2d9bf413d4bd3c",
+      "commit": "f0217a1bb7c787ce0cb476e7c9c4b81752ea2d9c",
       "file_count": 6,
-      "pushed_at": "2026-09-16T22:00:19Z",
+      "pushed_at": "2026-12-04T11:23:55Z",
       "status": "ok"
     },
     "oneplus/sm8450-common": {
@@ -5231,44 +5364,58 @@
     },
     "oneplus/sm8550-common": {
       "branch": "lineage-24.0",
-      "commit": "abb530767d5719f7089f860c2242c65c222d9bde",
+      "commit": "a3b6a767c63887ffeb3ef13232b113c16a0462d6",
       "file_count": 5,
-      "pushed_at": "2026-09-28T23:03:11Z",
+      "pushed_at": "2026-12-05T23:10:14Z",
       "status": "ok"
     },
     "oneplus/sm8650-common": {
-      "branch": "lineage-23.2",
-      "commit": "5cf61acbc4a1168e1481cefed014c8801850e766",
-      "file_count": 6,
-      "pushed_at": "2026-09-28T14:58:19Z",
+      "branch": "lineage-24.0",
+      "commit": "af1a51fa7d8fcc240a829a8b7c31fc80718b5d56",
+      "file_count": 5,
+      "pushed_at": "2026-12-04T11:23:54Z",
       "status": "ok"
     },
     "oneplus/sm8750-common": {
       "branch": "lineage-24.0",
-      "commit": "f87c3392ecd15992bde1405e7b0ee150162734bf",
+      "commit": "38ae367ccd0ea5694961b09ab7dd2c6081fcf8ef",
       "file_count": 5,
-      "pushed_at": "2026-09-28T23:54:53Z",
+      "pushed_at": "2026-12-06T07:40:58Z",
       "status": "ok"
     },
     "oneplus/sm8850-common": {
       "branch": "lineage-24.0",
-      "commit": "d4de3ab15421d3117265bb135e9770f749105c86",
+      "commit": "2044f723b8c79f8bc9df068d5c241c879d41f935",
       "file_count": 5,
-      "pushed_at": "2026-09-28T20:49:10Z",
+      "pushed_at": "2026-12-04T12:35:18Z",
+      "status": "ok"
+    },
+    "oneplus/volkswagen": {
+      "branch": "lineage-24.0",
+      "commit": "4cc85ae6b62012d2264f671964dc07c16dc25a2b",
+      "file_count": 7,
+      "pushed_at": "2026-12-06T10:58:49Z",
       "status": "ok"
     },
     "oneplus/waffle": {
-      "branch": "lineage-23.2",
-      "commit": "b10261728c7cfcc948b7d840578db241843a1bcd",
-      "file_count": 8,
-      "pushed_at": "2026-07-20T19:31:59Z",
+      "branch": "lineage-24.0",
+      "commit": "0b070287e5cc20cef177face20fd1906ff7dae2a",
+      "file_count": 7,
+      "pushed_at": "2026-11-28T06:05:05Z",
       "status": "ok"
     },
     "oneplus/xueying": {
       "branch": "lineage-24.0",
-      "commit": "e03ffb6b692c0e7cf4883f5d7e927659a72a41fc",
+      "commit": "98981892345462607de75abfdc3fa0534f738ca1",
       "file_count": 7,
-      "pushed_at": "2026-09-29T00:03:11Z",
+      "pushed_at": "2026-11-27T05:03:17Z",
+      "status": "ok"
+    },
+    "onn/sna": {
+      "branch": "lineage-24.0",
+      "commit": "6a4b94e59e0f786313d992ac3b11c02c72ea6116",
+      "file_count": 8,
+      "pushed_at": "2026-12-04T19:47:18Z",
       "status": "ok"
     },
     "oppo/apq8064-common": {
@@ -5392,16 +5539,16 @@
     },
     "osom/ingot": {
       "branch": "lineage-24.0",
-      "commit": "5993b7ab6f3c67d10787d79360cd6bd9605db86a",
+      "commit": "91ae89d35e0fb09fd7e41a0bd1bd00da107da67a",
       "file_count": 8,
-      "pushed_at": "2026-09-29T00:19:03Z",
+      "pushed_at": "2026-11-18T19:50:48Z",
       "status": "ok"
     },
     "osom/pyrite": {
       "branch": "lineage-24.0",
-      "commit": "6fc60049bf497561e489e4c59a34562098de77cd",
+      "commit": "623e9a38027a4164c6b46d0802e9af4af1e6afae",
       "file_count": 8,
-      "pushed_at": "2026-09-29T00:14:23Z",
+      "pushed_at": "2026-10-31T00:01:26Z",
       "status": "ok"
     },
     "pantech/presto": {
@@ -5412,10 +5559,10 @@
       "status": "ok"
     },
     "pc/basic_x86_64_pc": {
-      "branch": "lineage-23.2",
-      "commit": "fdb337cc840ca6332f53ec36a70a44a37cc782c9",
+      "branch": "lineage-24.0",
+      "commit": "accb77895516a4c967c443f5e59d786188ca887b",
       "file_count": 5,
-      "pushed_at": "2026-09-17T16:00:46Z",
+      "pushed_at": "2026-10-03T16:58:37Z",
       "status": "ok"
     },
     "qcom/common": {
@@ -5440,38 +5587,38 @@
       "status": "empty"
     },
     "radxa/radxa0": {
-      "branch": "lineage-23.2",
-      "commit": "4ca4068f9ee668ffaa5c7f1425aa547292acc8f3",
+      "branch": "lineage-24.0",
+      "commit": "8bb5601b7e2d121e19211aad111a481fbbd01639",
       "file_count": 8,
-      "pushed_at": "2026-09-21T13:41:19Z",
+      "pushed_at": "2026-11-24T21:29:47Z",
       "status": "ok"
     },
     "radxa/radxa02": {
-      "branch": "lineage-22.2",
-      "commit": "04ceedb660b47a76d4b92020e179d3f51759a561",
+      "branch": "lineage-24.0",
+      "commit": "8104c4dd8bab327d77d0f56a9718ab882f725e89",
       "file_count": 8,
-      "pushed_at": "2026-09-13T12:30:49Z",
+      "pushed_at": "2026-11-24T21:29:49Z",
       "status": "ok"
     },
     "radxa/radxa02_car": {
-      "branch": "lineage-22.2",
-      "commit": "f769790c9fcd315b4aa3119bdcda67c53cc1f8fc",
+      "branch": "lineage-24.0",
+      "commit": "7746cb69da285a2215eaee29a9677ee5820dcf44",
       "file_count": 5,
-      "pushed_at": "2026-08-29T05:24:41Z",
+      "pushed_at": "2026-11-18T21:45:39Z",
       "status": "ok"
     },
     "radxa/radxa02_tab": {
-      "branch": "lineage-22.2",
-      "commit": "b08144c318f94ce791a165cbdc74809eedecca1f",
+      "branch": "lineage-24.0",
+      "commit": "e7a4b6344b8d19f56832ca44cfcb4d15348fac7c",
       "file_count": 5,
-      "pushed_at": "2026-08-29T05:22:53Z",
+      "pushed_at": "2026-11-18T21:45:57Z",
       "status": "ok"
     },
     "radxa/radxa02pro": {
-      "branch": "lineage-22.2",
-      "commit": "69141df68126e66ec9d93d2545d556980b0a0994",
+      "branch": "lineage-24.0",
+      "commit": "cda36c787b449adff77d1f5bc7735d34b580230e",
       "file_count": 8,
-      "pushed_at": "2026-09-13T12:30:45Z",
+      "pushed_at": "2026-11-24T21:29:52Z",
       "status": "ok"
     },
     "radxa/radxa02pro_tab": {
@@ -5482,17 +5629,17 @@
       "status": "ok"
     },
     "radxa/radxa0_car": {
-      "branch": "lineage-23.2",
-      "commit": "45b74e331d692fe49e18c7ff5f77199e12dc25a7",
+      "branch": "lineage-24.0",
+      "commit": "6416a509952567db1472644c2d4bad6d415dc6c0",
       "file_count": 5,
-      "pushed_at": "2026-08-29T05:24:07Z",
+      "pushed_at": "2026-11-18T21:46:06Z",
       "status": "ok"
     },
     "radxa/radxa0_tab": {
-      "branch": "lineage-23.2",
-      "commit": "e3df07169a2d1f5b4d7604ba9334ecbb079608d6",
+      "branch": "lineage-24.0",
+      "commit": "ffbee67aff8607c18ca5fb44a41da83bce59108b",
       "file_count": 5,
-      "pushed_at": "2026-08-29T05:22:47Z",
+      "pushed_at": "2026-11-18T21:42:22Z",
       "status": "ok"
     },
     "razer/aura": {
@@ -5511,58 +5658,58 @@
     },
     "razer/nicole": {
       "branch": "lineage-24.0",
-      "commit": "6786c899f9047771991f44d23ba516b2efc6437a",
+      "commit": "56208419db57b0bc6f7ecd2c2e89db10be8aad61",
       "file_count": 8,
-      "pushed_at": "2026-09-29T00:15:21Z",
+      "pushed_at": "2026-10-30T23:56:39Z",
       "status": "ok"
     },
     "realme/bale": {
-      "branch": "lineage-23.2",
-      "commit": "98de9ecc13df25168006fd8b70cf664088672a4e",
-      "file_count": 8,
-      "pushed_at": "2026-09-15T08:39:36Z",
+      "branch": "lineage-24.0",
+      "commit": "18fcd02fb72a4ca1de966896e1d9aeb084269947",
+      "file_count": 7,
+      "pushed_at": "2026-12-03T06:51:39Z",
       "status": "ok"
     },
     "realme/luigi": {
-      "branch": "lineage-23.2",
-      "commit": "f9f7523997fbe0b22cdc2092da44b25b15612472",
+      "branch": "lineage-24.0",
+      "commit": "9522522c73647fffc9117c2349dc1808c0f63e95",
       "file_count": 8,
-      "pushed_at": "2026-09-15T14:31:44Z",
+      "pushed_at": "2026-10-30T06:35:13Z",
       "status": "ok"
     },
     "realme/oscar": {
-      "branch": "lineage-23.2",
-      "commit": "eb2a44f9e3f5903ec634fc19280510d119237ba3",
+      "branch": "lineage-24.0",
+      "commit": "b5affdb7e0b1a00dc684c3fea127abcce332bae6",
       "file_count": 8,
-      "pushed_at": "2026-09-15T14:31:14Z",
+      "pushed_at": "2026-10-30T06:20:13Z",
       "status": "ok"
     },
     "realme/oscarc": {
-      "branch": "lineage-23.2",
-      "commit": "eb2a44f9e3f5903ec634fc19280510d119237ba3",
+      "branch": "lineage-24.0",
+      "commit": "40f6c35b7ee40b0e6667a66fa5fc50f5bdd2029d",
       "file_count": 8,
-      "pushed_at": "2026-09-15T14:45:28Z",
+      "pushed_at": "2026-10-30T06:26:26Z",
       "status": "ok"
     },
     "realme/oscarru": {
-      "branch": "lineage-23.2",
-      "commit": "eb2a44f9e3f5903ec634fc19280510d119237ba3",
+      "branch": "lineage-24.0",
+      "commit": "e33a0122d2c886983d5fdcc062e4d46a53e74842",
       "file_count": 8,
-      "pushed_at": "2026-09-15T14:51:30Z",
+      "pushed_at": "2026-10-31T15:17:12Z",
       "status": "ok"
     },
     "realme/piloti": {
-      "branch": "lineage-23.2",
-      "commit": "21cf4d9c7928760a27a784ef34af0619e28c4084",
+      "branch": "lineage-24.0",
+      "commit": "e3c27dc7b268a8da88149efa59e3ed969e3b76ea",
       "file_count": 7,
-      "pushed_at": "2026-09-18T11:24:39Z",
+      "pushed_at": "2026-12-05T09:55:30Z",
       "status": "ok"
     },
     "realme/pista": {
-      "branch": "lineage-23.2",
-      "commit": "38c81f20ab83fb1a22aec46ef56e9e9649dec44b",
+      "branch": "lineage-24.0",
+      "commit": "b4beaef1b5fa393191d20d94a908c6e955f6398b",
       "file_count": 7,
-      "pushed_at": "2026-09-26T13:26:50Z",
+      "pushed_at": "2026-12-06T07:35:17Z",
       "status": "ok"
     },
     "realme/rmx1801": {
@@ -5581,23 +5728,44 @@
     },
     "realme/sm6375-common": {
       "branch": "lineage-24.0",
-      "commit": "4dec33eb4ae0cb1e8566fb6424efcfc460bfef50",
+      "commit": "636cfb9c1e0540777fed36400d38ed15831d44f3",
       "file_count": 7,
-      "pushed_at": "2026-09-15T13:38:15Z",
+      "pushed_at": "2026-10-30T06:19:41Z",
+      "status": "ok"
+    },
+    "retroidpocket/cq7790s-common": {
+      "branch": "lineage-24.0",
+      "commit": "f1e388ebc36ad2c55d32fbf62a41600acab4153a",
+      "file_count": 5,
+      "pushed_at": "2026-12-04T11:18:08Z",
       "status": "ok"
     },
     "retroidpocket/rp6": {
-      "branch": "lineage-23.2",
-      "commit": "58372a499b4f6dd38b4f2985f1b00b8578e948cb",
+      "branch": "lineage-24.0",
+      "commit": "dda00de0db35bff0f1e0563b089171e755830135",
       "file_count": 7,
-      "pushed_at": "2026-08-11T20:39:41Z",
+      "pushed_at": "2026-12-01T03:38:11Z",
       "status": "ok"
     },
-    "retroidpocket/rpn": {
-      "branch": "lineage-23.2",
-      "commit": "ccf37283dc6bb5e40673fcc345634f906a12115c",
+    "retroidpocket/rpduo": {
+      "branch": "lineage-24.0",
+      "commit": "906619bfb9c4c52e3ffd21c766334968b48259ac",
       "file_count": 7,
-      "pushed_at": "2026-08-11T20:39:32Z",
+      "pushed_at": "2026-11-22T10:07:56Z",
+      "status": "ok"
+    },
+    "retroidpocket/rpduoliteplus": {
+      "branch": "lineage-24.0",
+      "commit": "8b26e38f0d7ff52412ee2ab5e653da10f0c72f14",
+      "file_count": 0,
+      "pushed_at": "2026-12-02T21:18:58Z",
+      "status": "empty"
+    },
+    "retroidpocket/rpn": {
+      "branch": "lineage-24.0",
+      "commit": "3daca7c90d9e227b4c5f004f6e3bf12c4cc14e34",
+      "file_count": 7,
+      "pushed_at": "2026-11-30T23:11:13Z",
       "status": "ok"
     },
     "samsung/a21s": {
@@ -5609,9 +5777,9 @@
     },
     "samsung/a21s-common": {
       "branch": "lineage-24.0",
-      "commit": "1137b66610be271b3556080d074923b382085c8e",
+      "commit": "d8c5d3f13d1d2304e776404590af8b95e1292a5e",
       "file_count": 7,
-      "pushed_at": "2026-09-25T18:05:40Z",
+      "pushed_at": "2026-12-04T03:43:07Z",
       "status": "ok"
     },
     "samsung/a3xelte": {
@@ -5629,17 +5797,31 @@
       "status": "ok"
     },
     "samsung/a52q": {
-      "branch": "lineage-23.2",
-      "commit": "f328f13fd1af99b3c37c572ba3ed78c14fb03dc5",
+      "branch": "lineage-24.0",
+      "commit": "20cb367e233a7a5cce4acf285000a9da1f06c22a",
       "file_count": 8,
-      "pushed_at": "2026-09-27T12:45:31Z",
+      "pushed_at": "2026-10-04T13:44:36Z",
       "status": "ok"
     },
     "samsung/a52sxq": {
-      "branch": "lineage-23.2",
-      "commit": "0f5697109cfee55c47432651728ef070c860a14d",
+      "branch": "lineage-24.0",
+      "commit": "a0d208f69ac102caaa4c488f08419523613be636",
       "file_count": 8,
-      "pushed_at": "2026-09-27T09:20:15Z",
+      "pushed_at": "2026-11-21T14:48:51Z",
+      "status": "ok"
+    },
+    "samsung/a53x": {
+      "branch": "lineage-24.0",
+      "commit": "7def74eb7984edc246eb3605bc438aafcd1c20f9",
+      "file_count": 7,
+      "pushed_at": "2026-12-01T22:10:26Z",
+      "status": "ok"
+    },
+    "samsung/a55x": {
+      "branch": "lineage-24.0",
+      "commit": "19d2090f8d57315ecd7ce5644187f8dffc9dd1bc",
+      "file_count": 9,
+      "pushed_at": "2026-12-05T20:46:14Z",
       "status": "ok"
     },
     "samsung/a5xelte": {
@@ -5685,17 +5867,17 @@
       "status": "ok"
     },
     "samsung/a72q": {
-      "branch": "lineage-23.2",
-      "commit": "4a0f14f0e4f5f7de11d0b5d8d6d8c6ac195b4cc1",
+      "branch": "lineage-24.0",
+      "commit": "4a717cc1b8ff69cfd7318c244096191106e4446a",
       "file_count": 8,
-      "pushed_at": "2026-09-27T12:45:35Z",
+      "pushed_at": "2026-10-04T13:45:41Z",
       "status": "ok"
     },
     "samsung/a73xq": {
-      "branch": "lineage-23.2",
-      "commit": "23bbd2c95e377daf29a6cb20740a7a9e90366747",
+      "branch": "lineage-24.0",
+      "commit": "5c856337d9a9bd4960fcd652a7392a0626e48128",
       "file_count": 8,
-      "pushed_at": "2026-09-27T09:21:31Z",
+      "pushed_at": "2026-11-21T15:04:15Z",
       "status": "ok"
     },
     "samsung/a7xelte": {
@@ -5741,10 +5923,10 @@
       "status": "empty"
     },
     "samsung/b0s": {
-      "branch": "lineage-23.2",
-      "commit": "cec3ada74119dd307be1e6bbeb5a516459033269",
+      "branch": "lineage-24.0",
+      "commit": "2bd921eb77464f1995757792e4721e1baead9fe9",
       "file_count": 7,
-      "pushed_at": "2026-09-11T13:59:30Z",
+      "pushed_at": "2026-11-23T07:01:21Z",
       "status": "ok"
     },
     "samsung/beyond0lte": {
@@ -5791,16 +5973,16 @@
     },
     "samsung/c1s": {
       "branch": "lineage-24.0",
-      "commit": "c71ac5d13cf09dd7b7cf219015de0fbccce75dc7",
+      "commit": "750318b42494a70a4526ca138196ff4aef68d4cc",
       "file_count": 8,
-      "pushed_at": "2026-09-28T16:21:53Z",
+      "pushed_at": "2026-10-12T12:38:12Z",
       "status": "ok"
     },
     "samsung/c2s": {
-      "branch": "lineage-23.2",
-      "commit": "28d9e75af35c5bef24a75cb711761811ad6fccca",
+      "branch": "lineage-24.0",
+      "commit": "af28f414ac185927dd3a293db62aefe1f742a1a7",
       "file_count": 8,
-      "pushed_at": "2026-09-25T18:59:30Z",
+      "pushed_at": "2026-10-12T12:38:04Z",
       "status": "ok"
     },
     "samsung/captivatemtd": {
@@ -5993,17 +6175,17 @@
       "status": "ok"
     },
     "samsung/dm1q": {
-      "branch": "lineage-23.2",
-      "commit": "2071863a160fb8020911899860b6cea97ea9fb48",
+      "branch": "lineage-24.0",
+      "commit": "3c5098d1c72018070ffa39ae6e73387ea53e0caa",
       "file_count": 8,
-      "pushed_at": "2026-09-27T11:41:37Z",
+      "pushed_at": "2026-11-18T11:42:52Z",
       "status": "ok"
     },
     "samsung/dm3q": {
-      "branch": "lineage-23.2",
-      "commit": "7615967611e0b480bfe5b113413da636d223870e",
+      "branch": "lineage-24.0",
+      "commit": "ead7c90bcce876907160bcf70f84b986197bdca1",
       "file_count": 8,
-      "pushed_at": "2026-09-06T15:10:43Z",
+      "pushed_at": "2026-11-23T13:38:05Z",
       "status": "ok"
     },
     "samsung/epic4g": {
@@ -6112,10 +6294,10 @@
       "status": "ok"
     },
     "samsung/g0s": {
-      "branch": "lineage-23.2",
-      "commit": "e7fedac23d103733280a2762ab319ea259ba8beb",
+      "branch": "lineage-24.0",
+      "commit": "8f1964de6a1b1daf0cdeb841dd678f7041604705",
       "file_count": 7,
-      "pushed_at": "2026-09-07T13:39:43Z",
+      "pushed_at": "2026-10-11T10:49:32Z",
       "status": "ok"
     },
     "samsung/galaxy5": {
@@ -6218,9 +6400,9 @@
     },
     "samsung/gta4l-common": {
       "branch": "lineage-24.0",
-      "commit": "9c98611eab55ad2b0dde94490ba8cdffc4a3ce09",
+      "commit": "b190bc9a560b7c72bdc3bfe3c8fc20e35e0a0806",
       "file_count": 8,
-      "pushed_at": "2026-09-24T18:48:19Z",
+      "pushed_at": "2026-11-27T22:26:55Z",
       "status": "ok"
     },
     "samsung/gta4lwifi": {
@@ -6365,16 +6547,16 @@
     },
     "samsung/gts4lv": {
       "branch": "lineage-22.2",
-      "commit": "3260fd2c4f1abcf0303485afa9fa4a7b3faec98b",
+      "commit": "ed5c7e21381c15cf255852c7129f4faab83c2c8b",
       "file_count": 8,
-      "pushed_at": "2025-06-16T22:41:19Z",
+      "pushed_at": "2026-11-14T00:39:09Z",
       "status": "ok"
     },
     "samsung/gts4lv-common": {
       "branch": "lineage-22.2",
-      "commit": "d1b339be7abea07f62fef2bee3b7a2006694df67",
+      "commit": "f2340a8a721578bfe438f28700f3e921f58307a1",
       "file_count": 8,
-      "pushed_at": "2025-10-06T09:50:03Z",
+      "pushed_at": "2026-11-16T23:05:24Z",
       "status": "ok"
     },
     "samsung/gts4lv_car": {
@@ -6392,32 +6574,39 @@
       "status": "ok"
     },
     "samsung/gts7l": {
-      "branch": "lineage-23.2",
-      "commit": "e3cab80e323c389dd05355141b917151f5790773",
+      "branch": "lineage-24.0",
+      "commit": "0d6c114c2a722b06f248cc10a82698e2db1d546c",
       "file_count": 8,
-      "pushed_at": "2026-07-01T21:38:17Z",
+      "pushed_at": "2026-10-23T20:29:26Z",
       "status": "ok"
     },
     "samsung/gts7lwifi": {
-      "branch": "lineage-23.2",
-      "commit": "78279272e6099a54bead3cc6d6af6a18cbbd6a73",
+      "branch": "lineage-24.0",
+      "commit": "bbb199fa5c27b870e4be338f051d9c66d9a529eb",
       "file_count": 8,
-      "pushed_at": "2026-07-01T21:38:05Z",
+      "pushed_at": "2026-10-23T20:28:31Z",
       "status": "ok"
     },
     "samsung/gts7xl": {
-      "branch": "lineage-23.2",
-      "commit": "bfd55e81bde1714d6fe4ebd79f6149d62a97fb05",
+      "branch": "lineage-24.0",
+      "commit": "2f917f9e236daa9dac8a20ddb2108035ebdd0803",
       "file_count": 8,
-      "pushed_at": "2026-08-09T13:26:39Z",
+      "pushed_at": "2026-11-17T21:04:53Z",
       "status": "ok"
     },
     "samsung/gts7xlwifi": {
-      "branch": "lineage-23.2",
-      "commit": "d4abc07a7faf194524310b410026cd9fc5604d69",
+      "branch": "lineage-24.0",
+      "commit": "6d5b28ffb412da4c17be367c53bdc7c296f03f8b",
       "file_count": 8,
-      "pushed_at": "2026-09-07T13:58:01Z",
+      "pushed_at": "2026-11-21T22:20:42Z",
       "status": "ok"
+    },
+    "samsung/gts9wifi": {
+      "branch": null,
+      "commit": null,
+      "file_count": 0,
+      "pushed_at": "2026-10-28T16:10:03Z",
+      "status": "empty"
     },
     "samsung/h3gduoschn": {
       "branch": "lineage-15.1",
@@ -6980,10 +7169,10 @@
       "status": "ok"
     },
     "samsung/m52xq": {
-      "branch": "lineage-23.2",
-      "commit": "089ab990c96d00e50454d7cc90d42df73604a69d",
+      "branch": "lineage-24.0",
+      "commit": "c255cf9ed1c16e3a1deb9fdf0537fb98a8507fc5",
       "file_count": 8,
-      "pushed_at": "2026-09-27T09:21:08Z",
+      "pushed_at": "2026-11-21T17:17:43Z",
       "status": "ok"
     },
     "samsung/maguro": {
@@ -7065,9 +7254,9 @@
     },
     "samsung/msm8974-common": {
       "branch": "lineage-18.1",
-      "commit": "76e37827c12dec17bd28ff7209f49c8fd6b5974e",
+      "commit": "c857cfdbc9a0cfa9863732d4096e3761f6f1bc64",
       "file_count": 6,
-      "pushed_at": "2025-05-01T04:28:32Z",
+      "pushed_at": "2026-11-22T16:49:23Z",
       "status": "ok"
     },
     "samsung/msm8976-common": {
@@ -7357,6 +7546,13 @@
       "pushed_at": "2016-12-05T15:57:05Z",
       "status": "empty"
     },
+    "samsung/q5q": {
+      "branch": "lineage-24.0",
+      "commit": "7fd61ea9bea4ebec851c8517569a34c6b5c23a5e",
+      "file_count": 8,
+      "pushed_at": "2026-11-18T11:46:45Z",
+      "status": "ok"
+    },
     "samsung/qcom-common": {
       "branch": "lineage-22.2",
       "commit": "3f56559a5436fd7be36fc6b7010ed3506ebe6e08",
@@ -7386,10 +7582,10 @@
       "status": "ok"
     },
     "samsung/r0s": {
-      "branch": "lineage-23.2",
-      "commit": "142838b2bf6c1c8c69d9bee8cfcb4e846b0769bd",
+      "branch": "lineage-24.0",
+      "commit": "39d17cfba1e95932ad47fac54dbb3ec3b90ebaa0",
       "file_count": 7,
-      "pushed_at": "2026-09-07T13:37:22Z",
+      "pushed_at": "2026-10-11T10:49:41Z",
       "status": "ok"
     },
     "samsung/r5q": {
@@ -7400,17 +7596,17 @@
       "status": "ok"
     },
     "samsung/r8q": {
-      "branch": "lineage-23.2",
-      "commit": "27bf887e7cbcda29aa047bd4fcd1760e515cd921",
+      "branch": "lineage-24.0",
+      "commit": "52b9dd0b0ed66193a31691e1f0aa93b48da8e720",
       "file_count": 8,
-      "pushed_at": "2026-07-01T21:38:30Z",
+      "pushed_at": "2026-12-06T09:28:30Z",
       "status": "ok"
     },
     "samsung/r8s": {
-      "branch": "lineage-23.2",
-      "commit": "2f08049d2af85a7217dafe5858d044132371cc77",
+      "branch": "lineage-24.0",
+      "commit": "1dcaf8f41ff1d82f04bae1d932aff4c44ba4c273",
       "file_count": 8,
-      "pushed_at": "2026-09-13T21:42:48Z",
+      "pushed_at": "2026-10-12T12:37:58Z",
       "status": "ok"
     },
     "samsung/r950": {
@@ -7462,11 +7658,18 @@
       "pushed_at": "2016-12-27T19:47:12Z",
       "status": "ok"
     },
+    "samsung/s5e8825-common": {
+      "branch": "lineage-24.0",
+      "commit": "0ef224b19d4c631e5404e738d3c4d08842a9f7d1",
+      "file_count": 5,
+      "pushed_at": "2026-12-04T18:24:43Z",
+      "status": "ok"
+    },
     "samsung/s5e9925-common": {
       "branch": "lineage-24.0",
-      "commit": "ea9daee5f779fb9f321c65c7e1c2ecb4cdd6613f",
+      "commit": "7db352be867f6a951bd678dfcdb6a4113da930fb",
       "file_count": 8,
-      "pushed_at": "2026-09-23T19:35:57Z",
+      "pushed_at": "2026-12-01T11:22:40Z",
       "status": "ok"
     },
     "samsung/s5neolte": {
@@ -7526,10 +7729,10 @@
       "status": "ok"
     },
     "samsung/slsi_sepolicy": {
-      "branch": "lineage-23.2",
-      "commit": "2658c386ceb4f58e78fa0e985d9a8aec073972e7",
+      "branch": "lineage-24.0",
+      "commit": "b8530bcb8d9966fd0f29237fc3faee4dc397007f",
       "file_count": 0,
-      "pushed_at": "2026-09-26T11:22:55Z",
+      "pushed_at": "2026-12-04T20:53:02Z",
       "status": "empty"
     },
     "samsung/sm6150-common": {
@@ -7541,16 +7744,16 @@
     },
     "samsung/sm7125-common": {
       "branch": "lineage-24.0",
-      "commit": "865ff7e3742428d282f17b4995f8d37908b7ca82",
-      "file_count": 10,
-      "pushed_at": "2026-09-27T14:00:05Z",
+      "commit": "8524a3494922e86cd634835baf549dd8f0ac9899",
+      "file_count": 9,
+      "pushed_at": "2026-11-14T16:01:23Z",
       "status": "ok"
     },
     "samsung/sm7325-common": {
       "branch": "lineage-24.0",
-      "commit": "5a5b0449857403249239f9c69ab7972445f20199",
+      "commit": "1b432dce9d316eafb97841000573b4164e9fd1bb",
       "file_count": 9,
-      "pushed_at": "2026-09-27T10:02:35Z",
+      "pushed_at": "2026-11-21T17:17:56Z",
       "status": "ok"
     },
     "samsung/sm8150-common": {
@@ -7562,16 +7765,16 @@
     },
     "samsung/sm8250-common": {
       "branch": "lineage-24.0",
-      "commit": "a3fea588eaed675b57157429b920db04cefc16d4",
+      "commit": "4b66036484816715690c70d25ca90e4c76bbf332",
       "file_count": 8,
-      "pushed_at": "2026-09-06T09:02:19Z",
+      "pushed_at": "2026-12-01T00:55:44Z",
       "status": "ok"
     },
     "samsung/sm8550-common": {
       "branch": "lineage-24.0",
-      "commit": "a2b8dc0b0b6f54ff40ac51b0eacfa93d2732fadf",
+      "commit": "d7fa3c6bc2266081281c6b21c6d5225f4a544456",
       "file_count": 8,
-      "pushed_at": "2026-09-27T10:44:33Z",
+      "pushed_at": "2026-11-20T14:58:27Z",
       "status": "ok"
     },
     "samsung/smdk4412-common": {
@@ -7813,10 +8016,10 @@
       "status": "ok"
     },
     "samsung/universal7904-common": {
-      "branch": "lineage-19.0",
-      "commit": "24c6842d087a0107235fd8b5ac9a875c57de525f",
-      "file_count": 9,
-      "pushed_at": "2022-12-31T21:00:19Z",
+      "branch": "lineage-24.0",
+      "commit": "78c5c4a07f083b0c690f9d30b6117f2825cc0bb6",
+      "file_count": 8,
+      "pushed_at": "2026-11-29T12:43:42Z",
       "status": "ok"
     },
     "samsung/universal8890-common": {
@@ -7842,9 +8045,9 @@
     },
     "samsung/universal9830-common": {
       "branch": "lineage-24.0",
-      "commit": "3c2d565a7e3d544903856f4aa209c6edae81e8f4",
+      "commit": "4d69724f7a54ec82dd1f1d87b7051eddd23e208d",
       "file_count": 12,
-      "pushed_at": "2026-09-23T18:06:23Z",
+      "pushed_at": "2026-12-02T07:46:17Z",
       "status": "ok"
     },
     "samsung/v1awifi": {
@@ -7897,10 +8100,10 @@
       "status": "ok"
     },
     "samsung/x1s": {
-      "branch": "lineage-23.2",
-      "commit": "3c1f37127d5827240a42b8029e7e4ca9a41905aa",
+      "branch": "lineage-24.0",
+      "commit": "0444995ca237c9ad1db95e5059f02108757af7aa",
       "file_count": 8,
-      "pushed_at": "2026-09-12T20:46:11Z",
+      "pushed_at": "2026-11-28T19:49:55Z",
       "status": "ok"
     },
     "samsung/y2q": {
@@ -7911,10 +8114,10 @@
       "status": "ok"
     },
     "samsung/y2s": {
-      "branch": "lineage-23.2",
-      "commit": "692eb9b7ef56393c029ab272692fbd237452ed5d",
+      "branch": "lineage-24.0",
+      "commit": "0e84dc503257bd0e3c23669f4320d04e120ddbdf",
       "file_count": 8,
-      "pushed_at": "2026-09-12T20:46:24Z",
+      "pushed_at": "2026-11-17T22:00:19Z",
       "status": "ok"
     },
     "samsung/ypg1": {
@@ -7932,10 +8135,10 @@
       "status": "ok"
     },
     "samsung/z3s": {
-      "branch": "lineage-23.2",
-      "commit": "8544363cf93ac81a568ce1b231d4e526bbcf618a",
+      "branch": "lineage-24.0",
+      "commit": "94abd47d5e7884a00a1f73971ebe851c8bb9352b",
       "file_count": 8,
-      "pushed_at": "2026-09-12T20:46:32Z",
+      "pushed_at": "2026-11-17T22:00:19Z",
       "status": "ok"
     },
     "samsung/zenlte": {
@@ -7974,10 +8177,10 @@
       "status": "ok"
     },
     "sdmc/tifa": {
-      "branch": "lineage-23.2",
-      "commit": "1a3ad43d19fb799676227ef4cd4b00d548ffbed9",
+      "branch": "lineage-24.0",
+      "commit": "550aa88a97760156dfce04a666ab32c6b9e5eb38",
       "file_count": 8,
-      "pushed_at": "2026-09-27T05:09:46Z",
+      "pushed_at": "2026-11-28T21:50:31Z",
       "status": "ok"
     },
     "semc/anzu": {
@@ -8129,9 +8332,9 @@
     },
     "shift/otter": {
       "branch": "lineage-24.0",
-      "commit": "1112a0fc37d8e6901f96dec57c2a9052a1342e1a",
+      "commit": "13aa964d4804e7bd72ce0b2893c6b0dddfd73bb4",
       "file_count": 8,
-      "pushed_at": "2026-09-29T00:14:41Z",
+      "pushed_at": "2026-11-26T07:24:32Z",
       "status": "ok"
     },
     "smartfren/rendang": {
@@ -8230,6 +8433,13 @@
       "commit": "420250c738e5dc497f54193e49522d5120f1e1c4",
       "file_count": 6,
       "pushed_at": "2018-12-29T17:02:47Z",
+      "status": "ok"
+    },
+    "sony/elbe-common": {
+      "branch": "lineage-24.0",
+      "commit": "8ab913c8eb7da506ac8016ef760950701b9e2295",
+      "file_count": 6,
+      "pushed_at": "2026-10-31T09:30:01Z",
       "status": "ok"
     },
     "sony/flamingo": {
@@ -8416,9 +8626,9 @@
     },
     "sony/nile-common": {
       "branch": "lineage-24.0",
-      "commit": "0571bfb0dd359c9180f223450df5bb0f99e4f96c",
+      "commit": "5198df9126aa06c83e27e73713dd3b330e788bf4",
       "file_count": 8,
-      "pushed_at": "2026-09-14T22:32:56Z",
+      "pushed_at": "2026-12-06T11:22:32Z",
       "status": "ok"
     },
     "sony/nozomi": {
@@ -8457,17 +8667,17 @@
       "status": "ok"
     },
     "sony/pdx214": {
-      "branch": "lineage-23.2",
-      "commit": "45f86ac05611a677b301714528d298d11faa268c",
+      "branch": "lineage-24.0",
+      "commit": "5f1ac3a62e4b38951bab794f56d95f5539779767",
       "file_count": 8,
-      "pushed_at": "2026-08-02T06:38:28Z",
+      "pushed_at": "2026-12-06T00:48:05Z",
       "status": "ok"
     },
     "sony/pdx215": {
-      "branch": "lineage-23.2",
-      "commit": "476a8c75f410f6d7df89d3d2cf764ea7c466f561",
+      "branch": "lineage-24.0",
+      "commit": "f6e1c0e68f576998daa07e60a09d58243997afca",
       "file_count": 8,
-      "pushed_at": "2026-08-02T06:38:46Z",
+      "pushed_at": "2026-12-06T00:48:11Z",
       "status": "ok"
     },
     "sony/pdx223": {
@@ -8492,10 +8702,10 @@
       "status": "ok"
     },
     "sony/pdx234": {
-      "branch": "lineage-23.2",
-      "commit": "e2de798db2c1bbd8ae7adb3d089dcd295c41cf7b",
+      "branch": "lineage-24.0",
+      "commit": "f5d16817ca519a77c6e7adec0b3608eed759ad79",
       "file_count": 8,
-      "pushed_at": "2026-08-02T06:39:24Z",
+      "pushed_at": "2026-12-06T00:47:46Z",
       "status": "ok"
     },
     "sony/pdx235": {
@@ -8506,24 +8716,31 @@
       "status": "ok"
     },
     "sony/pdx237": {
-      "branch": "lineage-23.2",
-      "commit": "776e7b4f0c9b6d297734ee7f8ba212d1a9472ef6",
+      "branch": "lineage-24.0",
+      "commit": "9be1039b7a3e88f48645c77d1b0fab442096e79e",
       "file_count": 8,
-      "pushed_at": "2026-08-02T06:39:44Z",
+      "pushed_at": "2026-12-06T00:47:40Z",
       "status": "ok"
     },
     "sony/pdx245": {
-      "branch": "lineage-23.2",
-      "commit": "2df25f3d3dbc4ad034be03b64ad646752a4e6cff",
+      "branch": "lineage-24.0",
+      "commit": "50382ff4096dcf62083e0c27973ba27af21c0347",
       "file_count": 8,
-      "pushed_at": "2026-09-20T10:47:01Z",
+      "pushed_at": "2026-10-22T20:18:40Z",
       "status": "ok"
     },
     "sony/pdx257": {
-      "branch": "lineage-23.2",
-      "commit": "235738ac770a37d16db128efd8608c028d53c026",
+      "branch": "lineage-24.0",
+      "commit": "24fef5b4df668d2c102b0b2830126c8b8d85a8bd",
       "file_count": 8,
-      "pushed_at": "2026-09-15T10:03:21Z",
+      "pushed_at": "2026-11-11T19:55:54Z",
+      "status": "ok"
+    },
+    "sony/pdx268": {
+      "branch": "lineage-24.0",
+      "commit": "9d30a06669f19a44ff358da663ea925c8726c559",
+      "file_count": 8,
+      "pushed_at": "2026-11-02T14:21:43Z",
       "status": "ok"
     },
     "sony/pepper": {
@@ -8619,23 +8836,23 @@
     },
     "sony/sm6375-common": {
       "branch": "lineage-24.0",
-      "commit": "d1d80af1ad9032cb092ff6d85db437709cc54e28",
+      "commit": "74e3bed9267673964eb0954c9d97386d4fec3f0f",
       "file_count": 6,
-      "pushed_at": "2026-09-15T07:14:35Z",
+      "pushed_at": "2026-12-04T22:50:04Z",
       "status": "ok"
     },
     "sony/sm8250-common": {
       "branch": "lineage-24.0",
-      "commit": "4b30abff5b3c2e770b1ddd7b7825dd2e252ca758",
+      "commit": "6e475087f56d0f131e6680f367ab615f7efd53b6",
       "file_count": 7,
-      "pushed_at": "2026-09-07T11:04:09Z",
+      "pushed_at": "2026-12-04T12:59:40Z",
       "status": "ok"
     },
     "sony/sm8350-common": {
       "branch": "lineage-24.0",
-      "commit": "cab5a95f9fbdc26e0095e8aa9830fdf59262e864",
-      "file_count": 8,
-      "pushed_at": "2026-09-27T00:32:45Z",
+      "commit": "38228218fe01a93dfa26bb831bf541c128d6f236",
+      "file_count": 7,
+      "pushed_at": "2026-12-06T00:48:01Z",
       "status": "ok"
     },
     "sony/sm8450-common": {
@@ -8647,16 +8864,16 @@
     },
     "sony/sm8550-common": {
       "branch": "lineage-24.0",
-      "commit": "89c64cf058ab2407db06a7cfab424ae7017c88ad",
-      "file_count": 8,
-      "pushed_at": "2026-09-27T00:37:05Z",
+      "commit": "26a8c921ba6d995865a9ec3cee97867ae977d457",
+      "file_count": 7,
+      "pushed_at": "2026-12-06T00:47:32Z",
       "status": "ok"
     },
     "sony/sm8650-common": {
       "branch": "lineage-24.0",
-      "commit": "27d83a37298bc0a9e472dec027267c34b2675346",
+      "commit": "ff453c89593cc74c34106e30e09cdd03f1045349",
       "file_count": 7,
-      "pushed_at": "2026-09-16T20:51:04Z",
+      "pushed_at": "2026-10-27T19:27:35Z",
       "status": "ok"
     },
     "sony/sumire": {
@@ -8814,10 +9031,10 @@
       "status": "ok"
     },
     "virt/vboxware": {
-      "branch": "lineage-23.2",
-      "commit": "f9ee81f5431e20cfc8f9cc877d0a5f1568038643",
+      "branch": "lineage-24.0",
+      "commit": "9c57ab304cae296dca1ee696b9454567556becc5",
       "file_count": 5,
-      "pushed_at": "2026-09-10T17:23:29Z",
+      "pushed_at": "2026-10-03T17:02:11Z",
       "status": "ok"
     },
     "virt/vboxware_arm64only": {
@@ -8829,9 +9046,9 @@
     },
     "virt/virt-common": {
       "branch": "lineage-24.0",
-      "commit": "619771081e1fe074403acd08620169681aca47b6",
+      "commit": "5da818292d9a66cf282e909287fdab14eb80711b",
       "file_count": 3,
-      "pushed_at": "2026-09-26T13:32:07Z",
+      "pushed_at": "2026-10-03T17:02:21Z",
       "status": "ok"
     },
     "virt/virtio-common": {
@@ -8918,11 +9135,25 @@
       "pushed_at": "2022-11-20T08:06:37Z",
       "status": "ok"
     },
-    "xelex/q25": {
-      "branch": "lineage-23.2",
-      "commit": "4dac1d51420a5f2cbee85da0b5d35158e076d8d7",
+    "xelex/mt6789-common": {
+      "branch": "lineage-24.0",
+      "commit": "ed4f30ceefe53366b71f4071abe5b6eb0e3f7abc",
+      "file_count": 6,
+      "pushed_at": "2026-11-26T20:44:39Z",
+      "status": "ok"
+    },
+    "xelex/p26": {
+      "branch": "lineage-24.0",
+      "commit": "67e1fbaf6415732442b38da716e56ef6b5cb95fc",
       "file_count": 8,
-      "pushed_at": "2026-09-27T16:51:39Z",
+      "pushed_at": "2026-11-17T00:05:30Z",
+      "status": "ok"
+    },
+    "xelex/q25": {
+      "branch": "lineage-24.0",
+      "commit": "702221db136d27e742137a7e555ab44e1b7b9f05",
+      "file_count": 8,
+      "pushed_at": "2026-12-06T07:52:25Z",
       "status": "ok"
     },
     "xiaomi/alioth": {
@@ -8933,10 +9164,10 @@
       "status": "ok"
     },
     "xiaomi/apollon": {
-      "branch": "lineage-23.2",
-      "commit": "4b9526dbd4c8369fb9362708faae2b63ca905f22",
+      "branch": "lineage-24.0",
+      "commit": "db85210a0ec7607cdfc61abd02f854388a731e2d",
       "file_count": 8,
-      "pushed_at": "2026-02-23T00:37:55Z",
+      "pushed_at": "2026-10-27T15:10:49Z",
       "status": "ok"
     },
     "xiaomi/aries": {
@@ -9017,10 +9248,10 @@
       "status": "ok"
     },
     "xiaomi/cupid": {
-      "branch": "lineage-23.2",
-      "commit": "0b65394739c21b9778cae9c15b885b4542f6605d",
+      "branch": "lineage-24.0",
+      "commit": "432cc28ecd8375e4d0df14d3de695c7f0262a95c",
       "file_count": 7,
-      "pushed_at": "2026-06-07T18:51:08Z",
+      "pushed_at": "2026-10-27T22:46:56Z",
       "status": "ok"
     },
     "xiaomi/davinci": {
@@ -9038,17 +9269,31 @@
       "status": "ok"
     },
     "xiaomi/diting": {
-      "branch": "lineage-23.2",
-      "commit": "2eb240c467044ae2eced770903a311dd1011883a",
+      "branch": "lineage-24.0",
+      "commit": "df3359b06b4163d2ebf9013c6f0927a5251c4087",
       "file_count": 7,
-      "pushed_at": "2026-09-20T11:08:58Z",
+      "pushed_at": "2026-11-25T21:45:57Z",
       "status": "ok"
     },
     "xiaomi/earth": {
-      "branch": "lineage-23.2",
-      "commit": "55b4fe3e7c9bf217c92009f0bb71697a48ff43e2",
+      "branch": "lineage-24.0",
+      "commit": "40faa30eeb097198c614b823470b79f4d9e7f968",
       "file_count": 11,
-      "pushed_at": "2026-09-23T16:49:17Z",
+      "pushed_at": "2026-11-26T19:02:36Z",
+      "status": "ok"
+    },
+    "xiaomi/elish": {
+      "branch": "lineage-24.0",
+      "commit": "fc98d8177c9361ccbba80e1df0355989a7268b68",
+      "file_count": 8,
+      "pushed_at": "2026-12-06T07:08:56Z",
+      "status": "ok"
+    },
+    "xiaomi/enuma": {
+      "branch": "lineage-24.0",
+      "commit": "12fdd5ffb62328c25bddcfed654f98a970a5d0f5",
+      "file_count": 8,
+      "pushed_at": "2026-12-06T07:09:13Z",
       "status": "ok"
     },
     "xiaomi/equuleus": {
@@ -9066,24 +9311,38 @@
       "status": "ok"
     },
     "xiaomi/fuxi": {
-      "branch": "lineage-23.2",
-      "commit": "2fdaf0b6bf0e8fc0a9e0ae4e1532e3e6adbd3a88",
+      "branch": "lineage-24.0",
+      "commit": "c9b2c8f78d072ffc97749a9d35881df74a33e511",
       "file_count": 9,
-      "pushed_at": "2026-09-19T15:23:22Z",
+      "pushed_at": "2026-12-04T13:36:51Z",
       "status": "ok"
     },
+    "xiaomi/gale": {
+      "branch": "lineage-24.0",
+      "commit": "9e21f19aff126c64d7de65a399f9556d050bb9bb",
+      "file_count": 12,
+      "pushed_at": "2026-12-01T15:31:31Z",
+      "status": "ok"
+    },
+    "xiaomi/gale-kernels": {
+      "branch": "lineage-24.0",
+      "commit": "1425507f2c4002569f1a032baa08fefe826c1410",
+      "file_count": 0,
+      "pushed_at": "2026-11-25T22:25:15Z",
+      "status": "empty"
+    },
     "xiaomi/garnet": {
-      "branch": "lineage-23.2",
-      "commit": "f4fd18a207e4ace6c907a7feac90663c97734990",
+      "branch": "lineage-24.0",
+      "commit": "0675e86a5edd4eaedb25538cbed16df2cfb39f97",
       "file_count": 8,
-      "pushed_at": "2026-09-15T15:31:17Z",
+      "pushed_at": "2026-11-05T04:44:06Z",
       "status": "ok"
     },
     "xiaomi/gauguin": {
-      "branch": "lineage-23.2",
-      "commit": "7802d0f22bc6743c4b437a21c00ceff4fbb5957b",
+      "branch": "lineage-24.0",
+      "commit": "40eb9c59a99c1012b6123f0a3d34a6eb214edb5d",
       "file_count": 9,
-      "pushed_at": "2026-09-25T19:10:46Z",
+      "pushed_at": "2026-11-01T12:26:23Z",
       "status": "ok"
     },
     "xiaomi/gemini": {
@@ -9143,10 +9402,10 @@
       "status": "ok"
     },
     "xiaomi/jaws": {
-      "branch": "lineage-23.2",
-      "commit": "a0fa74c6cdc91346434cd19ccf77ba5beb10514c",
+      "branch": "lineage-24.0",
+      "commit": "6c6f14e08bf6412d5e80da51807eaa9280fa9ab2",
       "file_count": 8,
-      "pushed_at": "2026-09-27T18:35:45Z",
+      "pushed_at": "2026-12-04T17:18:42Z",
       "status": "ok"
     },
     "xiaomi/kenzo": {
@@ -9157,10 +9416,10 @@
       "status": "ok"
     },
     "xiaomi/lancelot": {
-      "branch": "lineage-23.2",
-      "commit": "27dca181fb3f80c0f1eac0745d9d9bb393aaa3fa",
+      "branch": "lineage-24.0",
+      "commit": "f1fd7650df278442ba9ceedd8a725ccbc91b7329",
       "file_count": 9,
-      "pushed_at": "2026-09-14T16:43:18Z",
+      "pushed_at": "2026-10-21T16:48:17Z",
       "status": "ok"
     },
     "xiaomi/land": {
@@ -9213,10 +9472,10 @@
       "status": "ok"
     },
     "xiaomi/marble": {
-      "branch": "lineage-23.2",
-      "commit": "1084339e859668a9f8293eddb83472f553e56fd0",
+      "branch": "lineage-24.0",
+      "commit": "4a7dfc0fc8b08aac6cecf2a9e76324228d1f006d",
       "file_count": 7,
-      "pushed_at": "2026-09-20T20:45:58Z",
+      "pushed_at": "2026-10-27T22:46:49Z",
       "status": "ok"
     },
     "xiaomi/mars": {
@@ -9227,17 +9486,17 @@
       "status": "ok"
     },
     "xiaomi/mayfly": {
-      "branch": "lineage-23.2",
-      "commit": "e81658987f30806be79d0e3620197acee96a963e",
+      "branch": "lineage-24.0",
+      "commit": "edbc358965d9edb845bb127c2b8c20cb7cd11807",
       "file_count": 7,
-      "pushed_at": "2026-09-21T00:35:20Z",
+      "pushed_at": "2026-10-27T22:47:03Z",
       "status": "ok"
     },
     "xiaomi/merlinx": {
-      "branch": "lineage-23.2",
-      "commit": "a1ce99ba4fc74aad66de2c3adad05ce8cf45179d",
+      "branch": "lineage-24.0",
+      "commit": "0a954634bd18006ce49183bee50eb9762efea58f",
       "file_count": 9,
-      "pushed_at": "2026-09-14T16:43:05Z",
+      "pushed_at": "2026-10-21T16:48:12Z",
       "status": "ok"
     },
     "xiaomi/mi439": {
@@ -9248,17 +9507,17 @@
       "status": "ok"
     },
     "xiaomi/mi710-mainline": {
-      "branch": "lineage-23.2",
-      "commit": "58235fcac7568adb7a7eb62beb813b18193d99a8",
+      "branch": "lineage-24.0",
+      "commit": "3387882d5e1cddc155dacf3630d2a0ae62a9ca32",
       "file_count": 4,
-      "pushed_at": "2026-09-17T16:01:36Z",
+      "pushed_at": "2026-10-03T16:58:37Z",
       "status": "ok"
     },
     "xiaomi/mi7150-mainline": {
-      "branch": "lineage-23.2",
-      "commit": "5c7a851a72fed3f91b1c20ce6e3e1e2b7f918cf1",
+      "branch": "lineage-24.0",
+      "commit": "e062b7f2846e7229248484191671dbce6473bfd9",
       "file_count": 5,
-      "pushed_at": "2026-09-17T16:01:32Z",
+      "pushed_at": "2026-10-03T16:58:38Z",
       "status": "ok"
     },
     "xiaomi/mi8917": {
@@ -9276,10 +9535,10 @@
       "status": "ok"
     },
     "xiaomi/mi89xx-mainline": {
-      "branch": "lineage-23.2",
-      "commit": "750b2890f6d7d8cde62966eda903301d9aeaa0f5",
+      "branch": "lineage-24.0",
+      "commit": "d4c66c4b44920a4b1e263fa73f199c265496e59e",
       "file_count": 6,
-      "pushed_at": "2026-09-17T16:02:30Z",
+      "pushed_at": "2026-10-03T17:02:10Z",
       "status": "ok"
     },
     "xiaomi/miatoll": {
@@ -9304,10 +9563,10 @@
       "status": "ok"
     },
     "xiaomi/mondrian": {
-      "branch": "lineage-23.2",
-      "commit": "0bb28ea96d3adb7ff72064cc1428ad1520799ada",
+      "branch": "lineage-24.0",
+      "commit": "3c3de2c2938ed2ad2e2c49d9ed346b4d08b1d493",
       "file_count": 7,
-      "pushed_at": "2026-04-01T21:41:11Z",
+      "pushed_at": "2026-10-27T22:47:06Z",
       "status": "ok"
     },
     "xiaomi/monet": {
@@ -9354,9 +9613,9 @@
     },
     "xiaomi/mt6768-common": {
       "branch": "lineage-24.0",
-      "commit": "e0864b93faeb201d53278368b8b338c3982e3473",
+      "commit": "45f6cb616c30801d69268f54afc4d287c8969876",
       "file_count": 8,
-      "pushed_at": "2026-09-23T07:36:16Z",
+      "pushed_at": "2026-11-26T19:02:30Z",
       "status": "ok"
     },
     "xiaomi/mt6785-common": {
@@ -9366,11 +9625,25 @@
       "pushed_at": "2022-11-20T08:06:54Z",
       "status": "ok"
     },
+    "xiaomi/mt6895-common": {
+      "branch": "lineage-24.0",
+      "commit": "3d3f6bfbcb8d07f1e00b0e50dcb6452f3a333632",
+      "file_count": 9,
+      "pushed_at": "2026-11-30T07:17:39Z",
+      "status": "ok"
+    },
     "xiaomi/munch": {
       "branch": "lineage-23.2",
       "commit": "5106fab34a20eaece6178232c93c40eb404ac868",
       "file_count": 9,
       "pushed_at": "2026-02-23T00:30:05Z",
+      "status": "ok"
+    },
+    "xiaomi/nabu": {
+      "branch": "lineage-24.0",
+      "commit": "8a496ab361d39457f4e3b9be94256814fad14267",
+      "file_count": 9,
+      "pushed_at": "2026-11-30T23:38:18Z",
       "status": "ok"
     },
     "xiaomi/natrium": {
@@ -9381,10 +9654,10 @@
       "status": "ok"
     },
     "xiaomi/nuwa": {
-      "branch": "lineage-23.2",
-      "commit": "d1dadb866fc9d606697479fa78a53ab471922900",
+      "branch": "lineage-24.0",
+      "commit": "8e2b6ca4375919035587115189760eed64f14b8d",
       "file_count": 8,
-      "pushed_at": "2026-09-15T01:34:21Z",
+      "pushed_at": "2026-10-30T12:48:11Z",
       "status": "ok"
     },
     "xiaomi/onclite": {
@@ -9395,10 +9668,10 @@
       "status": "ok"
     },
     "xiaomi/peridot": {
-      "branch": "lineage-23.2",
-      "commit": "36d1462f9907a218e9e61206beb9f40d87a8188a",
+      "branch": "lineage-24.0",
+      "commit": "d06df5534d003efc0d8a98fe030ae509c685eac5",
       "file_count": 8,
-      "pushed_at": "2026-08-27T11:18:50Z",
+      "pushed_at": "2026-11-17T13:17:10Z",
       "status": "ok"
     },
     "xiaomi/perseus": {
@@ -9426,7 +9699,14 @@
       "branch": "lineage-19.1",
       "commit": "6ac7b682c9c38ffb8d1fe634ce9107bdbd4169cf",
       "file_count": 8,
-      "pushed_at": "2026-09-28T21:59:27Z",
+      "pushed_at": "2026-10-05T11:48:21Z",
+      "status": "ok"
+    },
+    "xiaomi/plato": {
+      "branch": "lineage-24.0",
+      "commit": "0c48b75e41a1338e847c7ec95dc90308f164cf54",
+      "file_count": 8,
+      "pushed_at": "2026-11-25T17:00:16Z",
       "status": "ok"
     },
     "xiaomi/polaris": {
@@ -9444,10 +9724,10 @@
       "status": "ok"
     },
     "xiaomi/pyxis_mainline": {
-      "branch": "lineage-23.2",
-      "commit": "26ed90ac9df463074652a8cd924b3bccbce2a9e9",
+      "branch": "lineage-24.0",
+      "commit": "2a3952887d514b1bda29960572ede28f5593437c",
       "file_count": 4,
-      "pushed_at": "2026-09-17T16:02:02Z",
+      "pushed_at": "2026-10-03T16:58:39Z",
       "status": "ok"
     },
     "xiaomi/raphael": {
@@ -9465,10 +9745,10 @@
       "status": "ok"
     },
     "xiaomi/rosemary": {
-      "branch": "lineage-23.2",
-      "commit": "7a8560d992c54d12bc756e8769065c6e1b999c2c",
+      "branch": "lineage-24.0",
+      "commit": "5f6de9f809b13816687e946b0ff67b236ba3b5a3",
       "file_count": 11,
-      "pushed_at": "2026-09-21T08:37:14Z",
+      "pushed_at": "2026-11-26T19:02:42Z",
       "status": "ok"
     },
     "xiaomi/rosy": {
@@ -9503,7 +9783,7 @@
       "branch": "lineage-22.2",
       "commit": "309ce2ecc4544bfa7438c8bb25a4fbbd8221a143",
       "file_count": 8,
-      "pushed_at": "2026-06-15T18:32:57Z",
+      "pushed_at": "2026-11-15T23:03:04Z",
       "status": "ok"
     },
     "xiaomi/sdm710-common": {
@@ -9515,9 +9795,9 @@
     },
     "xiaomi/sdm845-common": {
       "branch": "lineage-23.2",
-      "commit": "35cf356b095e033e71261b16c7fa319faac12cb3",
+      "commit": "113218fecfd769a13e1a2515aab599eb3cf171a4",
       "file_count": 12,
-      "pushed_at": "2026-09-20T12:37:26Z",
+      "pushed_at": "2026-11-14T14:22:35Z",
       "status": "ok"
     },
     "xiaomi/shark": {
@@ -9529,9 +9809,9 @@
     },
     "xiaomi/sm6125-common": {
       "branch": "lineage-24.0",
-      "commit": "2597d8e5b15a1825c3182becc9675c55a2b789c0",
+      "commit": "0e2b2bbfbc218d73a1f9fc17cfb3d82401f06ad9",
       "file_count": 8,
-      "pushed_at": "2026-09-17T16:40:51Z",
+      "pushed_at": "2026-10-12T19:51:05Z",
       "status": "ok"
     },
     "xiaomi/sm6150-common": {
@@ -9556,45 +9836,45 @@
       "status": "ok"
     },
     "xiaomi/sm8150-common": {
-      "branch": "lineage-23.2",
-      "commit": "7851f8fe6e156bf19ee5f1678a04ce17a8dffc22",
+      "branch": "lineage-24.0",
+      "commit": "567f060d2736b8b3069f20877a39be868b472416",
       "file_count": 9,
-      "pushed_at": "2026-09-24T20:01:28Z",
+      "pushed_at": "2026-12-06T09:11:29Z",
       "status": "ok"
     },
     "xiaomi/sm8250-common": {
       "branch": "lineage-24.0",
-      "commit": "e695de6d70f996b5af35a4951779622d0e02eb63",
+      "commit": "ae56501ed9cedbd1a66047e0d3aea9f41a830aec",
       "file_count": 13,
-      "pushed_at": "2026-09-27T20:30:17Z",
+      "pushed_at": "2026-11-30T08:56:34Z",
       "status": "ok"
     },
     "xiaomi/sm8350-common": {
       "branch": "lineage-24.0",
-      "commit": "ea54a321886b99fcac3dcc8f72b287d6848f7434",
+      "commit": "778db2d3f47287814165ef7518b7be05fd9b7cf7",
       "file_count": 9,
-      "pushed_at": "2026-09-28T18:05:54Z",
+      "pushed_at": "2026-11-10T22:18:54Z",
       "status": "ok"
     },
     "xiaomi/sm8450-common": {
-      "branch": "lineage-23.2",
-      "commit": "ffe9fc07b5ec4c5d3276897a49a4e9fdde9a4a62",
+      "branch": "lineage-24.0",
+      "commit": "33f0909382e704caef2f0baa9953fb8ff0a7de4a",
       "file_count": 6,
-      "pushed_at": "2026-09-28T14:08:38Z",
+      "pushed_at": "2026-11-27T20:43:30Z",
       "status": "ok"
     },
     "xiaomi/sm8550-common": {
       "branch": "lineage-24.0",
-      "commit": "5917f07f4d3d43a93b0122ee5542bad84c1421d9",
+      "commit": "5608beeafde370f00242f0accc1271e6553b6343",
       "file_count": 6,
-      "pushed_at": "2026-09-28T16:07:03Z",
+      "pushed_at": "2026-12-05T09:45:10Z",
       "status": "ok"
     },
     "xiaomi/socrates": {
-      "branch": "lineage-23.2",
-      "commit": "d6cb0c84ad601f327af0204ba5332fff0abf6614",
+      "branch": "lineage-24.0",
+      "commit": "dd7b83bd5532a0bdd2a12264afca3dee1e3e2f49",
       "file_count": 7,
-      "pushed_at": "2026-09-27T14:32:11Z",
+      "pushed_at": "2026-11-13T13:33:03Z",
       "status": "ok"
     },
     "xiaomi/surya": {
@@ -9612,10 +9892,10 @@
       "status": "ok"
     },
     "xiaomi/thor": {
-      "branch": "lineage-23.2",
-      "commit": "913b810194be74cb7355206a348f0099e3934b47",
+      "branch": "lineage-24.0",
+      "commit": "c5582fe52226fbf06287aee1df1cb9db5dafc715",
       "file_count": 7,
-      "pushed_at": "2026-06-07T19:02:21Z",
+      "pushed_at": "2026-10-27T22:47:10Z",
       "status": "ok"
     },
     "xiaomi/thyme": {
@@ -9643,7 +9923,7 @@
       "branch": "lineage-19.1",
       "commit": "a9d206175232593e8e3646938cebc3dac70908a9",
       "file_count": 7,
-      "pushed_at": "2026-09-28T20:49:46Z",
+      "pushed_at": "2026-11-15T23:06:59Z",
       "status": "ok"
     },
     "xiaomi/umi": {
@@ -9654,10 +9934,10 @@
       "status": "ok"
     },
     "xiaomi/unicorn": {
-      "branch": "lineage-23.2",
-      "commit": "3e07b6e70cad9c66564ddadf8a0c53dfb7847322",
+      "branch": "lineage-24.0",
+      "commit": "ebd3f16d5509e78fc5ca933722a9be4819534203",
       "file_count": 7,
-      "pushed_at": "2026-06-30T16:05:52Z",
+      "pushed_at": "2026-10-27T22:47:14Z",
       "status": "ok"
     },
     "xiaomi/ursa": {
@@ -9669,9 +9949,9 @@
     },
     "xiaomi/vayu": {
       "branch": "lineage-23.2",
-      "commit": "f38ae8253ab19dfde43a2fd0af031b9c6101f521",
+      "commit": "1d25a67b90c28c4f6eff4c4f7b2a789dc477ec96",
       "file_count": 9,
-      "pushed_at": "2026-09-24T19:48:01Z",
+      "pushed_at": "2026-12-03T14:53:31Z",
       "status": "ok"
     },
     "xiaomi/vela": {
@@ -9689,10 +9969,10 @@
       "status": "ok"
     },
     "xiaomi/vermeer": {
-      "branch": "lineage-23.2",
-      "commit": "3c1131521fbcda2c556d14efc2cb57f3f4e52859",
+      "branch": "lineage-24.0",
+      "commit": "a8c83297e9b036ca18c4e215e16b56730ef55549",
       "file_count": 7,
-      "pushed_at": "2026-09-24T16:58:53Z",
+      "pushed_at": "2026-12-02T15:22:08Z",
       "status": "ok"
     },
     "xiaomi/vince": {
@@ -9720,7 +10000,7 @@
       "branch": "lineage-22.2",
       "commit": "db7db62f7446d70be9cb691fe29b212e16d44fe6",
       "file_count": 5,
-      "pushed_at": "2026-06-12T12:00:32Z",
+      "pushed_at": "2026-11-15T23:02:16Z",
       "status": "ok"
     },
     "xiaomi/whyred": {
@@ -9735,6 +10015,13 @@
       "commit": "ba789495f7362b3c512a45e61fedcdb8402b9d24",
       "file_count": 8,
       "pushed_at": "2021-04-21T17:20:46Z",
+      "status": "ok"
+    },
+    "xiaomi/xaga": {
+      "branch": "lineage-24.0",
+      "commit": "6a08306b6d00b359f1cb9fcbf59cf874df3c9e13",
+      "file_count": 8,
+      "pushed_at": "2026-10-11T13:40:26Z",
       "status": "ok"
     },
     "xiaomi/xmsirius": {
@@ -9752,10 +10039,10 @@
       "status": "empty"
     },
     "xiaomi/zeus": {
-      "branch": "lineage-23.2",
-      "commit": "d9daddec9299814d0d79870387ae5bccc5d4d055",
+      "branch": "lineage-24.0",
+      "commit": "dcd087acd2a68db387a044462570a7664cf3c99c",
       "file_count": 7,
-      "pushed_at": "2026-06-17T12:48:21Z",
+      "pushed_at": "2026-10-27T22:46:53Z",
       "status": "ok"
     },
     "xiaomi/ziyi": {
@@ -9766,10 +10053,10 @@
       "status": "empty"
     },
     "xiaomi/zizhan": {
-      "branch": "lineage-23.2",
-      "commit": "c9ec59d94f5e77f7d40b357c43a447395319315c",
+      "branch": "lineage-24.0",
+      "commit": "8474ba82bc10844e4ddce0925333d081fb5a471c",
       "file_count": 8,
-      "pushed_at": "2026-09-20T11:08:43Z",
+      "pushed_at": "2026-10-27T22:46:45Z",
       "status": "ok"
     },
     "yandex/amber": {
