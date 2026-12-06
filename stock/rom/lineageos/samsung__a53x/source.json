@@ -1,0 +1,52 @@
+{
+  "branch": "lineage-24.0",
+  "clone_url": "https://github.com/LineageOS/android_device_samsung_a53x.git",
+  "codename": "a53x",
+  "commit": "7def74eb7984edc246eb3605bc438aafcd1c20f9",
+  "file_count": 7,
+  "files": [
+    {
+      "path": "Android.bp",
+      "sha256": "d843104486d6251cc6f5cd37db30ecda7a45872fc67e213597af487b5cdbba0f",
+      "size": 114
+    },
+    {
+      "path": "AndroidProducts.mk",
+      "sha256": "9f6d7cf2465efb8ba1b6289bdddc47582df579b5abc0bd0d5f2f7832b0d5ecdb",
+      "size": 148
+    },
+    {
+      "path": "BoardConfig.mk",
+      "sha256": "c4ee205176d006c8ea633c0d6de08039bc4b2bb7dd02541397c24afb273836a6",
+      "size": 235
+    },
+    {
+      "path": "device.mk",
+      "sha256": "2af902c1b80f7000d40eb0b7ecaa58aec8a56d674a3f71b51874bd30708645ae",
+      "size": 1840
+    },
+    {
+      "path": "extract-files.py",
+      "sha256": "f1494e63be34d9c0d647527dddc9121fdb66e5dbbb7cd6ce7e37847bb08e10d0",
+      "size": 1996
+    },
+    {
+      "path": "lineage.dependencies",
+      "sha256": "32611c105eedc387564d7ae5ab2d0221624d7db465dbd98fbace48fa49d41d60",
+      "size": 233
+    },
+    {
+      "path": "proprietary-files.txt",
+      "sha256": "fed841ae7a1548b02fc93e8dfd95d2b014f690a49d38de9dc4e43d318aeb0cd3",
+      "size": 8816
+    }
+  ],
+  "kind": "device",
+  "repo": "android_device_samsung_a53x",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [],
+  "skipped_large": [],
+  "source_id": "lineageos",
+  "upstream_pushed_at": "2026-12-01T22:10:26Z",
+  "vendor": "samsung"
+}

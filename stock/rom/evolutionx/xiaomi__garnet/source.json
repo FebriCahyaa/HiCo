@@ -1,14 +1,14 @@
 {
-  "branch": "bka",
+  "branch": "cnb",
   "clone_url": "https://github.com/Evolution-X-Devices/device_xiaomi_garnet.git",
   "codename": "garnet",
-  "commit": "7efcab3e5687cb1cdfcebdc7eb3ccb1fb5a9855c",
-  "file_count": 18,
+  "commit": "4fce9020e330f1fa60218b4991c7a6186cfb88e4",
+  "file_count": 16,
   "files": [
     {
       "path": "Android.bp",
-      "sha256": "0d6c110e21ccc3cdce6169409981576ce1ff674b666638f6ac021b8f6e26b91a",
-      "size": 851
+      "sha256": "2f7e4859cfc1b9375215b3c7ac39ccd529ab2b4a22fd1dcd255499ee8d0f950a",
+      "size": 912
     },
     {
       "path": "AndroidProducts.mk",
@@ -17,33 +17,33 @@
     },
     {
       "path": "BoardConfig.mk",
-      "sha256": "b3fee95ff509a029999e1b31859cab10058c2dbbbeba7103ee39b24d874e8c5d",
-      "size": 8593
+      "sha256": "3b60bd8b81b1159c2a9b0ef5a4ab90148dc65ee501a5eec10c1772e18a7eacc8",
+      "size": 8397
     },
     {
       "path": "device.mk",
-      "sha256": "ea2f7b992a65b83bbaad268d7a918bef6c70c81dc59af14c28042ed5db7a927c",
-      "size": 20397
+      "sha256": "69e773fe812f81ac948616132a22859c2cadc7c70f69947b79f4d547bb50fbc0",
+      "size": 22083
     },
     {
       "path": "extract-files.py",
-      "sha256": "74a1e0246dc410be3a27f70f5f93e63bb15dc6b9cd4f57da39eb363c7fd400fc",
-      "size": 6445
+      "sha256": "adcd29d32e85435ac8964320167fa025c9bdcbc90b5b93ee44491af6b361fd0c",
+      "size": 6714
     },
     {
       "path": "parts/src/org/lineageos/settings/thermal/ThermalComposeActivity.kt",
-      "sha256": "aae6dc96658ce66092029a443a8b5375437af00678ea58b42a42bc8323d93268",
-      "size": 2365
+      "sha256": "d3fff739fbcb0b370695720bfe19bddf4d72ebb9145d0ee7907c47917345034e",
+      "size": 2357
     },
     {
       "path": "parts/src/org/lineageos/settings/thermal/ThermalService.kt",
-      "sha256": "d28dd33e7a60425561dfc3992df767f9c2c4f193bc894adcc4351b78abe00148",
-      "size": 3035
+      "sha256": "58863951bd8b5cec2cb7bcaefcbf9c81003a43dcbb5f526c1bd84568c2e6ae11",
+      "size": 3025
     },
     {
       "path": "parts/src/org/lineageos/settings/thermal/ThermalUtils.kt",
-      "sha256": "75a525bcb7a3ce02e4434cd33508f949b0386d82e5f66dc1e2470974c7de6108",
-      "size": 7417
+      "sha256": "7c5e85ca6d5d046f8353d40ce4e4b2269ca644f8765c1e42fa784dbcc040d94c",
+      "size": 7986
     },
     {
       "path": "parts/src/org/lineageos/settings/thermal/ThermalViewModel.kt",
@@ -72,23 +72,13 @@
     },
     {
       "path": "parts/src/org/lineageos/settings/thermal/ui/ThermalScreen.kt",
-      "sha256": "055f368cb019b24112ef8e55ecd8b2a05294a6370e898923ee31212dd4a7c64b",
-      "size": 8914
-    },
-    {
-      "path": "parts/src/org/lineageos/settings/thermal/ui/theme/Theme.kt",
-      "sha256": "917618eec604d9e9c244b23606a752fd37c84a1b9fcd692b0b702beba0a77bd1",
-      "size": 1866
-    },
-    {
-      "path": "parts/src/org/lineageos/settings/thermal/ui/theme/Type.kt",
-      "sha256": "f33f75915b93a6a00a4c3f5b98b46a0a7c51921800e3be5c3370ff6ab7abe0b6",
-      "size": 1019
+      "sha256": "b161bfbce41a83b118588b51fcf6705a3b14dc693194993f4f92c4d8ca3952ae",
+      "size": 9308
     },
     {
       "path": "proprietary-files.txt",
-      "sha256": "d57e56a3fafc2939c48258f72fb0a583aa82d1cce2619937c494041473847e02",
-      "size": 106946
+      "sha256": "44e10a91e510410bbef1e853ce4295a25445a2d56a8428c1568a2ae6a61b7ed4",
+      "size": 105795
     },
     {
       "path": "sepolicy/vendor/mi_thermald.te",
@@ -102,6 +92,6 @@
   "serves": [],
   "skipped_large": [],
   "source_id": "evolutionx",
-  "upstream_pushed_at": "2026-09-22T08:37:27Z",
+  "upstream_pushed_at": "2026-12-05T13:48:31Z",
   "vendor": "xiaomi"
 }

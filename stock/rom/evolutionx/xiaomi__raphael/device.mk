@@ -1,6 +1,5 @@
 #
-# Copyright (C) 2021-2022 The LineageOS Project
-#
+# SPDX-FileCopyrightText: The LineageOS Project
 # SPDX-License-Identifier: Apache-2.0
 #
 
@@ -38,6 +37,7 @@ $(call inherit-product-if-exists, device/xiaomi/miuicamera/device.mk)
 PRODUCT_PACKAGES += \
     libMegviiFacepp-0.5.2 \
     libmegface \
+    libmpbase_shim \
     libpiex_shim
 
 # Camera motor
@@ -56,6 +56,12 @@ PRODUCT_PACKAGES += \
 
 # Init
 $(call soong_config_set,xiaomi_msmnile,variant_lib,//$(LOCAL_PATH):libvariant_xiaomi_raphael)
+
+# NFC configs
+PRODUCT_PACKAGES += \
+    libnfc-nci.conf \
+    libnfc-nxp_RF.conf \
+    libnfc-nxp.conf
 
 # Overlays
 PRODUCT_PACKAGES += \

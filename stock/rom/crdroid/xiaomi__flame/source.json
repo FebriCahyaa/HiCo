@@ -1,0 +1,52 @@
+{
+  "branch": "17.0",
+  "clone_url": "https://github.com/crdroidandroid/android_device_xiaomi_flame.git",
+  "codename": "flame",
+  "commit": "915a522e4808e1603b74e44918a28392b3e3725b",
+  "file_count": 7,
+  "files": [
+    {
+      "path": "Android.bp",
+      "sha256": "707dfc2d777467f015a5a541aab6a90e1706ce1e3f00369640e8e81cd4eb7e29",
+      "size": 364
+    },
+    {
+      "path": "AndroidProducts.mk",
+      "sha256": "85e401f2ea09f9b117ad6634f70c2c592462df55a710c6a526e4b73643d1c072",
+      "size": 148
+    },
+    {
+      "path": "BoardConfig.mk",
+      "sha256": "e15f264d201f20bf90e067ec6caf81b2cc26dafb3d4ae16d68453a40e6112f4c",
+      "size": 7585
+    },
+    {
+      "path": "device.mk",
+      "sha256": "71bba4d612371346e34903bc2b42aeadc58d1ce01e4c98d3b33d4db9c35cd9fe",
+      "size": 16126
+    },
+    {
+      "path": "extract-files.py",
+      "sha256": "b63243627b567cf1a6cc3217a4e3da7afa6d51f4fcc277b44ae2cec9e92522c2",
+      "size": 5018
+    },
+    {
+      "path": "proprietary-files.txt",
+      "sha256": "ab5ea5b8b734bf5170700bab41236c47523112a92f4a9efbab90b37f37047069",
+      "size": 89786
+    },
+    {
+      "path": "sepolicy/vendor/mi_thermald.te",
+      "sha256": "2958f83e13d0f36922599d0ce9dd941ff63e6a62607ce5145b5ce404682735e4",
+      "size": 1488
+    }
+  ],
+  "kind": "device",
+  "repo": "android_device_xiaomi_flame",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [],
+  "skipped_large": [],
+  "source_id": "crdroid",
+  "upstream_pushed_at": "2026-12-02T09:49:03Z",
+  "vendor": "xiaomi"
+}

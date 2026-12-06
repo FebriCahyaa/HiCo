@@ -17,9 +17,13 @@ PRODUCT_COPY_FILES += \
 TARGET_SCREEN_HEIGHT := 2340
 TARGET_SCREEN_WIDTH := 1080
 
-# Display config
+# Display config (stock DDC renamed to live unique display id)
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/display/displayconfig.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630947118961383299.xml
+
+# FlipFlap
+PRODUCT_PACKAGES += \
+    FlipFlap
 
 # Init
 PRODUCT_PACKAGES += \
@@ -32,11 +36,16 @@ PRODUCT_SOONG_NAMESPACES += \
 # Overlays
 PRODUCT_PACKAGES += \
     ApertureResDm2q \
+    FlipFlapResDm2q \
     FrameworksResDm2q \
     LineageResDm2q \
     SettingsProviderResDm2q \
     SystemUIResDm2q \
     WifiResTargetDm2q
+
+# Power
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/powerhint.json:$(TARGET_COPY_OUT_VENDOR)/etc/powerhint.json
 
 # Touch features
 PRODUCT_PACKAGES += \

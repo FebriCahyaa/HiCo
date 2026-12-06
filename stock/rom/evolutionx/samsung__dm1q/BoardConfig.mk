@@ -14,9 +14,6 @@ TARGET_OTA_ASSERT_DEVICE := dm1q
 # Display
 TARGET_SCREEN_DENSITY := 450
 
-# Kernel
-TARGET_KERNEL_CONFIG := dm1q_defconfig
-
 # Kernel Modules
 BOARD_RECOVERY_RAMDISK_KERNEL_MODULES_LOAD := $(strip $(shell cat $(DEVICE_PATH)/kernel/modules.load.recovery))
 BOARD_SYSTEM_KERNEL_MODULES_LOAD := $(strip $(shell cat $(DEVICE_PATH)/kernel/modules.load.system_dlkm))

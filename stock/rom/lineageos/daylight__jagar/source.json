@@ -1,0 +1,57 @@
+{
+  "branch": "lineage-24.0",
+  "clone_url": "https://github.com/LineageOS/android_device_daylight_jagar.git",
+  "codename": "jagar",
+  "commit": "2a5ffce6de367d62c6945f9b9552d98c62950b10",
+  "file_count": 8,
+  "files": [
+    {
+      "path": "Android.bp",
+      "sha256": "7b2e3367c2497b086ff890f59946e6df59ce635c144e755d9c55c590742bece7",
+      "size": 115
+    },
+    {
+      "path": "AndroidProducts.mk",
+      "sha256": "360d22c8bb29998e0173d7d0f7364f71261b24ac4295592f9f58009905e52e39",
+      "size": 148
+    },
+    {
+      "path": "BoardConfig.mk",
+      "sha256": "f9d3fc96e998c5332cfbe1fb65d02a29194b71aa2db5650fba59848dfd5711bc",
+      "size": 6261
+    },
+    {
+      "path": "device.mk",
+      "sha256": "c1d9d96d354aa867fa26bd034f4059f04e8e5c6aba2051edf755756fb7e374fd",
+      "size": 11232
+    },
+    {
+      "path": "extract-files.py",
+      "sha256": "2c1e6600d9e3301b010a0c27bf53723604fba1fafbd530291ac5ae80251d6f5b",
+      "size": 3658
+    },
+    {
+      "path": "lineage.dependencies",
+      "sha256": "d1686ee6bf7133eaf39767dcbd9579ee86ea0ae6bc886ab0c3f7886180c813d3",
+      "size": 322
+    },
+    {
+      "path": "proprietary-files.txt",
+      "sha256": "df8eafb19b13882afe2a4c39477132b78dd4380e651bc00616bc5ab495440ffe",
+      "size": 27100
+    },
+    {
+      "path": "vendor.prop",
+      "sha256": "30faf4feddb6e0b6a1210604e6862783cb3fe82c2e3cd629dffa219529eb0fee",
+      "size": 7465
+    }
+  ],
+  "kind": "device",
+  "repo": "android_device_daylight_jagar",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [],
+  "skipped_large": [],
+  "source_id": "lineageos",
+  "upstream_pushed_at": "2026-11-28T18:42:16Z",
+  "vendor": "daylight"
+}
