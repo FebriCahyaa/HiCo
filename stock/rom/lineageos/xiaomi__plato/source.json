@@ -1,0 +1,57 @@
+{
+  "branch": "lineage-24.0",
+  "clone_url": "https://github.com/LineageOS/android_device_xiaomi_plato.git",
+  "codename": "plato",
+  "commit": "0c48b75e41a1338e847c7ec95dc90308f164cf54",
+  "file_count": 8,
+  "files": [
+    {
+      "path": "Android.bp",
+      "sha256": "774bfef301afb67c8342af14eaca97f50b64642fb46123bf058c9b34d8f62cd4",
+      "size": 20
+    },
+    {
+      "path": "AndroidProducts.mk",
+      "sha256": "2a0ff5f9c3025672d6501f2ed5715be1ef75cfe98a4b8151085f3756ffea912c",
+      "size": 148
+    },
+    {
+      "path": "BoardConfig.mk",
+      "sha256": "0f66dc657a0db24ffc7d70d82165c6fcfde78163d1c3167d199f4e0c9165adc0",
+      "size": 1062
+    },
+    {
+      "path": "device.mk",
+      "sha256": "cc655bd6fdd2f463abd01fc5efc1c3d1bd1a2be335b2c2db44e86da629fde8c2",
+      "size": 2513
+    },
+    {
+      "path": "extract-files.py",
+      "sha256": "952ab1cdf7a75df50bdbb8c31328f48fcf2e2bb57fb87839b0a873f8f56d03ee",
+      "size": 3900
+    },
+    {
+      "path": "lineage.dependencies",
+      "sha256": "601e5cc32ad568a1137d9243fad74b79449161e34fdfc851553f2e980a37d005",
+      "size": 118
+    },
+    {
+      "path": "proprietary-files.txt",
+      "sha256": "dd758d0e11821ac7e28155e7fabb2497760145eec4e7e3de14988d0cd4b1cff2",
+      "size": 42507
+    },
+    {
+      "path": "vendor.prop",
+      "sha256": "6abfba78932db7af0071ab46759afafbdb87f721c0b692465b7038cb9ba75606",
+      "size": 1660
+    }
+  ],
+  "kind": "device",
+  "repo": "android_device_xiaomi_plato",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [],
+  "skipped_large": [],
+  "source_id": "lineageos",
+  "upstream_pushed_at": "2026-11-25T17:00:16Z",
+  "vendor": "xiaomi"
+}

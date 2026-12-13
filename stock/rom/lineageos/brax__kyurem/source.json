@@ -1,0 +1,62 @@
+{
+  "branch": "lineage-24.0",
+  "clone_url": "https://github.com/LineageOS/android_device_brax_kyurem.git",
+  "codename": "kyurem",
+  "commit": "7b0d1dd7a93b2c495f88dbfa29ffb5a9deaeb473",
+  "file_count": 9,
+  "files": [
+    {
+      "path": "Android.bp",
+      "sha256": "7b2e3367c2497b086ff890f59946e6df59ce635c144e755d9c55c590742bece7",
+      "size": 115
+    },
+    {
+      "path": "AndroidProducts.mk",
+      "sha256": "ea72405f7a02fda4d7afd02cca6d66e3036a0e2384b9d0540ef0f90f7e7b8ac4",
+      "size": 149
+    },
+    {
+      "path": "BoardConfig.mk",
+      "sha256": "50867bf534a78118a9cc4e415f47bdd49d01ec5c28c3ec77552b611ac9922f57",
+      "size": 7372
+    },
+    {
+      "path": "configs/thermal/thermal_info_config.json",
+      "sha256": "07184f4c2742a6748065941db95b149efb993f2f649b07b14799b01027f8f9a4",
+      "size": 2883
+    },
+    {
+      "path": "device.mk",
+      "sha256": "4ed3a76009481ca3f68c0806b30c7ffe6b9b3ed2e799e74c7908bf7ebb4644b2",
+      "size": 15482
+    },
+    {
+      "path": "extract-files.py",
+      "sha256": "33c0a69a75bdbbebeddd0b766c6cc00bd528662e9b9126bfa69c9cba5536872b",
+      "size": 9742
+    },
+    {
+      "path": "lineage.dependencies",
+      "sha256": "7e8985fca79b52517e77401a13af9f88562c53e03f67b9dda79d2206b942f351",
+      "size": 538
+    },
+    {
+      "path": "proprietary-files.txt",
+      "sha256": "e6e6242fdb9f22d10b76ce8982389c4cf23e26ee180e9a09d4e1e6f407ae46fc",
+      "size": 68694
+    },
+    {
+      "path": "vendor.prop",
+      "sha256": "5ce0b0adb67f2766d78edddd2e43708e137df5522be3e2232ccf0e264a133619",
+      "size": 9824
+    }
+  ],
+  "kind": "device",
+  "repo": "android_device_brax_kyurem",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [],
+  "skipped_large": [],
+  "source_id": "lineageos",
+  "upstream_pushed_at": "2026-12-13T01:26:10Z",
+  "vendor": "brax"
+}

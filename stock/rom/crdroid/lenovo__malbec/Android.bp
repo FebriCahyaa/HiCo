@@ -1,0 +1,97 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+// This namespace has to exist even while the tree defines almost nothing of its
+// own: vendor/lenovo/malbec/Android.bp lists "device/lenovo/malbec" among its
+// imports, and Soong aborts when an imported namespace is not declared.
+soong_namespace {
+}
+
+// Symlinks the stock vendor image carries that point at runtime locations rather
+// than at files we ship, so extract-utils cannot generate them from
+// proprietary-files.txt. The build creates /vendor/odm and /vendor/lib/modules
+// on its own (build/make/core/Makefile create-partition-compat-symlink), so
+// those two are deliberately absent here.
+
+// WLAN firmware is fetched to /data at runtime by the OTA update path.
+install_symlink {
+    name: "malbec_wlanmdsp_otaupdate_symlink",
+    vendor: true,
+    installed_location: "firmware/wlanmdsp.otaupdate",
+    symlink_target: "/data/vendor/firmware/wlanmdsp.mbn",
+}
+
+// The qca_cld3 driver looks for its config and MAC under
+// /vendor/firmware/wlan/qca_cld/<chip>/. Stock redirects the config to the real
+// file in /vendor/etc/wifi/<chip>/ and the MAC to the persist partition, which
+// is where the per-unit address actually lives.
+//
+// ★ Exactly one chip, not five. This device runs wcn7750 -- lsmod shows
+// qca_cld3_wcn7750 bound -- and the stock vendor image ships all five chip
+// directories only because it is one image across several SKUs.
+//
+// An earlier revision of this comment said keeping all five "costs nothing and
+// matches stock exactly". Both halves were wrong. It does not match stock,
+// because we extract exactly one of the five targets
+// (proprietary-files.txt: vendor/etc/wifi/wcn7750/WCNSS_qcom_cfg.ini) while the
+// factory image has all five -- so four of the config symlinks pointed at
+// nothing. And it is not free: init.malbec.rc creates only
+// /mnt/vendor/persist/wcn7750, so the other four MAC symlinks dangle as well.
+// Eight symlinks into empty space is not parity with anything.
+
+
+
+
+install_symlink {
+    name: "malbec_wlan_cfg_wcn7750_symlink",
+    vendor: true,
+    installed_location: "firmware/wlan/qca_cld/wcn7750/WCNSS_qcom_cfg.ini",
+    symlink_target: "/vendor/etc/wifi/wcn7750/WCNSS_qcom_cfg.ini",
+}
+
+
+
+
+
+install_symlink {
+    name: "malbec_wlan_mac_wcn7750_symlink",
+    vendor: true,
+    installed_location: "firmware/wlan/qca_cld/wcn7750/wlan_mac.bin",
+    symlink_target: "/mnt/vendor/persist/wcn7750/wlan_mac.bin",
+}
+
+// `prefer: true` replaces only a source module's main artifact. Soong still
+// exports the source module's init_rc/vintf_fragments auxiliary rules, which
+// used to collide with same-named extracted files. Init and libvintf load every
+// file in their respective directories, so device-owned unique basenames keep
+// the declarations without depending on Make's last-recipe-wins behaviour.
+prebuilt_etc {
+    name: "init.malbec-proprietary-services.rc",
+    src: "configs/init/init.malbec-proprietary-services.rc",
+    filename_from_src: true,
+    sub_dir: "init",
+    vendor: true,
+}
+
+vintf_fragment {
+    name: "malbec_proprietary_hal_manifest",
+    src: "configs/vintf/manifest_malbec_proprietary.xml",
+    vendor: true,
+}
+
+prebuilt_etc {
+    name: "malbec_wpa_supplicant_overlay",
+    src: "configs/wifi/wpa_supplicant_overlay.conf",
+    filename: "wpa_supplicant_overlay.conf",
+    sub_dir: "wifi",
+    vendor: true,
+}
+
+// CneApp loads libvndfwk_detect_jni.qti_vendor.so from its own lib directory,
+// and stock points that at the copy in /vendor/lib64 rather than shipping it
+// twice. No module for it here: upstream already has one that does exactly
+// this, and it also pulls in the library itself --
+// vendor/qcom/opensource/core-utils-vendor/fwk-detect/Android.bp:56-62,
+// CneApp.libvndfwk_detect_jni.qti_vendor_symlink. device.mk lists it.

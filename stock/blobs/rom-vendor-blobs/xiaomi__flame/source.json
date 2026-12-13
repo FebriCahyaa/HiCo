@@ -1,0 +1,127 @@
+{
+  "branch": "cnb",
+  "clone_url": "https://github.com/Evolution-X-Devices/vendor_xiaomi_flame.git",
+  "codename": "flame",
+  "commit": "0b2ed86045a7cbdc9aa6f6e69c792f6b3ebce6e6",
+  "file_count": 22,
+  "files": [
+    {
+      "path": "proprietary/vendor/etc/init/init.mi_thermald.rc",
+      "sha256": "44600f3b1243fdd74940debb921544431c30e287b4dd5e5134fd996cd1dbd7fd",
+      "size": 839
+    },
+    {
+      "path": "proprietary/vendor/etc/init/init_thermal-engine-v2.rc",
+      "sha256": "12d47370fc02e9be9f911c757518d37fa18d66474f251ed02f09c5c288403a4e",
+      "size": 530
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-camera.conf",
+      "sha256": "c54fac10c0f21f86a8e8992f044db264dc15d37ab597c70b22de5e638295ad21",
+      "size": 2096
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-cclassvideo.conf",
+      "sha256": "68d0567c1b784c53387acbc7fd381bfa8f679947c26f3973336e94fc9b422c59",
+      "size": 2192
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-cgame.conf",
+      "sha256": "64bc94fb5e21b1a34dcf23326fb2259e6709c4f54239eaee76c4c0251cc9dd34",
+      "size": 1728
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-chg-only.conf",
+      "sha256": "066b09c16c8df4a4881461193b230896cacdb237336528986c7a6b91e39daf09",
+      "size": 2231
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-class0.conf",
+      "sha256": "a27a4676e9985f1b135fc8c5dade04384d18b81006ff7b9911a44fe8d53d2d22",
+      "size": 2304
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-engine.conf",
+      "sha256": "c32b39af7a19759a7db7f8b2d92d069a0534848aa7a195ca2cec24aa6c317cb3",
+      "size": 84
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-hp-mgame.conf",
+      "sha256": "3f433ab38c98a5e784ad8f0f46d5ce49325ad2ca8a3aca2816955d7dc253cf8b",
+      "size": 1760
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-hp-normal.conf",
+      "sha256": "2b4493905ace03efe590ff459825deb5a9a0e83154b3de12359f90473dedaf7d",
+      "size": 1920
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-huanji.conf",
+      "sha256": "9dd79aa015536fa2c7ce8c8390ff4690410ed1765760c54ad2a24d2b7f8d91c5",
+      "size": 1856
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-livestream.conf",
+      "sha256": "1b9099b9c762e7b283b6e0c0bbab81321a99dbde3fcddcd4be1fb065a39868c3",
+      "size": 2192
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-map.conf",
+      "sha256": "ec332df5f5b3f6bee9b67837b16dae6460ff1d1a354578799d9143837ef319a7",
+      "size": 544
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-mgame.conf",
+      "sha256": "f51ae1b9dcb827ca0cc47768089ddfc53a10319e33444cad95ce811559995921",
+      "size": 1728
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-navigation.conf",
+      "sha256": "7430198bff3de44582be44527e0310630dbf80748a3cedfd15d436ba59e19710",
+      "size": 1856
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-nolimits.conf",
+      "sha256": "865690f1a5e178cb54f503352860296a8fe0e29850241f7e7e8a67de2057cf66",
+      "size": 1168
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-normal.conf",
+      "sha256": "29c8afee65d482cc6701cce242e79daf69306344f091953d40b74f9ce5001c36",
+      "size": 2336
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-phone.conf",
+      "sha256": "7b65db112931fe09c6dde374aa2f5007957a57a67b0e8e6b16378145174cba98",
+      "size": 1840
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-tgame.conf",
+      "sha256": "e518881cce2d8201546025289a2d7d0f6ebc327149f8217b9dc4509bc11612a2",
+      "size": 1744
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-video.conf",
+      "sha256": "750952ee0bb6f45dfea133d5868c30c3550101c9f01311f7444de3d5ec7f8615",
+      "size": 2256
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-videochat.conf",
+      "sha256": "e7a0d284e49002cccf0bd958d73515e5077ff51e8536e15470e79fdfb81b8142",
+      "size": 2208
+    },
+    {
+      "path": "proprietary/vendor/etc/thermald-devices.conf",
+      "sha256": "8b101933aef14fc89358e36150ebb6a870438b5c0d993946702b901006a9191d",
+      "size": 1051
+    }
+  ],
+  "kind": "device",
+  "repo": "vendor_xiaomi_flame",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [],
+  "skipped_large": [],
+  "source_id": "rom-vendor-blobs",
+  "upstream_pushed_at": null,
+  "vendor": "xiaomi"
+}

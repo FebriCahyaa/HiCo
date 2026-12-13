@@ -1,6 +1,6 @@
 {
-  "common_count": 17,
-  "device_count": 55,
+  "common_count": 19,
+  "device_count": 67,
   "devices": [
     {
       "archived": false,
@@ -43,7 +43,7 @@
       "fork": false,
       "kind": "device",
       "repo": "android_device_motorola_cancunf",
-      "updated_at": "2026-08-01T20:03:22Z",
+      "updated_at": "2026-12-09T14:44:45Z",
       "vendor": "motorola"
     },
     {
@@ -54,7 +54,7 @@
       "fork": false,
       "kind": "device",
       "repo": "android_device_motorola_cancunf-kernel",
-      "updated_at": "2026-08-01T20:03:38Z",
+      "updated_at": "2026-11-14T06:24:09Z",
       "vendor": "motorola"
     },
     {
@@ -65,7 +65,7 @@
       "fork": false,
       "kind": "device",
       "repo": "android_device_motorola_dubai",
-      "updated_at": "2026-08-20T13:46:15Z",
+      "updated_at": "2026-10-19T18:39:04Z",
       "vendor": "motorola"
     },
     {
@@ -77,6 +77,28 @@
       "kind": "device",
       "repo": "android_device_motorola_kiev",
       "updated_at": "2026-06-01T19:42:32Z",
+      "vendor": "motorola"
+    },
+    {
+      "archived": false,
+      "clone_url": "https://github.com/PixelOS-Devices/android_device_motorola_mumba.git",
+      "codename": "mumba",
+      "default_branch": "seventeen-qpr2",
+      "fork": false,
+      "kind": "device",
+      "repo": "android_device_motorola_mumba",
+      "updated_at": "2026-12-10T09:19:26Z",
+      "vendor": "motorola"
+    },
+    {
+      "archived": false,
+      "clone_url": "https://github.com/PixelOS-Devices/android_device_motorola_sm6450-common.git",
+      "codename": "sm6450-common",
+      "default_branch": "seventeen-qpr2",
+      "fork": false,
+      "kind": "common",
+      "repo": "android_device_motorola_sm6450-common",
+      "updated_at": "2026-12-10T09:18:04Z",
       "vendor": "motorola"
     },
     {
@@ -98,8 +120,30 @@
       "fork": false,
       "kind": "common",
       "repo": "android_device_motorola_sm7325-common",
-      "updated_at": "2026-08-20T13:46:31Z",
+      "updated_at": "2026-10-19T18:38:59Z",
       "vendor": "motorola"
+    },
+    {
+      "archived": false,
+      "clone_url": "https://github.com/PixelOS-Devices/android_device_motorola_tundra.git",
+      "codename": "tundra",
+      "default_branch": "seventeen",
+      "fork": false,
+      "kind": "device",
+      "repo": "android_device_motorola_tundra",
+      "updated_at": "2026-11-10T10:33:12Z",
+      "vendor": "motorola"
+    },
+    {
+      "archived": false,
+      "clone_url": "https://github.com/PixelOS-Devices/android_device_nothing_camera-Spacewar.git",
+      "codename": "camera-spacewar",
+      "default_branch": "seventeen",
+      "fork": false,
+      "kind": "device",
+      "repo": "android_device_nothing_camera-Spacewar",
+      "updated_at": "2026-11-10T08:56:01Z",
+      "vendor": "nothing"
     },
     {
       "archived": false,
@@ -109,18 +153,18 @@
       "fork": false,
       "kind": "device",
       "repo": "android_device_nothing_Spacewar",
-      "updated_at": "2026-09-21T10:50:21Z",
+      "updated_at": "2026-12-08T10:05:28Z",
       "vendor": "nothing"
     },
     {
       "archived": false,
       "clone_url": "https://github.com/PixelOS-Devices/android_device_oneplus_aston.git",
       "codename": "aston",
-      "default_branch": "sixteen-qpr2",
+      "default_branch": "seventeen",
       "fork": false,
       "kind": "device",
       "repo": "android_device_oneplus_aston",
-      "updated_at": "2026-09-27T11:25:57Z",
+      "updated_at": "2026-11-09T05:52:16Z",
       "vendor": "oneplus"
     },
     {
@@ -142,18 +186,18 @@
       "fork": false,
       "kind": "device",
       "repo": "android_device_oneplus_astonc",
-      "updated_at": "2026-09-26T10:33:43Z",
+      "updated_at": "2026-11-09T07:13:14Z",
       "vendor": "oneplus"
     },
     {
       "archived": false,
       "clone_url": "https://github.com/PixelOS-Devices/android_device_oneplus_benz.git",
       "codename": "benz",
-      "default_branch": "sixteen-qpr1",
+      "default_branch": "seventeen",
       "fork": false,
       "kind": "device",
       "repo": "android_device_oneplus_benz",
-      "updated_at": "2026-09-26T10:20:34Z",
+      "updated_at": "2026-12-09T14:40:41Z",
       "vendor": "oneplus"
     },
     {
@@ -171,11 +215,22 @@
       "archived": false,
       "clone_url": "https://github.com/PixelOS-Devices/android_device_oneplus_caihong.git",
       "codename": "caihong",
-      "default_branch": "sixteen-qpr1",
+      "default_branch": "seventeen",
       "fork": false,
       "kind": "device",
       "repo": "android_device_oneplus_caihong",
-      "updated_at": "2026-09-26T10:19:19Z",
+      "updated_at": "2026-11-23T12:24:53Z",
+      "vendor": "oneplus"
+    },
+    {
+      "archived": false,
+      "clone_url": "https://github.com/PixelOS-Devices/android_device_oneplus_infiniti.git",
+      "codename": "infiniti",
+      "default_branch": "seventeen-qpr2",
+      "fork": false,
+      "kind": "device",
+      "repo": "android_device_oneplus_infiniti",
+      "updated_at": "2026-12-11T07:31:54Z",
       "vendor": "oneplus"
     },
     {
@@ -186,7 +241,7 @@
       "fork": false,
       "kind": "device",
       "repo": "android_device_oneplus_martini",
-      "updated_at": "2026-08-31T09:08:07Z",
+      "updated_at": "2026-12-09T14:41:20Z",
       "vendor": "oneplus"
     },
     {
@@ -226,22 +281,22 @@
       "archived": false,
       "clone_url": "https://github.com/PixelOS-Devices/android_device_oneplus_sm8350-common.git",
       "codename": "sm8350-common",
-      "default_branch": "seventeen",
+      "default_branch": "seventeen-qpr2",
       "fork": false,
       "kind": "common",
       "repo": "android_device_oneplus_sm8350-common",
-      "updated_at": "2026-08-31T17:13:56Z",
+      "updated_at": "2026-12-12T20:24:04Z",
       "vendor": "oneplus"
     },
     {
       "archived": false,
       "clone_url": "https://github.com/PixelOS-Devices/android_device_oneplus_sm8550-common.git",
       "codename": "sm8550-common",
-      "default_branch": "sixteen-qpr1",
+      "default_branch": "seventeen",
       "fork": false,
       "kind": "common",
       "repo": "android_device_oneplus_sm8550-common",
-      "updated_at": "2026-09-28T17:33:16Z",
+      "updated_at": "2026-12-09T14:44:35Z",
       "vendor": "oneplus"
     },
     {
@@ -259,11 +314,22 @@
       "archived": false,
       "clone_url": "https://github.com/PixelOS-Devices/android_device_oneplus_sm8650-common.git",
       "codename": "sm8650-common",
-      "default_branch": "sixteen-qpr2",
+      "default_branch": "seventeen",
       "fork": false,
       "kind": "common",
       "repo": "android_device_oneplus_sm8650-common",
-      "updated_at": "2026-09-26T10:18:24Z",
+      "updated_at": "2026-11-28T13:17:25Z",
+      "vendor": "oneplus"
+    },
+    {
+      "archived": false,
+      "clone_url": "https://github.com/PixelOS-Devices/android_device_oneplus_sm8850-common.git",
+      "codename": "sm8850-common",
+      "default_branch": "main",
+      "fork": false,
+      "kind": "common",
+      "repo": "android_device_oneplus_sm8850-common",
+      "updated_at": "2026-12-08T16:35:45Z",
       "vendor": "oneplus"
     },
     {
@@ -279,13 +345,24 @@
     },
     {
       "archived": false,
+      "clone_url": "https://github.com/PixelOS-Devices/android_device_realme_balese.git",
+      "codename": "balese",
+      "default_branch": "seventeen-qpr2",
+      "fork": false,
+      "kind": "device",
+      "repo": "android_device_realme_balese",
+      "updated_at": "2026-12-11T07:01:59Z",
+      "vendor": "realme"
+    },
+    {
+      "archived": false,
       "clone_url": "https://github.com/PixelOS-Devices/android_device_realme_lunaa.git",
       "codename": "lunaa",
       "default_branch": "sixteen-qpr1",
       "fork": false,
       "kind": "device",
       "repo": "android_device_realme_lunaa",
-      "updated_at": "2026-03-30T08:32:30Z",
+      "updated_at": "2026-12-09T14:49:40Z",
       "vendor": "realme"
     },
     {
@@ -296,18 +373,18 @@
       "fork": false,
       "kind": "device",
       "repo": "android_device_realme_nemo",
-      "updated_at": "2026-04-22T17:28:02Z",
+      "updated_at": "2026-11-14T02:48:57Z",
       "vendor": "realme"
     },
     {
       "archived": false,
       "clone_url": "https://github.com/PixelOS-Devices/android_device_realme_porsche.git",
       "codename": "porsche",
-      "default_branch": "seventeen",
+      "default_branch": "seventeen-qpr2",
       "fork": false,
       "kind": "device",
       "repo": "android_device_realme_porsche",
-      "updated_at": "2026-08-30T18:56:52Z",
+      "updated_at": "2026-12-12T22:18:54Z",
       "vendor": "realme"
     },
     {
@@ -340,7 +417,7 @@
       "fork": false,
       "kind": "device",
       "repo": "android_device_realme_RMX2020",
-      "updated_at": "2026-09-28T06:59:44Z",
+      "updated_at": "2026-12-09T14:44:50Z",
       "vendor": "realme"
     },
     {
@@ -384,7 +461,7 @@
       "fork": false,
       "kind": "device",
       "repo": "android_device_sony_pdx237",
-      "updated_at": "2026-09-26T10:39:17Z",
+      "updated_at": "2026-11-17T02:54:11Z",
       "vendor": "sony"
     },
     {
@@ -395,7 +472,7 @@
       "fork": false,
       "kind": "common",
       "repo": "android_device_sony_sm8450-common",
-      "updated_at": "2026-09-13T16:50:48Z",
+      "updated_at": "2026-11-24T05:28:16Z",
       "vendor": "sony"
     },
     {
@@ -406,7 +483,7 @@
       "fork": false,
       "kind": "common",
       "repo": "android_device_sony_sm8550-common",
-      "updated_at": "2026-09-26T10:39:12Z",
+      "updated_at": "2026-11-17T02:54:12Z",
       "vendor": "sony"
     },
     {
@@ -417,7 +494,18 @@
       "fork": false,
       "kind": "device",
       "repo": "android_device_xiaomi_alioth",
-      "updated_at": "2026-09-22T11:19:22Z",
+      "updated_at": "2026-11-28T13:13:28Z",
+      "vendor": "xiaomi"
+    },
+    {
+      "archived": false,
+      "clone_url": "https://github.com/PixelOS-Devices/android_device_xiaomi_alioth-miuicamera.git",
+      "codename": "alioth-miuicamera",
+      "default_branch": "seventeen",
+      "fork": false,
+      "kind": "device",
+      "repo": "android_device_xiaomi_alioth-miuicamera",
+      "updated_at": "2026-10-25T07:58:39Z",
       "vendor": "xiaomi"
     },
     {
@@ -450,7 +538,7 @@
       "fork": false,
       "kind": "device",
       "repo": "android_device_xiaomi_davinci",
-      "updated_at": "2026-09-19T15:44:18Z",
+      "updated_at": "2026-10-31T14:04:39Z",
       "vendor": "xiaomi"
     },
     {
@@ -461,7 +549,7 @@
       "fork": false,
       "kind": "device",
       "repo": "android_device_xiaomi_garnet",
-      "updated_at": "2026-08-21T21:29:04Z",
+      "updated_at": "2026-11-14T12:52:02Z",
       "vendor": "xiaomi"
     },
     {
@@ -483,14 +571,14 @@
       "fork": false,
       "kind": "device",
       "repo": "android_device_xiaomi_gauguin",
-      "updated_at": "2026-09-21T20:53:49Z",
+      "updated_at": "2026-10-31T07:39:11Z",
       "vendor": "xiaomi"
     },
     {
       "archived": false,
       "clone_url": "https://github.com/PixelOS-Devices/android_device_xiaomi_ginkgo.git",
       "codename": "ginkgo",
-      "default_branch": "sixteen-qpr2",
+      "default_branch": "seventeen",
       "fork": false,
       "kind": "device",
       "repo": "android_device_xiaomi_ginkgo",
@@ -501,11 +589,11 @@
       "archived": false,
       "clone_url": "https://github.com/PixelOS-Devices/android_device_xiaomi_lisa.git",
       "codename": "lisa",
-      "default_branch": "sixteen-qpr2",
+      "default_branch": "seventeen",
       "fork": false,
       "kind": "device",
       "repo": "android_device_xiaomi_lisa",
-      "updated_at": "2026-03-27T18:55:15Z",
+      "updated_at": "2026-12-13T07:26:47Z",
       "vendor": "xiaomi"
     },
     {
@@ -532,13 +620,24 @@
     },
     {
       "archived": false,
+      "clone_url": "https://github.com/PixelOS-Devices/android_device_xiaomi_miuicamera-sunny.git",
+      "codename": "miuicamera-sunny",
+      "default_branch": "seventeen",
+      "fork": false,
+      "kind": "device",
+      "repo": "android_device_xiaomi_miuicamera-sunny",
+      "updated_at": "2026-11-12T20:33:28Z",
+      "vendor": "xiaomi"
+    },
+    {
+      "archived": false,
       "clone_url": "https://github.com/PixelOS-Devices/android_device_xiaomi_miuicamera-surya.git",
       "codename": "miuicamera-surya",
       "default_branch": "sixteen-qpr2",
       "fork": false,
       "kind": "device",
       "repo": "android_device_xiaomi_miuicamera-surya",
-      "updated_at": "2026-02-19T15:05:10Z",
+      "updated_at": "2026-10-28T12:06:10Z",
       "vendor": "xiaomi"
     },
     {
@@ -554,9 +653,20 @@
     },
     {
       "archived": false,
+      "clone_url": "https://github.com/PixelOS-Devices/android_device_xiaomi_miuicamera-thor.git",
+      "codename": "miuicamera-thor",
+      "default_branch": "seventeen",
+      "fork": false,
+      "kind": "device",
+      "repo": "android_device_xiaomi_miuicamera-thor",
+      "updated_at": "2026-11-19T04:32:29Z",
+      "vendor": "xiaomi"
+    },
+    {
+      "archived": false,
       "clone_url": "https://github.com/PixelOS-Devices/android_device_xiaomi_miuicamera-toco.git",
       "codename": "miuicamera-toco",
-      "default_branch": "sixteen-qpr2",
+      "default_branch": "seventeen",
       "fork": false,
       "kind": "device",
       "repo": "android_device_xiaomi_miuicamera-toco",
@@ -571,7 +681,7 @@
       "fork": false,
       "kind": "device",
       "repo": "android_device_xiaomi_miuicamera-zeus",
-      "updated_at": "2026-02-19T15:02:47Z",
+      "updated_at": "2026-11-19T04:25:03Z",
       "vendor": "xiaomi"
     },
     {
@@ -582,7 +692,7 @@
       "fork": false,
       "kind": "device",
       "repo": "android_device_xiaomi_onyx",
-      "updated_at": "2026-09-13T06:24:04Z",
+      "updated_at": "2026-11-15T07:19:52Z",
       "vendor": "xiaomi"
     },
     {
@@ -615,7 +725,7 @@
       "fork": false,
       "kind": "device",
       "repo": "android_device_xiaomi_peridot",
-      "updated_at": "2026-09-13T06:33:58Z",
+      "updated_at": "2026-11-15T04:58:23Z",
       "vendor": "xiaomi"
     },
     {
@@ -626,7 +736,7 @@
       "fork": false,
       "kind": "device",
       "repo": "android_device_xiaomi_peridot-miuicamera",
-      "updated_at": "2026-08-22T05:50:59Z",
+      "updated_at": "2026-10-05T07:49:27Z",
       "vendor": "xiaomi"
     },
     {
@@ -637,7 +747,7 @@
       "fork": false,
       "kind": "device",
       "repo": "android_device_xiaomi_pipa",
-      "updated_at": "2026-01-07T20:07:01Z",
+      "updated_at": "2026-12-09T14:48:35Z",
       "vendor": "xiaomi"
     },
     {
@@ -648,7 +758,7 @@
       "fork": false,
       "kind": "device",
       "repo": "android_device_xiaomi_sky",
-      "updated_at": "2025-12-30T14:03:07Z",
+      "updated_at": "2026-12-09T14:48:07Z",
       "vendor": "xiaomi"
     },
     {
@@ -659,18 +769,18 @@
       "fork": false,
       "kind": "device",
       "repo": "android_device_xiaomi_sky-kernel",
-      "updated_at": "2025-12-30T09:29:51Z",
+      "updated_at": "2026-12-09T14:47:57Z",
       "vendor": "xiaomi"
     },
     {
       "archived": false,
       "clone_url": "https://github.com/PixelOS-Devices/android_device_xiaomi_sm6125-common.git",
       "codename": "sm6125-common",
-      "default_branch": "sixteen-qpr2",
+      "default_branch": "seventeen",
       "fork": false,
       "kind": "common",
       "repo": "android_device_xiaomi_sm6125-common",
-      "updated_at": "2026-09-17T20:43:58Z",
+      "updated_at": "2026-10-25T15:22:08Z",
       "vendor": "xiaomi"
     },
     {
@@ -681,7 +791,7 @@
       "fork": false,
       "kind": "common",
       "repo": "android_device_xiaomi_sm6150-common",
-      "updated_at": "2026-09-23T11:51:44Z",
+      "updated_at": "2026-12-09T14:48:13Z",
       "vendor": "xiaomi"
     },
     {
@@ -703,18 +813,18 @@
       "fork": false,
       "kind": "common",
       "repo": "android_device_xiaomi_sm8250-common",
-      "updated_at": "2026-09-22T12:02:35Z",
+      "updated_at": "2026-12-09T14:50:36Z",
       "vendor": "xiaomi"
     },
     {
       "archived": false,
       "clone_url": "https://github.com/PixelOS-Devices/android_device_xiaomi_sm8350-common.git",
       "codename": "sm8350-common",
-      "default_branch": "sixteen-qpr2",
+      "default_branch": "seventeen",
       "fork": false,
       "kind": "common",
       "repo": "android_device_xiaomi_sm8350-common",
-      "updated_at": "2026-03-19T12:14:19Z",
+      "updated_at": "2026-12-13T11:10:57Z",
       "vendor": "xiaomi"
     },
     {
@@ -725,7 +835,7 @@
       "fork": false,
       "kind": "common",
       "repo": "android_device_xiaomi_sm8450-common",
-      "updated_at": "2026-06-26T22:37:32Z",
+      "updated_at": "2026-12-09T14:50:30Z",
       "vendor": "xiaomi"
     },
     {
@@ -736,7 +846,7 @@
       "fork": false,
       "kind": "device",
       "repo": "android_device_xiaomi_sunny",
-      "updated_at": "2026-09-27T19:42:38Z",
+      "updated_at": "2026-12-08T17:27:50Z",
       "vendor": "xiaomi"
     },
     {
@@ -747,7 +857,7 @@
       "fork": false,
       "kind": "device",
       "repo": "android_device_xiaomi_sunny-kernel",
-      "updated_at": "2026-08-27T11:35:20Z",
+      "updated_at": "2026-10-27T16:29:34Z",
       "vendor": "xiaomi"
     },
     {
@@ -758,7 +868,7 @@
       "fork": false,
       "kind": "device",
       "repo": "android_device_xiaomi_surya",
-      "updated_at": "2026-05-13T15:41:41Z",
+      "updated_at": "2026-10-28T12:57:54Z",
       "vendor": "xiaomi"
     },
     {
@@ -769,18 +879,62 @@
       "fork": false,
       "kind": "device",
       "repo": "android_device_xiaomi_sweet",
-      "updated_at": "2026-09-18T12:58:27Z",
+      "updated_at": "2026-11-10T08:54:01Z",
+      "vendor": "xiaomi"
+    },
+    {
+      "archived": false,
+      "clone_url": "https://github.com/PixelOS-Devices/android_device_xiaomi_thor.git",
+      "codename": "thor",
+      "default_branch": "seventeen",
+      "fork": false,
+      "kind": "device",
+      "repo": "android_device_xiaomi_thor",
+      "updated_at": "2026-11-17T02:45:29Z",
       "vendor": "xiaomi"
     },
     {
       "archived": false,
       "clone_url": "https://github.com/PixelOS-Devices/android_device_xiaomi_toco.git",
       "codename": "toco",
-      "default_branch": "sixteen",
+      "default_branch": "seventeen",
       "fork": false,
       "kind": "device",
       "repo": "android_device_xiaomi_toco",
       "updated_at": "2026-09-22T21:17:55Z",
+      "vendor": "xiaomi"
+    },
+    {
+      "archived": false,
+      "clone_url": "https://github.com/PixelOS-Devices/android_device_xiaomi_violet.git",
+      "codename": "violet",
+      "default_branch": "seventeen",
+      "fork": false,
+      "kind": "device",
+      "repo": "android_device_xiaomi_violet",
+      "updated_at": "2026-11-05T11:07:31Z",
+      "vendor": "xiaomi"
+    },
+    {
+      "archived": false,
+      "clone_url": "https://github.com/PixelOS-Devices/android_device_xiaomi_yupei.git",
+      "codename": "yupei",
+      "default_branch": "seventeen",
+      "fork": false,
+      "kind": "device",
+      "repo": "android_device_xiaomi_yupei",
+      "updated_at": "2026-11-08T20:54:16Z",
+      "vendor": "xiaomi"
+    },
+    {
+      "archived": false,
+      "clone_url": "https://github.com/PixelOS-Devices/android_device_xiaomi_yupei-kernel.git",
+      "codename": "yupei-kernel",
+      "default_branch": "seventeen",
+      "fork": false,
+      "kind": "device",
+      "repo": "android_device_xiaomi_yupei-kernel",
+      "updated_at": "2026-11-08T05:56:00Z",
       "vendor": "xiaomi"
     },
     {
@@ -791,7 +945,7 @@
       "fork": false,
       "kind": "device",
       "repo": "android_device_xiaomi_zeus",
-      "updated_at": "2026-06-19T11:13:46Z",
+      "updated_at": "2026-11-19T04:26:28Z",
       "vendor": "xiaomi"
     }
   ],

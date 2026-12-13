@@ -1,0 +1,57 @@
+{
+  "branch": "17.0",
+  "clone_url": "https://github.com/crdroidandroid/android_device_lenovo_malbec.git",
+  "codename": "malbec",
+  "commit": "b59ddb49596202d260719b696ac083b834653fba",
+  "file_count": 8,
+  "files": [
+    {
+      "path": "Android.bp",
+      "sha256": "73bc744c3808696d1f12f1bdf1cbd56cfad8aaee99c044753ec340a35e53ad1e",
+      "size": 3839
+    },
+    {
+      "path": "AndroidProducts.mk",
+      "sha256": "61bd0b8a4457fa2fe7354890ac551d575aed87575b8c407290c52413b8aca4cf",
+      "size": 271
+    },
+    {
+      "path": "BoardConfig.mk",
+      "sha256": "3a6f95753de47482cb62b7426b3a3a3bc697d68b4ec45a3058abc606dc95e2ce",
+      "size": 64347
+    },
+    {
+      "path": "configs/thermal/thermal-engine-malbec-game.conf",
+      "sha256": "a29be94d4b0579aae38e66c46b79078e7a8e7ea0e98f33cc72a4a0eca997f328",
+      "size": 7193
+    },
+    {
+      "path": "device.mk",
+      "sha256": "0dbc9d6ccda97cab7a8f7ed82127f0d23d702e1489b51b3c6f2d465dd6530a37",
+      "size": 80860
+    },
+    {
+      "path": "extract-files.py",
+      "sha256": "32e5c7b0e21e94be152bf1b5bd0a6a58073ba5775533345a9654edf880c47d22",
+      "size": 57368
+    },
+    {
+      "path": "proprietary-files.txt",
+      "sha256": "9db92522b9fbdbd2c8989bd99b3c1b3600e947e0439aeebbf3b266bd0b58bd26",
+      "size": 121607
+    },
+    {
+      "path": "sepolicy/vendor/thermal.te",
+      "sha256": "df071fa24d5fa626aa241f4306c6a3f932fda1168ff448d6773b36cd15930bec",
+      "size": 6384
+    }
+  ],
+  "kind": "device",
+  "repo": "android_device_lenovo_malbec",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [],
+  "skipped_large": [],
+  "source_id": "crdroid",
+  "upstream_pushed_at": "2026-12-13T13:43:52Z",
+  "vendor": "lenovo"
+}
