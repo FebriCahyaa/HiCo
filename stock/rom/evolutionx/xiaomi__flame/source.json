@@ -1,0 +1,52 @@
+{
+  "branch": "cnb",
+  "clone_url": "https://github.com/Evolution-X-Devices/device_xiaomi_flame.git",
+  "codename": "flame",
+  "commit": "f94b274190e80f52277c32a49467b9de5e03c40a",
+  "file_count": 7,
+  "files": [
+    {
+      "path": "Android.bp",
+      "sha256": "707dfc2d777467f015a5a541aab6a90e1706ce1e3f00369640e8e81cd4eb7e29",
+      "size": 364
+    },
+    {
+      "path": "AndroidProducts.mk",
+      "sha256": "85e401f2ea09f9b117ad6634f70c2c592462df55a710c6a526e4b73643d1c072",
+      "size": 148
+    },
+    {
+      "path": "BoardConfig.mk",
+      "sha256": "de005ca457f836ffbf73b149518fc98003bdf5426395b03ffc73377473c888b5",
+      "size": 7730
+    },
+    {
+      "path": "device.mk",
+      "sha256": "6a88cddd01c22286857be1f47aeb459f5925af8c7922aabc5d89be29dd95be32",
+      "size": 15584
+    },
+    {
+      "path": "extract-files.py",
+      "sha256": "a8f9e3c5ade1630cf20651a545883eddb516590ccca57d06750a8dfaf32978b4",
+      "size": 5533
+    },
+    {
+      "path": "proprietary-files.txt",
+      "sha256": "e610cb60c67992921751039354e709925c690d0debaf3fc13b7b1b11e3eb9c29",
+      "size": 90627
+    },
+    {
+      "path": "sepolicy/vendor/mi_thermald.te",
+      "sha256": "2958f83e13d0f36922599d0ce9dd941ff63e6a62607ce5145b5ce404682735e4",
+      "size": 1488
+    }
+  ],
+  "kind": "device",
+  "repo": "device_xiaomi_flame",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [],
+  "skipped_large": [],
+  "source_id": "evolutionx",
+  "upstream_pushed_at": "2026-12-11T05:05:00Z",
+  "vendor": "xiaomi"
+}

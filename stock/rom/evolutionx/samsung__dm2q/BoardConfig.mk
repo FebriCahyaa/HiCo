@@ -1,10 +1,9 @@
 #
-# Copyright (C) 2023 The LineageOS Project
+# Copyright (C) 2024 The LineageOS Project
 #
 # SPDX-License-Identifier: Apache-2.0
 #
 
-# Include the common OEM chipset BoardConfig.
 include device/samsung/sm8550-common/BoardConfigCommon.mk
 
 DEVICE_PATH := device/samsung/dm2q
@@ -14,9 +13,6 @@ TARGET_OTA_ASSERT_DEVICE := dm2q
 
 # Display
 TARGET_SCREEN_DENSITY := 450
-
-# Kernel
-TARGET_KERNEL_CONFIG := dm2q_defconfig
 
 # Kernel Modules
 BOARD_RECOVERY_RAMDISK_KERNEL_MODULES_LOAD := $(strip $(shell cat $(DEVICE_PATH)/kernel/modules.load.recovery))
@@ -57,7 +53,7 @@ TARGET_KERNEL_EXT_MODULES := \
     qcom/opensource/bt-kernel
 
 # Partitions
-BOARD_SUPER_PARTITION_SIZE := 12100567040
+BOARD_SUPER_PARTITION_SIZE := 12266242048
 
 # Properties
 TARGET_VENDOR_PROP += $(DEVICE_PATH)/vendor.prop

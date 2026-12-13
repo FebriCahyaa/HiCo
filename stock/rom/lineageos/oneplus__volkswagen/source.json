@@ -1,0 +1,52 @@
+{
+  "branch": "lineage-24.0",
+  "clone_url": "https://github.com/LineageOS/android_device_oneplus_volkswagen.git",
+  "codename": "volkswagen",
+  "commit": "d48a8c8bb4604a509fe620eb3c815b27fb002aaa",
+  "file_count": 7,
+  "files": [
+    {
+      "path": "Android.bp",
+      "sha256": "774bfef301afb67c8342af14eaca97f50b64642fb46123bf058c9b34d8f62cd4",
+      "size": 20
+    },
+    {
+      "path": "AndroidProducts.mk",
+      "sha256": "b77559d3dcd2e19a66030543e63759e9d8d0b026a3dfc38820856927804e91a1",
+      "size": 153
+    },
+    {
+      "path": "BoardConfig.mk",
+      "sha256": "f5470d0f2856c49be76e640bb1f3a530c899fbe7b84240a5d505335cd0841c10",
+      "size": 831
+    },
+    {
+      "path": "device.mk",
+      "sha256": "dab4d01095664ceed88142d2fcdfa91596573894d9637cd6e24b51680acbf2c0",
+      "size": 3095
+    },
+    {
+      "path": "extract-files.py",
+      "sha256": "df30fc7dfcb145defb2803400a2026822751a5441a7cdd5430657c9318ec3ba9",
+      "size": 3606
+    },
+    {
+      "path": "lineage.dependencies",
+      "sha256": "86735a516d2cf8eba28b23b6979e1803bb942c37d56f94bc59ac3192faa671bc",
+      "size": 120
+    },
+    {
+      "path": "proprietary-files.txt",
+      "sha256": "a9212c88ce30b035f2b5b3c2f134d37bf7ac720ce1090de8ed6f1c2f9b8ce845",
+      "size": 67105
+    }
+  ],
+  "kind": "device",
+  "repo": "android_device_oneplus_volkswagen",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [],
+  "skipped_large": [],
+  "source_id": "lineageos",
+  "upstream_pushed_at": "2026-12-09T21:16:31Z",
+  "vendor": "oneplus"
+}

@@ -14,12 +14,16 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/audio/resourcemanager_kalama.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_kalama/resourcemanager_kalama_mtp.xml
 
 # Boot animation
-TARGET_SCREEN_HEIGHT := 3088
-TARGET_SCREEN_WIDTH := 1440
+TARGET_SCREEN_HEIGHT := 2340
+TARGET_SCREEN_WIDTH := 1080
 
-# Display config
+# Display config (stock DDC renamed to live unique display id)
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/display/displayconfig.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630947093241269891.xml
+
+# FlipFlap
+PRODUCT_PACKAGES += \
+    FlipFlap
 
 # Init
 PRODUCT_PACKAGES += \
@@ -32,11 +36,19 @@ PRODUCT_SOONG_NAMESPACES += \
 # Overlays
 PRODUCT_PACKAGES += \
     ApertureResDm3q \
+    FlipFlapResDm3q \
     FrameworksResDm3q \
     LineageResDm3q \
     SettingsProviderResDm3q \
     SystemUIResDm3q \
     WifiResTargetDm3q
+
+# Power
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/powerhint.json:$(TARGET_COPY_OUT_VENDOR)/etc/powerhint.json
+
+# SPen
+TARGET_HAS_SPEN := true
 
 # Touch features
 PRODUCT_PACKAGES += \
@@ -53,3 +65,4 @@ $(call inherit-product, device/samsung/sm8550-common/common.mk)
 
 # Inherit from the proprietary files makefile.
 $(call inherit-product, vendor/samsung/dm3q/dm3q-vendor.mk)
+
