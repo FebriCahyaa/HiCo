@@ -28,7 +28,7 @@ private constructor(
     private val sharedPrefs = PreferenceManager.getDefaultSharedPreferences(context)
     private val serviceIntent = Intent(context, ThermalService::class.java)
 
-    var enabled: Boolean = sharedPrefs.getBoolean(THERMAL_ENABLED, false)
+    var enabled: Boolean = sharedPrefs.getBoolean(THERMAL_ENABLED, true)
         set(value) {
             if (field == value) return
             field = value
@@ -170,7 +170,7 @@ private constructor(
         private const val THERMAL_ENABLED = "thermal_enabled"
 
         private const val THERMAL_SCONFIG = "/sys/class/thermal/thermal_message/sconfig"
-        private const val THERMAL_STATE_DEFAULT = "20" // thermal-mgame.conf
+        private const val THERMAL_STATE_DEFAULT = "0" // thermal-normal.conf
 
         private val DEFAULT_VALUE = ThermalState.values().joinToString(":") { "${it.prefix}," }
 

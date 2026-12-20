@@ -65,7 +65,10 @@ ro.vendor.wlan.gen=gen4m
 vendor.connsys.driver.ready=no
 
 # Crypto
+ro.crypto.dm_default_key.options_format.version=2
 ro.crypto.volume.filenames_mode=aes-256-cts
+ro.crypto.volume.metadata.method=dm-default-key
+ro.crypto.volume.options=::v2
 
 # DRM
 drm.service.enabled=true
@@ -126,11 +129,16 @@ ro.vendor.mtk_nn.option=D,E,F,Z
 ro.vendor.mtk_nn_quant_preferred=1
 ro.vendor.mtk_nn_support=1
 
-# OMX
+# Media
+debug.stagefright.c2inputsurface=-1
+debug.stagefright.ccodec=4
+debug.stagefright.omx_default_rank=1000
+media.c2.dmabuf.padding=3072
+media.stagefright.thumbnail.prefer_hw_codecs=true
 ro.vendor.mtk_config_max_dram_size=0x800000000
 ro.vendor.mtk_sec_video_path_support=1
 ro.vendor.mtk_tee_gp_support=1
-vendor.mtk.vdec.waitkeyframeforplay=7
+vendor.mtk.vdec.waitkeyframeforplay=15
 
 # PQ
 ro.vendor.mtk_pq_color_mode=1
@@ -141,7 +149,7 @@ persist.radio.multisim.config=dsds
 persist.vendor.ims_support=1
 persist.vendor.md_c2k_cap_dep_check=0
 persist.vendor.mims_support=2
-persist.vendor.mtk_ct_volte_support=1
+persist.vendor.mtk_ct_volte_support=3
 persist.vendor.mtk_dynamic_ims_switch=1
 persist.vendor.mtk_sim_switch_policy=2
 persist.vendor.mtk.volte.enable=1
@@ -158,8 +166,9 @@ persist.vendor.radio.smart.data.switch=1
 persist.vendor.vilte_support=1
 persist.vendor.viwifi_support=1
 persist.vendor.volte_support=1
+persist.vendor.wfc.sys_wfc_support=1
 ro.telephony.default_network=9,9
-ro.telephony.iwlan_operation_mode=default
+ro.telephony.iwlan_operation_mode=AP-assisted
 ro.telephony.sim.count=2
 ro.vendor.md_auto_setup_ims=1
 ro.vendor.md_log_memdump_wait=15
@@ -174,20 +183,23 @@ ro.vendor.mtk_fd_support=1
 ro.vendor.mtk_lte_support=1
 ro.vendor.mtk_md1_support=9
 ro.vendor.mtk_md_world_mode_support=1
-ro.vendor.mtk_privacy_protection_lock=1
+ro.vendor.mtk_modem_monitor_support=1
 ro.vendor.mtk_protocol1_rat_config=Lf/Lt/W/G
 ro.vendor.mtk_ps1_rat=Lf/Lt/W/G
 ro.vendor.mtk_ril_mode=c6m_1rild
-ro.vendor.mtk_sim_card_onoff=2
+ro.vendor.mtk_rild_read_imsi=1
+ro.vendor.mtk_sim_card_onoff=3
 ro.vendor.mtk_single_bin_modem_support=1
+ro.vendor.mtk_telephony_add_on_policy=0
 ro.vendor.mtk_wappush_support=1
 ro.vendor.mtk_world_phone_policy=0
 ro.vendor.num_md_protocol=2
 ro.vendor.pref_scale_enable_cfg=1
 ro.vendor.radio.max.multisim=dsds
 ro.vendor.sim_me_lock_mode=3
-ro.vendor.sim_refresh_reset_by_modem=1
 telephony.active_modems.max_count=2
+vendor.rild.libargs=-d /dev/ttyC0
+vendor.rild.libpath=mtk-ril.so
 
 # SoC
 ro.soc.manufacturer=MediaTek
@@ -215,3 +227,6 @@ wifi.concurrent.interface=ap0
 
 # Zygote
 zygote.critical_window.minute=10
+
+# USB
+vendor.usb.controller=usb0

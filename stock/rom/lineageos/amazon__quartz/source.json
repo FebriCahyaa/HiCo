@@ -1,0 +1,62 @@
+{
+  "branch": "lineage-24.0",
+  "clone_url": "https://github.com/LineageOS/android_device_amazon_quartz.git",
+  "codename": "quartz",
+  "commit": "46f4c28fd6f2c4c564c1e2bdb9b7893dc7f4fb23",
+  "file_count": 9,
+  "files": [
+    {
+      "path": "Android.bp",
+      "sha256": "7b2e3367c2497b086ff890f59946e6df59ce635c144e755d9c55c590742bece7",
+      "size": 115
+    },
+    {
+      "path": "AndroidProducts.mk",
+      "sha256": "659b5cb8e96d8a5a476976e43e2434c1304e5df8c997569f5e9a761fe4e4348c",
+      "size": 149
+    },
+    {
+      "path": "BoardConfig.mk",
+      "sha256": "4a9565dd7f492ab9774987eb5018ed4cef6f476e605b40546ec0225060a8cc1d",
+      "size": 2265
+    },
+    {
+      "path": "configs/thermal_info_config.json",
+      "sha256": "d4f2afa96e25005052d1f7087dc6c3e433a90f21917dda0eb9eccc3a8deac72d",
+      "size": 1297
+    },
+    {
+      "path": "device.mk",
+      "sha256": "3238ad7da5560388e349f3a43a4008083277a9b48838961d96f4451408474c92",
+      "size": 3619
+    },
+    {
+      "path": "extract-files.py",
+      "sha256": "01b5d9d9a90e0a055c21953ec0e29935d17e48f59dbc1fd3ffcd7e8ae708cc5a",
+      "size": 4517
+    },
+    {
+      "path": "lineage.dependencies",
+      "sha256": "e0af6e1c8151f959af2b7a96ec3049aefef2e7203e533d1d215a4d6eca7fb3f9",
+      "size": 118
+    },
+    {
+      "path": "proprietary-files.txt",
+      "sha256": "1bde297c55d6ecdac3538996268c41689b4ac07ef746e6e92a4461e1714280c4",
+      "size": 16252
+    },
+    {
+      "path": "vendor.prop",
+      "sha256": "118610d1be87a3957b523651d9f0d2f9846fc89727790268325a10ce14822636",
+      "size": 1269
+    }
+  ],
+  "kind": "device",
+  "repo": "android_device_amazon_quartz",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [],
+  "skipped_large": [],
+  "source_id": "lineageos",
+  "upstream_pushed_at": "2026-12-15T12:45:23Z",
+  "vendor": "amazon"
+}

@@ -1,0 +1,62 @@
+{
+  "branch": "lineage-24.0",
+  "clone_url": "https://github.com/LineageOS/android_device_amazon_onix.git",
+  "codename": "onix",
+  "commit": "7c31dc69f67c88d7bce92820b089bca68c3233bf",
+  "file_count": 9,
+  "files": [
+    {
+      "path": "Android.bp",
+      "sha256": "7b2e3367c2497b086ff890f59946e6df59ce635c144e755d9c55c590742bece7",
+      "size": 115
+    },
+    {
+      "path": "AndroidProducts.mk",
+      "sha256": "fe671b344a09dce2bac14fae2a368a1369cc3949955f486df4e54b507bb8303e",
+      "size": 147
+    },
+    {
+      "path": "BoardConfig.mk",
+      "sha256": "ed3e4c991624568b1f8da99de46740fef327d20db4250eed0e95748667d6842b",
+      "size": 1117
+    },
+    {
+      "path": "configs/thermal_info_config.json",
+      "sha256": "d4f2afa96e25005052d1f7087dc6c3e433a90f21917dda0eb9eccc3a8deac72d",
+      "size": 1297
+    },
+    {
+      "path": "device.mk",
+      "sha256": "7780c55125a136724e85dbb623ac4654f05e1024f3b4015f34a1c4ce52956b07",
+      "size": 4022
+    },
+    {
+      "path": "extract-files.py",
+      "sha256": "ffd83b76c899cfcb72f1a481c4c1319daefe0a54b89d92d463fd8e650242dc27",
+      "size": 6796
+    },
+    {
+      "path": "lineage.dependencies",
+      "sha256": "e0af6e1c8151f959af2b7a96ec3049aefef2e7203e533d1d215a4d6eca7fb3f9",
+      "size": 118
+    },
+    {
+      "path": "proprietary-files.txt",
+      "sha256": "7ab54766539b23422367e1b1b81f092a9984d9f1d96aabf8f0fc63eb7c0c94e2",
+      "size": 14989
+    },
+    {
+      "path": "vendor.prop",
+      "sha256": "adfb2514aa2a1b0d0c9cc906ba75b009ae03c64ca5dba008a3b46c9a6e6856a3",
+      "size": 563
+    }
+  ],
+  "kind": "device",
+  "repo": "android_device_amazon_onix",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [],
+  "skipped_large": [],
+  "source_id": "lineageos",
+  "upstream_pushed_at": "2026-12-15T12:44:19Z",
+  "vendor": "amazon"
+}
