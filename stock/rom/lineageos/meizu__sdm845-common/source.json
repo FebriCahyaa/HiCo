@@ -1,0 +1,57 @@
+{
+  "branch": "lineage-22.2",
+  "clone_url": "https://github.com/LineageOS/android_device_meizu_sdm845-common.git",
+  "codename": "sdm845-common",
+  "commit": "79f5c290f813bbdab29be640b44ab6e41c88317e",
+  "file_count": 8,
+  "files": [
+    {
+      "path": "Android.bp",
+      "sha256": "5c8b3819fe986d60186923e5cc22e8ae2662cc8034805dedd0ffe70ca38b0700",
+      "size": 618
+    },
+    {
+      "path": "BoardConfigCommon.mk",
+      "sha256": "307533d5aba5cce5750427bc406a79a73c2353fe7600645b4e1f014fda8e9ed2",
+      "size": 6483
+    },
+    {
+      "path": "extract-files.py",
+      "sha256": "0289111f104e63884449b6ce69c95312b51a5c53b1f01805678fbc0362c66eb8",
+      "size": 13089
+    },
+    {
+      "path": "lineage.dependencies",
+      "sha256": "cae16c01ba27b71c5e1f04ed178954630ae9c8022515fedd3507c437c822c82f",
+      "size": 102
+    },
+    {
+      "path": "proprietary-files.txt",
+      "sha256": "a8eeced01c27e624aa09cd68169ceda42344ebac102a2c9e1006401d9db19455",
+      "size": 67913
+    },
+    {
+      "path": "sepolicy/vendor/thermal-engine.te",
+      "sha256": "676ecafbaa47ebe586ecb9a67e7b87ec1ddf7d3c1724399f8728287dd9f4c71e",
+      "size": 372
+    },
+    {
+      "path": "system.prop",
+      "sha256": "c9cf27b531b3059a544d1839b116bb6bfd57bec06b14dc5ed95d106ee572ae3d",
+      "size": 1971
+    },
+    {
+      "path": "vendor.prop",
+      "sha256": "cb339d80dd00ec9b8a4b5e1926533d63ad0b66a7876869b4caad42241371eae5",
+      "size": 6660
+    }
+  ],
+  "kind": "common",
+  "repo": "android_device_meizu_sdm845-common",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [],
+  "skipped_large": [],
+  "source_id": "lineageos",
+  "upstream_pushed_at": "2026-12-19T03:13:38Z",
+  "vendor": "meizu"
+}

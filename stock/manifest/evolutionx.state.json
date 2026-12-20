@@ -83,9 +83,9 @@
     },
     "google/felix": {
       "branch": "bka",
-      "commit": "57b46548a3f4b12b21101b0c1556b9e30e496635",
+      "commit": "ad7478c8652ded396645312fee93662b6dc77d77",
       "file_count": 4,
-      "pushed_at": "2026-08-08T10:06:16Z",
+      "pushed_at": "2026-12-18T15:03:19Z",
       "status": "ok"
     },
     "google/frankel": {
@@ -111,9 +111,9 @@
     },
     "google/gs201": {
       "branch": "bka",
-      "commit": "ee46554b1746800c16561c0e9b00d4d79b830cdc",
+      "commit": "8260678825bc51bf17f9d9adbc8a459778117f18",
       "file_count": 9,
-      "pushed_at": "2026-08-08T22:39:49Z",
+      "pushed_at": "2026-12-18T15:11:00Z",
       "status": "ok"
     },
     "google/husky": {
@@ -122,6 +122,10 @@
       "file_count": 1,
       "pushed_at": "2026-06-29T08:03:36Z",
       "status": "ok"
+    },
+    "google/kodiak": {
+      "error": "fatal: Remote branch cnb not found in upstream origin",
+      "status": "clone-failed"
     },
     "google/komodo": {
       "branch": "bka",
@@ -139,10 +143,14 @@
     },
     "google/lynx": {
       "branch": "bka",
-      "commit": "ae31eff889cc331eee2f96025318d0c3bd5b4984",
+      "commit": "89b47718e60642c928758913ffd901570494c97d",
       "file_count": 4,
-      "pushed_at": "2026-08-24T10:08:34Z",
+      "pushed_at": "2026-12-18T15:03:15Z",
       "status": "ok"
+    },
+    "google/malibu": {
+      "error": "fatal: Remote branch cnb not found in upstream origin",
+      "status": "clone-failed"
     },
     "google/mustang": {
       "branch": "bka",
@@ -167,9 +175,9 @@
     },
     "google/pantah": {
       "branch": "bka",
-      "commit": "ddbe96d217dfc7a217311a6ef1b2fd43b3fd4f6a",
+      "commit": "e3d326175c28fb23c882abc7022cb6ed2edc5839",
       "file_count": 5,
-      "pushed_at": "2026-08-24T10:08:40Z",
+      "pushed_at": "2026-12-18T14:58:07Z",
       "status": "ok"
     },
     "google/panther": {
@@ -194,10 +202,10 @@
       "status": "ok"
     },
     "google/raviole": {
-      "branch": "bka",
-      "commit": "675315b81460fcae554917640d1c79fd7ab1478c",
+      "branch": "cnb",
+      "commit": "8f697e32742578fa79366796273356b414021d2d",
       "file_count": 5,
-      "pushed_at": "2026-08-24T10:08:06Z",
+      "pushed_at": "2026-11-09T12:11:49Z",
       "status": "ok"
     },
     "google/redbull": {
@@ -235,6 +243,17 @@
       "pushed_at": "2026-08-24T10:09:01Z",
       "status": "ok"
     },
+    "google/spacecraft": {
+      "error": "fatal: Remote branch cnb not found in upstream origin",
+      "status": "clone-failed"
+    },
+    "google/spacecraft-kernels": {
+      "branch": "cnb",
+      "commit": "a1dd4672cb28c48cdadb7ded469f50840a3a8839",
+      "file_count": 0,
+      "pushed_at": "2026-12-16T22:05:27Z",
+      "status": "empty"
+    },
     "google/sunfish": {
       "branch": "bka",
       "commit": "c727ed3149a0bfed8b55cfc6a548694cc0ab0016",
@@ -251,9 +270,9 @@
     },
     "google/tangorpro": {
       "branch": "bka",
-      "commit": "a45d4bb6e267d76a26e5dc1117727060e99ef066",
+      "commit": "de551bd6f3792ed8853155c66fe7230148e8f6cc",
       "file_count": 4,
-      "pushed_at": "2026-08-08T10:05:15Z",
+      "pushed_at": "2026-12-18T15:03:23Z",
       "status": "ok"
     },
     "google/tegu": {
@@ -321,9 +340,9 @@
     },
     "lge/timelm": {
       "branch": "bka",
-      "commit": "18b014954d08e347096f7541506accd228d2f693",
-      "file_count": 8,
-      "pushed_at": "2026-09-28T17:59:45Z",
+      "commit": "2f55347d7edcf0033f183edb0fff5dc82d943a94",
+      "file_count": 7,
+      "pushed_at": "2026-11-24T19:46:49Z",
       "status": "ok"
     },
     "millennium/common-kernel": {
@@ -342,9 +361,9 @@
     },
     "motorola/bathena": {
       "branch": "bka",
-      "commit": "ad0e3d5e5b539dceb2434c311aa1082e1ffcc238",
+      "commit": "5d94811041bfa8cc1df1180dbcf0e58dc309c749",
       "file_count": 7,
-      "pushed_at": "2026-09-28T22:09:09Z",
+      "pushed_at": "2026-11-12T05:15:21Z",
       "status": "ok"
     },
     "motorola/beckham": {
@@ -370,30 +389,30 @@
     },
     "motorola/borneo": {
       "branch": "bka",
-      "commit": "65ae0900bb516f8727cd7f3ddd60a47d81455bb9",
+      "commit": "33f64191a5bf104895ce4e1544d4e785cbcdd4d1",
       "file_count": 7,
-      "pushed_at": "2026-09-08T23:34:38Z",
+      "pushed_at": "2026-12-14T19:05:35Z",
       "status": "ok"
     },
     "motorola/capri": {
       "branch": "bka",
-      "commit": "86d2f702faf9eed3711ca8eda250f3bc97a1257d",
+      "commit": "44c0dfa57692f50571f5c6b363097904a6e0d67f",
       "file_count": 7,
-      "pushed_at": "2026-09-08T04:56:21Z",
+      "pushed_at": "2026-11-11T00:01:12Z",
       "status": "ok"
     },
     "motorola/caprip": {
       "branch": "bka",
-      "commit": "9fe6f7a3d23ee9a77f24d3050cceb07b4fead2d6",
+      "commit": "46a8d008371a90131d1ffad932cc21d0497cdc7b",
       "file_count": 7,
-      "pushed_at": "2026-09-08T23:28:40Z",
+      "pushed_at": "2026-11-12T04:22:51Z",
       "status": "ok"
     },
     "motorola/cebu": {
       "branch": "bka",
-      "commit": "8eec3d6c074f08737a5068f200df1db5f6234c11",
+      "commit": "6839d0d0b99ac579979e432cab160e090fe4b04c",
       "file_count": 7,
-      "pushed_at": "2026-09-08T03:35:45Z",
+      "pushed_at": "2026-11-12T05:16:12Z",
       "status": "ok"
     },
     "motorola/channel": {
@@ -401,6 +420,13 @@
       "commit": "5121c798a0354a023dbe79a13ba6860c7c1b6afd",
       "file_count": 7,
       "pushed_at": "2026-06-29T08:04:20Z",
+      "status": "ok"
+    },
+    "motorola/corfur": {
+      "branch": "cnb",
+      "commit": "0d82ad0244ddb1d7e1e433661dab40c03cc7aa53",
+      "file_count": 8,
+      "pushed_at": "2026-12-14T03:11:05Z",
       "status": "ok"
     },
     "motorola/cypfq": {
@@ -417,11 +443,18 @@
       "pushed_at": "2026-06-06T07:48:05Z",
       "status": "ok"
     },
+    "motorola/denver": {
+      "branch": "cnb",
+      "commit": "e0900ab41fbf95c397dda90d4bbda16ff41fab6d",
+      "file_count": 7,
+      "pushed_at": "2026-12-14T02:36:15Z",
+      "status": "ok"
+    },
     "motorola/devon": {
       "branch": "bka",
-      "commit": "083e018a0a851380fc7af83a86fb58f1e359f5fd",
+      "commit": "ce93bb11461ce6bcb39f1130ad7f56f466f6b6bf",
       "file_count": 7,
-      "pushed_at": "2026-09-12T02:49:09Z",
+      "pushed_at": "2026-12-14T05:01:26Z",
       "status": "ok"
     },
     "motorola/dubai": {
@@ -445,32 +478,46 @@
       "pushed_at": "2026-06-29T08:04:26Z",
       "status": "ok"
     },
+    "motorola/fogo": {
+      "branch": "cnb",
+      "commit": "bd0e4795063c158d867c3fa3ba75d8c2f6513532",
+      "file_count": 7,
+      "pushed_at": "2026-12-14T02:40:05Z",
+      "status": "ok"
+    },
+    "motorola/fogos": {
+      "branch": "cnb",
+      "commit": "a4c334272ff60d2ef2713104f44dc3b4608626f8",
+      "file_count": 7,
+      "pushed_at": "2026-12-14T02:40:25Z",
+      "status": "ok"
+    },
     "motorola/guam": {
       "branch": "bka",
-      "commit": "f6aeffe98f8e9358cb9491f94c751cc6bc91fc34",
+      "commit": "95e0d0efb48904c7f9fbbc1645b13b39d4a9027f",
       "file_count": 7,
-      "pushed_at": "2026-09-22T23:16:24Z",
+      "pushed_at": "2026-12-14T06:31:12Z",
       "status": "ok"
     },
     "motorola/guamna": {
       "branch": "bka",
-      "commit": "89d38d0e20dcb383552278e8a04506a1e162ad49",
+      "commit": "0476e0d49bdbb2a55b15a9c0dc4983b461026f1a",
       "file_count": 7,
-      "pushed_at": "2026-09-08T23:41:13Z",
+      "pushed_at": "2026-11-12T04:30:03Z",
       "status": "ok"
     },
     "motorola/guamp": {
       "branch": "bka",
-      "commit": "355608b699f91fe3dee0048c05b5fd696728f413",
+      "commit": "0d00077cf0f7fe505106e656280372e3fcb2d95c",
       "file_count": 7,
-      "pushed_at": "2026-09-08T03:01:09Z",
+      "pushed_at": "2026-11-12T05:17:30Z",
       "status": "ok"
     },
     "motorola/hawao": {
       "branch": "bka",
-      "commit": "df4cd2c5e84f88b8b8da573d9fe7f8b2e1415ad9",
+      "commit": "ee4cd49212f04f5a881e19cc10192dda18d76e6c",
       "file_count": 7,
-      "pushed_at": "2026-09-12T02:58:53Z",
+      "pushed_at": "2026-12-14T03:22:33Z",
       "status": "ok"
     },
     "motorola/kane": {
@@ -479,6 +526,10 @@
       "file_count": 7,
       "pushed_at": "2026-06-29T08:04:32Z",
       "status": "ok"
+    },
+    "motorola/kiev": {
+      "error": "fatal: Remote branch cnb not found in upstream origin",
+      "status": "clone-failed"
     },
     "motorola/lake": {
       "branch": "bka",
@@ -522,6 +573,10 @@
       "pushed_at": "2026-08-10T18:33:51Z",
       "status": "ok"
     },
+    "motorola/nairo": {
+      "error": "fatal: Remote branch cnb not found in upstream origin",
+      "status": "clone-failed"
+    },
     "motorola/nash": {
       "branch": "vic",
       "commit": "3c6a2d76626dbce349d8777d230185d1957db838",
@@ -531,9 +586,9 @@
     },
     "motorola/nio": {
       "branch": "bka",
-      "commit": "2616d636722f7b44c1cbceb8c198bf7df7df898c",
+      "commit": "5d8bc41722d345efce159226085693cff98e2ebf",
       "file_count": 6,
-      "pushed_at": "2026-09-21T23:06:51Z",
+      "pushed_at": "2026-10-27T02:37:40Z",
       "status": "ok"
     },
     "motorola/ocean": {
@@ -566,9 +621,9 @@
     },
     "motorola/rhode": {
       "branch": "bka",
-      "commit": "65cd3761223a76f49a4b7594f8429dca5d695dc5",
+      "commit": "fde5e19882784b08bb73f67641bd974d4d4cabd7",
       "file_count": 7,
-      "pushed_at": "2026-09-12T03:01:53Z",
+      "pushed_at": "2026-12-14T21:21:07Z",
       "status": "ok"
     },
     "motorola/rhodep": {
@@ -601,9 +656,9 @@
     },
     "motorola/sm6225-common": {
       "branch": "bka",
-      "commit": "2adbf79710ee5fec6f564bd152fa277f207a6464",
+      "commit": "72f930c4c6074a8a26d970bc2706353abdb440f9",
       "file_count": 5,
-      "pushed_at": "2026-09-23T00:07:27Z",
+      "pushed_at": "2026-12-09T02:36:20Z",
       "status": "ok"
     },
     "motorola/sm6375-common": {
@@ -615,9 +670,9 @@
     },
     "motorola/sm8250-common": {
       "branch": "bka",
-      "commit": "28feaa7fd326cd37814795b0ca1d47359bfc62f5",
+      "commit": "d44208f1294cb807342e125544d3ebe61840fe19",
       "file_count": 6,
-      "pushed_at": "2026-09-22T01:36:16Z",
+      "pushed_at": "2026-12-09T02:32:18Z",
       "status": "ok"
     },
     "motorola/sm8350-common": {
@@ -670,8 +725,11 @@
       "status": "ok"
     },
     "nothing/asteroids": {
-      "error": "fatal: Remote branch bka not found in upstream origin",
-      "status": "clone-failed"
+      "branch": "cnb",
+      "commit": "3c05fcc75cc30ff569f66eb48f266c5f2043834c",
+      "file_count": 7,
+      "pushed_at": "2026-11-17T11:43:19Z",
+      "status": "ok"
     },
     "nothing/pong": {
       "branch": "bka",
@@ -682,9 +740,9 @@
     },
     "nothing/spacewar": {
       "branch": "bka",
-      "commit": "69bf605162ac89d7ff6bac1feb5613640ec9257d",
+      "commit": "16cf6387ab6b24ef7df0507b231516974249d3a8",
       "file_count": 7,
-      "pushed_at": "2026-09-26T09:58:32Z",
+      "pushed_at": "2026-12-18T15:36:31Z",
       "status": "ok"
     },
     "nothing/tetris": {
@@ -710,9 +768,9 @@
     },
     "nubia/sm8650-common": {
       "branch": "bka",
-      "commit": "345ea9c8937aa5812fdf5795590b80fa974de036",
+      "commit": "e6ad7cb281f990505b21926d66936ad420a1cea3",
       "file_count": 7,
-      "pushed_at": "2026-06-29T08:05:08Z",
+      "pushed_at": "2026-11-08T02:37:26Z",
       "status": "ok"
     },
     "nubia/tiro": {
@@ -806,6 +864,13 @@
       "pushed_at": "2026-06-29T08:05:22Z",
       "status": "ok"
     },
+    "oneplus/ktm": {
+      "branch": "cnb",
+      "commit": "92a3a506206206460128c8062880bd896057153a",
+      "file_count": 6,
+      "pushed_at": "2026-12-14T06:06:01Z",
+      "status": "ok"
+    },
     "oneplus/lemonade": {
       "branch": "bka",
       "commit": "afccf20f2c91dcc9fa8956cd6cea52ea48bafef1",
@@ -869,6 +934,20 @@
       "pushed_at": "2024-11-01T18:23:48Z",
       "status": "ok"
     },
+    "oneplus/sm8750-common": {
+      "branch": "cnb",
+      "commit": "22d0aab968a1870de77e84c715aa736518aaf209",
+      "file_count": 5,
+      "pushed_at": "2026-12-14T06:09:42Z",
+      "status": "ok"
+    },
+    "oneplus/ziti": {
+      "branch": "evox-17",
+      "commit": "b21d9d7dce016abb08b730ad413f1ddc317df717",
+      "file_count": 7,
+      "pushed_at": "2026-12-13T11:59:42Z",
+      "status": "ok"
+    },
     "oplus/denniz": {
       "branch": "udc",
       "commit": "9c34b1ab9b6bb1d837364c49dbdd94d96bbc1e6c",
@@ -885,9 +964,9 @@
     },
     "oplus/op6893": {
       "branch": "bka",
-      "commit": "306e5ae3af13e66eb6e5ec5803e9462ae2ff7450",
+      "commit": "f9924d81c149aaafcb86fa8d5904d08ca259c734",
       "file_count": 8,
-      "pushed_at": "2026-09-20T10:05:44Z",
+      "pushed_at": "2026-12-09T20:57:58Z",
       "status": "ok"
     },
     "qcom/wfd": {
@@ -992,6 +1071,13 @@
       "pushed_at": "2026-09-15T18:30:51Z",
       "status": "ok"
     },
+    "samsung/d1x": {
+      "branch": "bka",
+      "commit": "55ee475d480f8a8ef80abb56e7a50b29506ef7f4",
+      "file_count": 6,
+      "pushed_at": "2026-12-07T11:45:07Z",
+      "status": "ok"
+    },
     "samsung/d2s": {
       "branch": "bka",
       "commit": "bf07e2cb18b682bbdcf037e934131298fc9d56da",
@@ -1008,30 +1094,30 @@
     },
     "samsung/dm1q": {
       "branch": "bka",
-      "commit": "b7298e1ae3a71bc7882d3ac82dd6ea169c241aab",
+      "commit": "30fe2a5a0bd763455bd30fc43914e90cdb990125",
       "file_count": 7,
-      "pushed_at": "2026-08-06T18:41:57Z",
+      "pushed_at": "2026-11-29T17:05:24Z",
       "status": "ok"
     },
     "samsung/dm2q": {
       "branch": "bka",
-      "commit": "dbe43a2187480d6b711c2913bc0bf818e0bedcba",
+      "commit": "b56d3ff57cd6b3cca3eb02981aa6248a62e9b9d2",
       "file_count": 7,
-      "pushed_at": "2026-08-06T18:42:23Z",
+      "pushed_at": "2026-12-01T04:22:30Z",
       "status": "ok"
     },
     "samsung/dm3q": {
       "branch": "bka",
-      "commit": "4cd0928a4c23be113e325465d54a3d48e5f12bb2",
+      "commit": "362519e39713bde04b2fc21afff79983bebe1372",
       "file_count": 7,
-      "pushed_at": "2026-08-06T18:42:43Z",
+      "pushed_at": "2026-11-29T19:03:41Z",
       "status": "ok"
     },
     "samsung/exynos9820-common": {
       "branch": "bka",
-      "commit": "10c174c86f978295001c6d1799469896ea942e82",
+      "commit": "16043994630e0fd4fd027e5280b43ebb1080a4f3",
       "file_count": 11,
-      "pushed_at": "2026-09-14T14:09:59Z",
+      "pushed_at": "2026-12-10T14:50:52Z",
       "status": "ok"
     },
     "samsung/f62": {
@@ -1106,9 +1192,9 @@
     },
     "samsung/sm8550-common": {
       "branch": "bka",
-      "commit": "8f1d20b5f20377b16e95c91193ff7e31bee8761b",
+      "commit": "8156003b68d1411bfe8300bd6773368c3b762ce6",
       "file_count": 9,
-      "pushed_at": "2026-08-10T16:49:52Z",
+      "pushed_at": "2026-12-02T14:52:05Z",
       "status": "ok"
     },
     "samsung/universal9830-common": {
@@ -1133,10 +1219,10 @@
       "status": "empty"
     },
     "xiaomi/alioth": {
-      "branch": "bka",
-      "commit": "8eb024edb25577dfb46ca66fbae4864d85d23fd0",
+      "branch": "cnb",
+      "commit": "2396d55a7e4a451d650d6d2bf23d332acac2bddd",
       "file_count": 8,
-      "pushed_at": "2026-06-29T08:06:16Z",
+      "pushed_at": "2026-12-13T08:13:10Z",
       "status": "ok"
     },
     "xiaomi/apollo": {
@@ -1213,6 +1299,20 @@
       "pushed_at": "2026-06-29T08:06:29Z",
       "status": "ok"
     },
+    "xiaomi/flame": {
+      "branch": "cnb",
+      "commit": "f94b274190e80f52277c32a49467b9de5e03c40a",
+      "file_count": 7,
+      "pushed_at": "2026-12-11T05:05:00Z",
+      "status": "ok"
+    },
+    "xiaomi/flame-kernel": {
+      "branch": "cnb",
+      "commit": "6730be20e0c002106510b9875eb85f79e8362ff4",
+      "file_count": 1,
+      "pushed_at": "2026-12-15T06:33:05Z",
+      "status": "ok"
+    },
     "xiaomi/fleur": {
       "branch": "bka",
       "commit": "08935c7fb9e47714f791c1b6088dc183401da5cf",
@@ -1221,17 +1321,17 @@
       "status": "ok"
     },
     "xiaomi/garnet": {
-      "branch": "bka",
-      "commit": "7efcab3e5687cb1cdfcebdc7eb3ccb1fb5a9855c",
-      "file_count": 18,
-      "pushed_at": "2026-09-22T08:37:27Z",
+      "branch": "cnb",
+      "commit": "4fce9020e330f1fa60218b4991c7a6186cfb88e4",
+      "file_count": 16,
+      "pushed_at": "2026-12-05T13:48:31Z",
       "status": "ok"
     },
     "xiaomi/garnet-miuicamera": {
-      "branch": "bka",
-      "commit": "026ccd9a666c33d2e3ef23098b2c1ad9b6317f4c",
+      "branch": "cnb",
+      "commit": "03cb14bcf1b79fae5db9a18ab3725e1fcdb43088",
       "file_count": 6,
-      "pushed_at": "2026-08-23T13:07:50Z",
+      "pushed_at": "2026-12-05T11:23:57Z",
       "status": "ok"
     },
     "xiaomi/gemstone": {
@@ -1265,9 +1365,9 @@
     },
     "xiaomi/marble": {
       "branch": "cnb",
-      "commit": "aa7d7a014deac2e396d109c691c5ccdf68cc820e",
+      "commit": "830e37dae2092b5a04ce420be23cf3eaa65a6585",
       "file_count": 6,
-      "pushed_at": "2026-09-20T14:40:45Z",
+      "pushed_at": "2026-12-20T05:38:11Z",
       "status": "ok"
     },
     "xiaomi/miatoll": {
@@ -1275,6 +1375,20 @@
       "commit": "e514de3908f15087b4d8990f6bcbab5ba1b57737",
       "file_count": 10,
       "pushed_at": "2026-06-29T08:07:01Z",
+      "status": "ok"
+    },
+    "xiaomi/mido": {
+      "branch": "cnb",
+      "commit": "43481b52c39d3650abb047212f1e7b94435f825a",
+      "file_count": 30,
+      "pushed_at": "2026-12-01T06:41:18Z",
+      "status": "ok"
+    },
+    "xiaomi/miuicamera": {
+      "branch": "cnb",
+      "commit": "bc597c1e4e4905ddd0e8b94911579ef80df10359",
+      "file_count": 6,
+      "pushed_at": "2026-10-26T00:57:55Z",
       "status": "ok"
     },
     "xiaomi/miuicamera-beryllium": {
@@ -1286,9 +1400,9 @@
     },
     "xiaomi/miuicamera-marble": {
       "branch": "cnb",
-      "commit": "e7624709c7b83ebd4a6c080d82c97914414a3dcf",
+      "commit": "e759b73cab2b4b70c801516260652fe395f329ab",
       "file_count": 6,
-      "pushed_at": "2026-06-29T08:07:08Z",
+      "pushed_at": "2026-12-01T14:12:11Z",
       "status": "ok"
     },
     "xiaomi/miuicamera-raphael": {
@@ -1336,9 +1450,9 @@
     },
     "xiaomi/msm8953-common": {
       "branch": "cnb",
-      "commit": "60f13f7849c2b05d274d2aa8af73e4dd7767038b",
+      "commit": "b73d383963313223aaa468f1adc891fcc69c0701",
       "file_count": 8,
-      "pushed_at": "2026-09-28T19:14:13Z",
+      "pushed_at": "2026-12-07T12:52:55Z",
       "status": "ok"
     },
     "xiaomi/msm8953-vince": {
@@ -1356,12 +1470,18 @@
       "status": "ok"
     },
     "xiaomi/myron": {
-      "error": "fatal: Remote branch cnb not found in upstream origin",
-      "status": "clone-failed"
+      "branch": "cnb",
+      "commit": "b20adcd012c1fe0a4c7830e0eb829a2aab460156",
+      "file_count": 6,
+      "pushed_at": "2026-11-08T02:52:47Z",
+      "status": "ok"
     },
     "xiaomi/myron-miuicamera": {
-      "error": "fatal: Remote branch cnb not found in upstream origin",
-      "status": "clone-failed"
+      "branch": "cnb",
+      "commit": "f000ce8a77fc4186e555755d8512faae4f294703",
+      "file_count": 7,
+      "pushed_at": "2026-11-07T14:31:19Z",
+      "status": "ok"
     },
     "xiaomi/peridot": {
       "branch": "bka",
@@ -1407,9 +1527,9 @@
     },
     "xiaomi/raphael": {
       "branch": "cnb",
-      "commit": "2e3009ec87d234f29c623ce88269b1b605c76a28",
+      "commit": "93c3d0aacfa6db2ae8db3eeb66264cbdc39de364",
       "file_count": 8,
-      "pushed_at": "2026-09-25T07:49:35Z",
+      "pushed_at": "2026-12-20T05:36:14Z",
       "status": "ok"
     },
     "xiaomi/raphael-firmware": {
@@ -1428,9 +1548,9 @@
     },
     "xiaomi/redwood": {
       "branch": "bka",
-      "commit": "d1be85f370c1c915669949e21d87ff56adf27418",
+      "commit": "78f9ba5d559cbf17c818f9919d78cc07a151f4ea",
       "file_count": 10,
-      "pushed_at": "2026-09-06T04:42:31Z",
+      "pushed_at": "2026-12-20T04:05:34Z",
       "status": "ok"
     },
     "xiaomi/rosemary": {
@@ -1547,10 +1667,10 @@
       "status": "clone-failed"
     },
     "xiaomi/sm8150-common": {
-      "branch": "cnb",
-      "commit": "cc651a35e8573fa51b67b611b73d859e7cf1d124",
-      "file_count": 8,
-      "pushed_at": "2026-09-28T18:07:56Z",
+      "branch": "cnb-5.4",
+      "commit": "fdddf3f3f1944039f0c7b0ab1185b163b7efd60f",
+      "file_count": 18,
+      "pushed_at": "2026-12-20T04:38:05Z",
       "status": "ok"
     },
     "xiaomi/sm8250-common": {
@@ -1562,21 +1682,31 @@
     },
     "xiaomi/sm8350-common": {
       "branch": "cnb",
-      "commit": "e2d8eb0da21b63eae0ed8ef933f9c40730787553",
+      "commit": "6ce868caea23fdf44293334855105494721be445",
       "file_count": 8,
-      "pushed_at": "2026-09-19T16:11:39Z",
+      "pushed_at": "2026-12-09T16:30:12Z",
       "status": "ok"
     },
     "xiaomi/sm8450-common": {
+      "branch": "cnb-6.6",
+      "commit": "444781255739f68c3ca2ef8220296b78f30f9f1f",
+      "file_count": 14,
+      "pushed_at": "2026-12-20T08:31:32Z",
+      "status": "ok"
+    },
+    "xiaomi/sm8650-common": {
       "branch": "cnb",
-      "commit": "90877f0f422a9344f0f28b18323273f0e8e856ef",
-      "file_count": 16,
-      "pushed_at": "2026-09-28T10:02:47Z",
+      "commit": "2b208f5db6b377376a39c65d61d91eba3d7d027d",
+      "file_count": 5,
+      "pushed_at": "2026-12-11T10:55:39Z",
       "status": "ok"
     },
     "xiaomi/sm8850-common": {
-      "error": "fatal: Remote branch cnb not found in upstream origin",
-      "status": "clone-failed"
+      "branch": "cnb",
+      "commit": "98310d6cb945d6ca3d76a8bf2932dc83b0f65b0a",
+      "file_count": 5,
+      "pushed_at": "2026-10-24T12:19:27Z",
+      "status": "ok"
     },
     "xiaomi/spes": {
       "branch": "bka",
@@ -1605,9 +1735,9 @@
     },
     "xiaomi/taoyao": {
       "branch": "bka",
-      "commit": "fb9968694567958a6348c61f746a6394ff25766b",
+      "commit": "2217bbce8990cc453bff51f7d2afebe66feab7e2",
       "file_count": 13,
-      "pushed_at": "2026-09-18T06:52:10Z",
+      "pushed_at": "2026-12-20T04:15:43Z",
       "status": "ok"
     },
     "xiaomi/taoyao-camera": {
@@ -1630,9 +1760,9 @@
     },
     "xiaomi/tissot": {
       "branch": "cnb",
-      "commit": "f82efa82b6cdf3ef95b6c12f9d9c7143e89a7eb2",
+      "commit": "c05db79c3e8b7fb33c2ccb13823a17539eb41e1d",
       "file_count": 8,
-      "pushed_at": "2026-09-28T08:15:35Z",
+      "pushed_at": "2026-12-07T12:53:04Z",
       "status": "ok"
     },
     "xiaomi/topaz": {
@@ -1665,9 +1795,9 @@
     },
     "xiaomi/venus": {
       "branch": "cnb",
-      "commit": "bf7c0e088cebfa6a243a8709f9ddb05319d2c5e7",
+      "commit": "b8f01a481990e230336b7ac7481a33f15c9f0b3c",
       "file_count": 7,
-      "pushed_at": "2026-07-27T17:04:35Z",
+      "pushed_at": "2026-12-20T05:36:18Z",
       "status": "ok"
     },
     "xiaomi/veux": {
@@ -1689,6 +1819,20 @@
       "commit": "533a42b987f64df6643746067da490d07ed4e118",
       "file_count": 6,
       "pushed_at": "2026-06-29T08:08:11Z",
+      "status": "ok"
+    },
+    "xiaomi/zorn": {
+      "branch": "cnb",
+      "commit": "c9cb60a605d1d20b255b9c9228fb5fcb5ac372b9",
+      "file_count": 6,
+      "pushed_at": "2026-12-11T10:56:27Z",
+      "status": "ok"
+    },
+    "xiaomi/zorn-miuicamera": {
+      "branch": "cnb",
+      "commit": "7fc1f5777d8e17065b0e8a3a83f138d02f139ed1",
+      "file_count": 5,
+      "pushed_at": "2026-12-11T10:39:32Z",
       "status": "ok"
     }
   },

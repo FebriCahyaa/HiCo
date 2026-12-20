@@ -1,0 +1,57 @@
+{
+  "branch": "lineage-24.0",
+  "clone_url": "https://github.com/LineageOS/android_device_essential_gem.git",
+  "codename": "gem",
+  "commit": "a6e406152acfaf1425d0378778f7f34e79e77c22",
+  "file_count": 8,
+  "files": [
+    {
+      "path": "Android.bp",
+      "sha256": "ff0471e1f8f91468a75f8227c1e4ff297de6815716c4cc036798d18dd7bf14a6",
+      "size": 530
+    },
+    {
+      "path": "AndroidProducts.mk",
+      "sha256": "6fb1cfa9847813ab4a0ba7e9ebaf3e9c533abba2c39a2eec085233b7160205bb",
+      "size": 146
+    },
+    {
+      "path": "BoardConfig.mk",
+      "sha256": "e2889fcf0ed5e1d62d658b44329b58649909ef0ba6711b3f31e4af40af7d5eaf",
+      "size": 3039
+    },
+    {
+      "path": "device.mk",
+      "sha256": "df509f52ff8501b0a1d162d835ab5bf8d00139615c7d859f87227c4fd381a197",
+      "size": 13491
+    },
+    {
+      "path": "extract-files.py",
+      "sha256": "7d28715a4b4042f361fe805b751cb414bd13ebfddf2412e029a515bddf122354",
+      "size": 2412
+    },
+    {
+      "path": "lineage.dependencies",
+      "sha256": "b98261fb531cd0e79903007d5247ae855ad20f77c7d9bb33036f4b892ba23837",
+      "size": 215
+    },
+    {
+      "path": "proprietary-files.txt",
+      "sha256": "8e731c5d2e5733a5a73b89e79782129fcd36e0e04440f0368b94ed95a76c30e3",
+      "size": 22586
+    },
+    {
+      "path": "vendor.prop",
+      "sha256": "8a6ace5d4dc6c49ab6ba6d83bb2621badb0ae6c7f873cd1b8cc89376392e060f",
+      "size": 4579
+    }
+  ],
+  "kind": "device",
+  "repo": "android_device_essential_gem",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [],
+  "skipped_large": [],
+  "source_id": "lineageos",
+  "upstream_pushed_at": "2026-12-13T15:58:43Z",
+  "vendor": "essential"
+}

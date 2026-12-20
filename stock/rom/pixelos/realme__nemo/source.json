@@ -1,14 +1,14 @@
 {
-  "branch": "sixteen-qpr2",
+  "branch": "seventeen-qpr2",
   "clone_url": "https://github.com/PixelOS-Devices/android_device_realme_nemo.git",
   "codename": "nemo",
-  "commit": "8933a0e16568e7aac410e55e097921b344a3b0a1",
+  "commit": "a8b27ca800c963f36c655d089b8ca4b3f2f47756",
   "file_count": 9,
   "files": [
     {
       "path": "Android.bp",
-      "sha256": "e876191098838c581a0c89e95adee34bac78a0614301b90b71d7e80799dd9b8a",
-      "size": 953
+      "sha256": "c81d7de0759a8481b072d3b97f3ed8cd2694710d0325dd7d3717b9f92a582b6b",
+      "size": 304
     },
     {
       "path": "AndroidProducts.mk",
@@ -17,8 +17,8 @@
     },
     {
       "path": "BoardConfig.mk",
-      "sha256": "a584e3776119693c8c7c96c07fe3f5ebff1a83206468ac302a228789d8be317c",
-      "size": 4602
+      "sha256": "762b9fc02c54386baa75d5656506db19c22a270310fec97e1db8f80477994846",
+      "size": 4566
     },
     {
       "path": "configs/thermal/thermal_info_config.json",
@@ -27,28 +27,28 @@
     },
     {
       "path": "device.mk",
-      "sha256": "6bdde949bbfbab8081ac528e512184411d94347add07d578ca17789a4fae08f8",
-      "size": 14724
+      "sha256": "2a03f7fbf04a71336d981ac01a913440e9ee47841373dc1d3c79f2f169f4f8cb",
+      "size": 15056
     },
     {
       "path": "extract-files.py",
-      "sha256": "cccf7d0908678048c8d716119af0e35f63383d924d743f762f160b2aa6627dc7",
-      "size": 3886
+      "sha256": "ba1affbc9af2b4d92d9cb7de7c7da47800c2a0b9ac3b346b0168dd40596fc87e",
+      "size": 9623
     },
     {
       "path": "proprietary-files.txt",
-      "sha256": "ea3ab55631da29da95f3e52862c2a5d7ca76a49f7ba8464b3ab74c5bd6698299",
-      "size": 65741
+      "sha256": "7e04aa206675014eb50060ee327ed3de2d544417df5ced5fc704f6740f0193b9",
+      "size": 77945
     },
     {
       "path": "system.prop",
-      "sha256": "07c04cf49c80cdd8d0bb9da876c59d9f59f3069663b82a870bf79b315101d0b2",
-      "size": 189
+      "sha256": "6cc1b09a3e064f1c244da071151bb21666c8d98d6e407ef05f78ead4be4dd512",
+      "size": 244
     },
     {
       "path": "vendor.prop",
-      "sha256": "a3f19e6455ee23f246f66bb8df1c97a1ab7bf2dd872325c789f5bfd2bcf0d34d",
-      "size": 6507
+      "sha256": "17f37c447757859d9709fc416c9bcd496474263268a9ffe983278212583f3e16",
+      "size": 6990
     }
   ],
   "kind": "device",
@@ -57,6 +57,6 @@
   "serves": [],
   "skipped_large": [],
   "source_id": "pixelos",
-  "upstream_pushed_at": "2026-04-22T17:28:02Z",
+  "upstream_pushed_at": "2026-12-18T12:20:40Z",
   "vendor": "realme"
 }

@@ -1,0 +1,52 @@
+{
+  "branch": "lineage-24.0",
+  "clone_url": "https://github.com/LineageOS/android_device_motorola_rav.git",
+  "codename": "rav",
+  "commit": "89f89659d14825a3c5a397d0ba6e1ba4b72cc51c",
+  "file_count": 7,
+  "files": [
+    {
+      "path": "Android.bp",
+      "sha256": "774bfef301afb67c8342af14eaca97f50b64642fb46123bf058c9b34d8f62cd4",
+      "size": 20
+    },
+    {
+      "path": "AndroidProducts.mk",
+      "sha256": "fc629cd5c064d3c21a9253ccfaa5da4c87584757f7e4c9618ea5aad9fbd643f3",
+      "size": 146
+    },
+    {
+      "path": "BoardConfig.mk",
+      "sha256": "d41b1ced31d686c5e21308a68b579f93ebf501a6de26bfdfa64600d91811206c",
+      "size": 327
+    },
+    {
+      "path": "device.mk",
+      "sha256": "e40feb3c44556dc0e7b9699d5c099399b1d3d93a1fad7dc4edb95a5e2f16b2f3",
+      "size": 379
+    },
+    {
+      "path": "extract-files.py",
+      "sha256": "99ef1889da8dadcf7e53864d808fea4be770fdc4e98a84d1e4c77c41c747cc1b",
+      "size": 538
+    },
+    {
+      "path": "lineage.dependencies",
+      "sha256": "779ef3429838cfcb341d71bd54012579005fd263045016bcc854750ee43b5595",
+      "size": 122
+    },
+    {
+      "path": "proprietary-files.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    }
+  ],
+  "kind": "device",
+  "repo": "android_device_motorola_rav",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [],
+  "skipped_large": [],
+  "source_id": "lineageos",
+  "upstream_pushed_at": "2026-12-17T07:37:10Z",
+  "vendor": "motorola"
+}

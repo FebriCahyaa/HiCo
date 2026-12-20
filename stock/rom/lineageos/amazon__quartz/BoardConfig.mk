@@ -1,0 +1,77 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+DEVICE_PATH := device/amazon/quartz
+
+# Inherit from the common tree
+include device/amazon/mt8168-common/BoardConfigCommon.mk
+
+# Boot Image
+BOARD_BOOT_HEADER_VERSION := 2
+BOARD_DTB_OFFSET := 0x14000000
+BOARD_INCLUDE_DTB_IN_BOOTIMG := true
+
+BOARD_MKBOOTIMG_ARGS += --dtb_offset $(BOARD_DTB_OFFSET)
+BOARD_MKBOOTIMG_ARGS += --header_version $(BOARD_BOOT_HEADER_VERSION)
+
+# Display
+TARGET_SCREEN_DENSITY := 160
+
+# HIDL
+DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/manifest.xml
+
+# Kernel
+BOARD_DTB_CFG := $(DEVICE_PATH)/kernel/dtb.cfg
+TARGET_KERNEL_DTB := mediatek/mt8168_dtbo.dtb
+
+# Partitions
+BOARD_PRODUCTIMAGE_MINIMAL_PARTITION_RESERVED_SIZE := true
+BOARD_PRODUCTIMAGE_PARTITION_RESERVED_SIZE := 734003200
+-include vendor/lineage/config/BoardConfigReservedSize.mk
+
+BOARD_BOOTIMAGE_PARTITION_SIZE := 33554432
+BOARD_CACHEIMAGE_PARTITION_SIZE := 566231040
+BOARD_RECOVERYIMAGE_PARTITION_SIZE := 41943040
+BOARD_SUPER_PARTITION_SIZE := 3865600000
+
+# Partitions (Dynamic)
+BOARD_MAIN_PARTITION_LIST := product system system_ext vendor
+BOARD_MAIN_SIZE := 3863502848
+BOARD_SUPER_PARTITION_GROUPS := main
+
+BOARD_PRODUCTIMAGE_FILE_SYSTEM_TYPE := ext4
+BOARD_SYSTEM_EXTIMAGE_FILE_SYSTEM_TYPE := ext4
+
+TARGET_COPY_OUT_PRODUCT := product
+TARGET_COPY_OUT_SYSTEM_EXT := system_ext
+
+# Properties
+TARGET_VENDOR_PROP += $(DEVICE_PATH)/vendor.prop
+
+# Recovery
+TARGET_RECOVERY_FSTAB := $(DEVICE_PATH)/rootdir/etc/fstab.mt8168
+
+# SEPolicy
+BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
+
+# Verified Boot
+BOARD_AVB_ALGORITHM := SHA256_RSA2048
+BOARD_AVB_ENABLE := true
+BOARD_AVB_KEY_PATH := external/avb/test/data/testkey_rsa2048.pem
+BOARD_AVB_MAKE_VBMETA_IMAGE_ARGS += --flags 3
+BOARD_AVB_ROLLBACK_INDEX := 2
+
+BOARD_AVB_BOOT_ALGORITHM := SHA256_RSA2048
+BOARD_AVB_BOOT_KEY_PATH := external/avb/test/data/testkey_rsa2048.pem
+BOARD_AVB_BOOT_ROLLBACK_INDEX := 7
+BOARD_AVB_BOOT_ROLLBACK_INDEX_LOCATION := 2
+
+BOARD_AVB_RECOVERY_ALGORITHM := SHA256_RSA2048
+BOARD_AVB_RECOVERY_KEY_PATH := external/avb/test/data/testkey_rsa2048.pem
+BOARD_AVB_RECOVERY_ROLLBACK_INDEX := 7
+BOARD_AVB_RECOVERY_ROLLBACK_INDEX_LOCATION := 0
+
+# Inherit the proprietary files
+include vendor/amazon/quartz/BoardConfigVendor.mk

@@ -1,0 +1,52 @@
+{
+  "branch": "lineage-24.0",
+  "clone_url": "https://github.com/LineageOS/android_device_samsung_m12-common.git",
+  "codename": "m12-common",
+  "commit": "d8c5d3f13d1d2304e776404590af8b95e1292a5e",
+  "file_count": 7,
+  "files": [
+    {
+      "path": "Android.bp",
+      "sha256": "df34a14810071183d00b600a27c5105c42b882e7e5ed21cc2329c788a5935fe9",
+      "size": 175
+    },
+    {
+      "path": "BoardConfigCommon.mk",
+      "sha256": "27fa2b27a57b178ded364a2ab16a4f994121d5d3a13869dd3eadb97db3b8eea4",
+      "size": 6560
+    },
+    {
+      "path": "configs/thermal/thermal_info_config.json",
+      "sha256": "eb23e93da59b81850de96d6752c32126b7d3059a607b9f39db746467d8e4c3e8",
+      "size": 2288
+    },
+    {
+      "path": "extract-files.py",
+      "sha256": "fc1414b7c957ec2bb85c65963bdd62081f8af9800cbd33024524da0c85a604cf",
+      "size": 2377
+    },
+    {
+      "path": "lineage.dependencies",
+      "sha256": "8d0d9c42f953fd5c33ebdf3173392d389ec7cf18ed9b7af06f73260631826bbf",
+      "size": 2102
+    },
+    {
+      "path": "proprietary-files.txt",
+      "sha256": "dcf450d88cde3e7a82059e10fc9bebd4789066bc96c9b9d07fd6bf70f9c3ae48",
+      "size": 7903
+    },
+    {
+      "path": "vendor.prop",
+      "sha256": "12c18e05f3550e620adc6c6a6af74c971d06917dfb39eaa54abc8e20c530552e",
+      "size": 2005
+    }
+  ],
+  "kind": "common",
+  "repo": "android_device_samsung_m12-common",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [],
+  "skipped_large": [],
+  "source_id": "lineageos",
+  "upstream_pushed_at": "2026-12-17T14:06:23Z",
+  "vendor": "samsung"
+}

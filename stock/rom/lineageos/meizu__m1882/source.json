@@ -1,0 +1,52 @@
+{
+  "branch": "lineage-22.2",
+  "clone_url": "https://github.com/LineageOS/android_device_meizu_m1882.git",
+  "codename": "m1882",
+  "commit": "acbabd498e53a4c54cb4d00a6aee2b00d48fdce0",
+  "file_count": 7,
+  "files": [
+    {
+      "path": "AndroidProducts.mk",
+      "sha256": "643dfec714968c33a223a5b0360d76ceea4f3de8c12926e8d1cfb8cea5138e03",
+      "size": 148
+    },
+    {
+      "path": "BoardConfig.mk",
+      "sha256": "9bb02c2eff3e4dbb4cae9e796f9c37e6fe61292482e6f9921065f65b2193da56",
+      "size": 477
+    },
+    {
+      "path": "device.mk",
+      "sha256": "d0c1bc5dc7cf5717d14e1985456d9bc495c3c42a14febb983bff594fc4cc6cc9",
+      "size": 462
+    },
+    {
+      "path": "extract-files.py",
+      "sha256": "3be17ea2af8a5359d6e2f24823889c55077db99f931c9e4e03a3e95c9f199430",
+      "size": 420
+    },
+    {
+      "path": "lineage.dependencies",
+      "sha256": "f0cc97b1f761e00cb7f61b302d83d11685b6ac874ad1bde2e3b3bcd7370b75b0",
+      "size": 116
+    },
+    {
+      "path": "proprietary-files.txt",
+      "sha256": "2ed31d1fe661eedb248c3145b01d2aa5e8cf47f6538ccb9b551404b03c0c3b89",
+      "size": 917
+    },
+    {
+      "path": "vendor.prop",
+      "sha256": "67f55006ba15bed718276de62cbcbb987de1295f399b8689c9b14708fa5bd87c",
+      "size": 97
+    }
+  ],
+  "kind": "device",
+  "repo": "android_device_meizu_m1882",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [],
+  "skipped_large": [],
+  "source_id": "lineageos",
+  "upstream_pushed_at": "2026-12-19T03:14:03Z",
+  "vendor": "meizu"
+}
