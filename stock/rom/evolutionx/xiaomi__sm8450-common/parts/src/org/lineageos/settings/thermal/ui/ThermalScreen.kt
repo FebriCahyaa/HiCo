@@ -5,236 +5,169 @@
 
 package org.lineageos.settings.thermal.ui
 
-import androidx.compose.animation.AnimatedVisibility
-import androidx.compose.animation.expandVertically
-import androidx.compose.animation.fadeIn
-import androidx.compose.animation.fadeOut
-import androidx.compose.animation.shrinkVertically
-import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.consumeWindowInsets
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.imePadding
+import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.itemsIndexed
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.filled.ArrowBack
-import androidx.compose.material.icons.filled.Check
-import androidx.compose.material.icons.filled.Close
-import androidx.compose.material.icons.filled.Refresh
-import androidx.compose.material3.*
-import androidx.compose.runtime.*
-import androidx.compose.ui.Alignment
+import androidx.compose.material.icons.rounded.Refresh
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.IconButtonDefaults
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.input.nestedscroll.nestedScroll
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.unit.dp
+import com.android.settingslib.spa.framework.theme.SettingsSpace
 import org.lineageos.settings.R
 import org.lineageos.settings.thermal.ThermalViewModel
+import org.lineageos.settings.ui.ExpressiveConfirmDialog
+import org.lineageos.settings.ui.ExpressiveFooter
+import org.lineageos.settings.ui.ExpressiveGroup
+import org.lineageos.settings.ui.ExpressiveLoadingBox
+import org.lineageos.settings.ui.ExpressiveScaffold
+import org.lineageos.settings.ui.ExpressiveSearchField
+import org.lineageos.settings.ui.ExpressiveSegment
+import org.lineageos.settings.ui.ExpressiveSwitchRow
+import org.lineageos.settings.ui.expressiveInset
 
-/**
- * Main thermal settings screen (Compose).
- */
-@OptIn(ExperimentalMaterial3Api::class)
+/** Main thermal settings screen (Compose). */
 @Composable
 fun ThermalScreen(
     viewModel: ThermalViewModel,
-    onBackPressed: () -> Unit
+    onBackPressed: () -> Unit,
 ) {
     val uiState by viewModel.uiState.collectAsState()
     var showResetDialog by remember { mutableStateOf(false) }
-    
-    val scrollBehavior = TopAppBarDefaults.pinnedScrollBehavior()
-    
-    Scaffold(
-        modifier = Modifier.nestedScroll(scrollBehavior.nestedScrollConnection),
-        topBar = {
-            TopAppBar(
-                title = { Text(stringResource(R.string.thermal_title)) },
-                navigationIcon = {
-                    IconButton(onClick = onBackPressed) {
-                        Icon(
-                            imageVector = Icons.AutoMirrored.Filled.ArrowBack,
-                            contentDescription = "Navigate back"
-                        )
-                    }
-                },
-                actions = {
-                    IconButton(
-                        onClick = { showResetDialog = true },
-                        enabled = uiState.isEnabled && uiState.apps.isNotEmpty()
-                    ) {
-                        Icon(
-                            imageVector = Icons.Default.Refresh,
-                            contentDescription = stringResource(R.string.thermal_reset)
-                        )
-                    }
-                },
-                scrollBehavior = scrollBehavior
-            )
+    var selectedPackage by rememberSaveable { mutableStateOf<String?>(null) }
+    var query by rememberSaveable { mutableStateOf("") }
+    val searching = uiState.isEnabled && query.isNotBlank()
+    val apps = remember(uiState.apps, query) {
+        uiState.apps.filter {
+            it.label.contains(query.trim(), ignoreCase = true) ||
+                it.packageName.contains(query.trim(), ignoreCase = true)
         }
-    ) { paddingValues ->
-        Column(
+    }
+
+    val listState = rememberLazyListState()
+    LaunchedEffect(query) { listState.scrollToItem(0) }
+
+    ExpressiveScaffold(
+        title = stringResource(R.string.thermal_title),
+        onBack = onBackPressed,
+        actions = {
+            IconButton(
+                onClick = { showResetDialog = true },
+                shapes = IconButtonDefaults.shapes(),
+                enabled = uiState.isEnabled && uiState.apps.isNotEmpty(),
+            ) {
+                Icon(
+                    imageVector = Icons.Rounded.Refresh,
+                    contentDescription = stringResource(R.string.thermal_reset),
+                )
+            }
+        },
+    ) { padding ->
+        LazyColumn(
+            state = listState,
             modifier = Modifier
                 .fillMaxSize()
-                .padding(paddingValues)
+                .padding(padding)
+                .consumeWindowInsets(padding)
+                .imePadding(),
+            contentPadding = PaddingValues(
+                top = SettingsSpace.extraSmall4,
+                bottom = SettingsSpace.medium1,
+            ),
+            verticalArrangement = Arrangement.spacedBy(SettingsSpace.extraSmall1),
         ) {
-            // Master Switch Card
-            Card(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .padding(horizontal = 16.dp, vertical = 8.dp)
-            ) {
-                Row(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .padding(16.dp),
-                    horizontalArrangement = Arrangement.SpaceBetween,
-                    verticalAlignment = Alignment.CenterVertically
-                ) {
-                    Column(modifier = Modifier.weight(1f)) {
-                        Text(
-                            text = stringResource(R.string.thermal_enable),
-                            style = MaterialTheme.typography.titleMedium
-                        )
-                        Text(
-                            text = stringResource(R.string.thermal_summary),
-                            style = MaterialTheme.typography.bodySmall,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant
-                        )
-                    }
-                    Switch(
-                        checked = uiState.isEnabled,
-                        onCheckedChange = { viewModel.toggleThermalEnabled(it) },
-                        thumbContent = {
-                            Icon(
-                                imageVector = if (uiState.isEnabled) Icons.Filled.Check else Icons.Filled.Close,
-                                contentDescription = null,
-                                modifier = Modifier.size(16.dp),
-                                tint = MaterialTheme.colorScheme.onPrimary
+            // Leave the room above the keyboard to the results.
+            if (!searching) {
+                item(key = "enable") {
+                    ExpressiveGroup(title = "") {
+                        item {
+                            ExpressiveSwitchRow(
+                                titleText = stringResource(R.string.thermal_enable),
+                                summaryText = stringResource(R.string.thermal_summary),
+                                isChecked = uiState.isEnabled,
+                                onChange = { viewModel.toggleThermalEnabled(it) },
                             )
                         }
-                    )
+                    }
                 }
             }
-            
-            // Apps List
-            AnimatedVisibility(
-                visible = uiState.isEnabled,
-                enter = expandVertically() + fadeIn(),
-                exit = shrinkVertically() + fadeOut()
-            ) {
-                Column(modifier = Modifier.fillMaxSize()) {
-                    // Apps category header
-                    if (uiState.apps.isNotEmpty()) {
-                        Text(
-                            text = stringResource(R.string.thermal_apps_title),
-                            style = MaterialTheme.typography.titleSmall,
-                            color = MaterialTheme.colorScheme.primary,
-                            modifier = Modifier.padding(start = 32.dp, top = 16.dp, bottom = 8.dp)
+
+            if (!uiState.isEnabled) return@LazyColumn
+
+            val error = uiState.error
+            when {
+                uiState.isLoading && uiState.apps.isEmpty() -> item(key = "loading") {
+                    ExpressiveLoadingBox()
+                }
+                error != null -> item(key = "error") { ExpressiveFooter(error) }
+                uiState.apps.isEmpty() -> item(key = "empty") {
+                    ExpressiveFooter(stringResource(R.string.apps_empty))
+                }
+                else -> {
+                    item(key = "search") {
+                        ExpressiveSearchField(
+                            query = query,
+                            onQueryChange = { query = it },
+                            modifier = Modifier
+                                .expressiveInset()
+                                .padding(bottom = SettingsSpace.extraSmall4),
                         )
                     }
-                    
-                    when {
-                        uiState.isLoading -> {
-                            LoadingState()
+                    if (apps.isEmpty()) {
+                        item(key = "no_results") {
+                            ExpressiveFooter(stringResource(R.string.apps_empty))
                         }
-                        uiState.error != null -> {
-                            ErrorState(error = uiState.error!!)
-                        }
-                        uiState.apps.isEmpty() -> {
-                            EmptyState()
-                        }
-                        else -> {
-                            LazyColumn(
-                                modifier = Modifier.fillMaxSize(),
-                                contentPadding = PaddingValues(vertical = 8.dp)
-                            ) {
-                                items(
-                                    items = uiState.apps,
-                                    key = { it.packageName }
-                                ) { app ->
-                                    AppThermalItem(
-                                        app = app,
-                                        onStateChanged = { newState ->
-                                            viewModel.updateAppThermalState(app.packageName, newState)
-                                        }
-                                    )
-                                }
-                            }
+                    }
+                    itemsIndexed(
+                        apps,
+                        key = { _, app -> app.packageName },
+                    ) { index, app ->
+                        ExpressiveSegment(index = index, count = apps.size) {
+                            AppThermalItem(
+                                app = app,
+                                onClick = { selectedPackage = app.packageName },
+                                modifier = Modifier
+                                    .animateItem()
+                                    .expressiveInset(),
+                            )
                         }
                     }
                 }
             }
         }
     }
-    
-    // Reset confirmation dialog
+
+    uiState.apps.firstOrNull { it.packageName == selectedPackage }?.let { app ->
+        ThermalProfileSheet(
+            app = app,
+            onStateSelected = { viewModel.updateAppThermalState(app.packageName, it) },
+            onDismiss = { selectedPackage = null },
+        )
+    }
+
     if (showResetDialog) {
-        ResetConfirmationDialog(
-            onConfirm = {
-                viewModel.resetProfiles()
-                showResetDialog = false
-            },
-            onDismiss = { showResetDialog = false }
+        ExpressiveConfirmDialog(
+            title = stringResource(R.string.thermal_reset),
+            message = stringResource(R.string.thermal_reset_message),
+            confirmText = stringResource(android.R.string.ok),
+            onConfirm = { viewModel.resetProfiles() },
+            onDismiss = { showResetDialog = false },
         )
-    }
-}
-
-@Composable
-private fun LoadingState() {
-    Box(
-        modifier = Modifier.fillMaxSize(),
-        contentAlignment = Alignment.Center
-    ) {
-        Column(horizontalAlignment = Alignment.CenterHorizontally) {
-            CircularProgressIndicator()
-            Spacer(modifier = Modifier.height(16.dp))
-            Text(
-                text = stringResource(R.string.thermal_loading),
-                style = MaterialTheme.typography.bodyMedium,
-                color = MaterialTheme.colorScheme.onSurfaceVariant
-            )
-        }
-    }
-}
-
-@Composable
-private fun ErrorState(error: String) {
-    Box(
-        modifier = Modifier.fillMaxSize(),
-        contentAlignment = Alignment.Center
-    ) {
-        Text(
-            text = "Error: $error",
-            style = MaterialTheme.typography.bodyMedium,
-            color = MaterialTheme.colorScheme.error,
-            textAlign = TextAlign.Center,
-            modifier = Modifier.padding(16.dp)
-        )
-    }
-}
-
-@Composable
-private fun EmptyState() {
-    Box(
-        modifier = Modifier.fillMaxSize(),
-        contentAlignment = Alignment.Center
-    ) {
-        Column(
-            horizontalAlignment = Alignment.CenterHorizontally,
-            modifier = Modifier.padding(32.dp)
-        ) {
-            Text(
-                text = "No apps found",
-                style = MaterialTheme.typography.titleMedium,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                textAlign = TextAlign.Center
-            )
-            Spacer(modifier = Modifier.height(8.dp))
-            Text(
-                text = "Install some apps to manage thermal profiles",
-                style = MaterialTheme.typography.bodySmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                textAlign = TextAlign.Center
-            )
-        }
     }
 }

@@ -1,0 +1,197 @@
+# Audio
+aaudio.mmap_exclusive_policy=2
+aaudio.mmap_policy=2
+audio.spatializer.effect.util_clamp_min=300
+persist.vendor.app.audio.gsenet.version=1
+persist.vendor.audio.cca.enabled=false
+persist.vendor.audio.cca.unsupported=false
+persist.vendor.audio.force.fm.enabled=false
+persist.vendor.audio.spatializer.speaker_enabled=true
+ro.audio.monitorRotation=true
+ro.audio.offload_wakelock=false
+ro.audio.spatializer_enabled=true
+ro.audio.spatializer_transaural_enabled_default=false
+ro.config.media_vol_steps=25
+ro.config.vc_call_vol_steps=7
+vendor.audio_hal.aidl.enable=true
+
+# Battery
+vendor.battery.defender.dwell_v1p5.enable=1
+vendor.battery_mitigation.aidl.enable=true
+
+# Bluetooth
+persist.bluetooth.a2dp_offload.cap=sbc-aac-aptx-aptxhd-ldac-opus
+persist.bluetooth.a2dp_offload.disabled=false
+ro.bluetooth.a2dp_offload.supported=true
+ro.vendor.bluetooth.evb_bdaddr=22:22:22:33:44:55
+
+# Camera
+persist.vendor.camera.allow_external_binning_setting=true
+persist.vendor.camera.exif_reveal_make_model=true
+persist.vendor.camera.front_720P_always_binning=true
+
+# Codec2
+debug.stagefright.c2-poolmask=458752
+debug.stagefright.c2inputsurface=-1
+debug.stagefright.ccodec_delayed_params=1
+media.c2.dmabuf.padding=512
+media.c2.hal.selection=aidl
+
+# Context Hub
+ro.context_hub.chipset_supported=true
+
+# Crypto
+ro.crypto.volume.options=aes-256-xts:aes-256-hctr2
+
+# Dalvik
+dalvik.vm.enable_time_based_gc_trigger=true
+
+# DCK
+ro.gms.dck.se_capability=1
+
+# Display
+debug.hwc.m2m_cfg=single_layer:true,gca_only:true,tile:false,buffer_prealloc:true
+persist.sys.sf.color_saturation=1.0
+ro.vendor.ddk.set.afbc=1
+ro.vendor.display.ambience.enable=true
+ro.vendor.display.ambience.idle_timeout_ms=100
+ro.vendor.display.dpu_fabric_devfreq.name=fabdisp_clamp
+ro.vendor.display.g2d_fabric_devfreq.name=fabdisp_clamp
+ro.vendor.display.primarydisplay_dpu_path?=sswrp_dpu@f400000/f7d8000.dsi2host
+ro.vendor.display.secondarydisplay_dpu_path?=sswrp_dpu@f400000/f7f8000.dsi2host
+vendor.display.0.brightness.dimming.usage?=2
+vendor.display.enable_hwc_usage_telemetry=0
+
+# DRM
+drm.service.enabled=true
+media.mediadrmservice.enable=true
+
+# EdgeTPU
+vendor.edgetpu.cpu_scheduler.policy=FIFO
+vendor.edgetpu.cpu_scheduler.priority=99
+vendor.edgetpu.tflite_delegate.force_disable_io_coherency=0
+vendor.google.silicon.enable_iif_for_priv_app=1
+
+# Factory reset
+ro.crypto.metadata_init_delete_all_keys.enabled=true
+
+# Fingerprint
+persist.vendor.udfps.als_feed_forward_supported=true
+persist.vendor.udfps.lhbm_controlled_in_hal_supported=true
+
+# FRP
+ro.frp.pst=/dev/block/by-name/frp
+
+# Graphics
+graphics.gpu.profiler.support=true
+graphics.gpu.profiler.support.gpu_counters.groups=true
+graphics.gpu.profiler.support.gpu_counters.period=true
+graphics.gpu.profiler.support.gpu_counters.zeroes_optimization=true
+graphics.gpu.profiler.support.gpu_counters=true
+graphics.gpu.profiler.support.gpu_frequency=true
+graphics.gpu.profiler.support.render_stages.queue_submit=true
+graphics.gpu.profiler.support.render_stages=true
+ro.egl.blobcache.multifile=true
+ro.egl.blobcache.multifile_limit=134217728
+ro.hardware.egl=powervr
+ro.hardware.vulkan=powervr
+ro.opengles.version=196610
+
+# HDCP
+persist.sys.hdcp_checking=always
+
+# IMS packet router
+vendor.pktrouter=1
+
+# IncrementalFS
+ro.incremental.enable=true
+
+# OEM unlock
+ro.oem_unlock_supported=1
+
+# OMX
+vendor.media.omx=0
+
+# PKVM
+hypervisor.memory_reclaim.supported=1
+
+# Remote provisioning
+remote_provisioning.tee.rkp_only=1
+
+# SoC
+ro.soc.manufacturer=Google
+ro.soc.model=Tensor G6
+
+# sscoredump
+vendor.debug.ssrdump.type=sscoredump
+
+# SurfaceFlinger
+debug.sf.dim_in_gamma_in_enhanced_screenshots=1
+debug.sf.disable_backpressure=0
+debug.sf.disable_transparent_region_hint=true
+debug.sf.early.app.duration=16600000
+debug.sf.early.sf.duration=16600000
+debug.sf.earlyGl.app.duration=16600000
+debug.sf.earlyGl.sf.duration=16600000
+debug.sf.enable_gl_backpressure=1
+debug.sf.enable_sdr_dimming=1
+debug.sf.frame_rate_multiple_threshold=120
+debug.sf.late.app.duration=16600000
+debug.sf.late.sf.duration=10500000
+debug.sf.layer_caching_active_layer_timeout_ms=1000
+debug.sf.treat_170m_as_sRGB=1
+debug.sf.use_phase_offsets_as_durations=1
+persist.sys.sf.native_mode=2
+ro.surface_flinger.display_update_imminent_timeout_ms=50
+ro.surface_flinger.enable_layer_caching=true
+ro.surface_flinger.has_HDR_display=true
+ro.surface_flinger.has_wide_color_display=true
+ro.surface_flinger.ignore_hdr_camera_layers=true
+ro.surface_flinger.max_frame_buffer_acquired_buffers=3
+ro.surface_flinger.protected_contents=true
+ro.surface_flinger.set_display_power_timer_ms=1000
+ro.surface_flinger.set_idle_timer_ms?=80
+ro.surface_flinger.set_touch_timer_ms=200
+ro.surface_flinger.supports_background_blur=1
+ro.surface_flinger.use_color_management=true
+ro.surface_flinger.use_content_detection_for_refresh_rate=true
+ro.surface_flinger.wcg_composition_dataspace=143261696
+
+# Suspend
+suspend.short_suspend_threshold_millis=5000
+
+# Telephony
+persist.vendor.radio.multisim_switch_support=true
+persist.vendor.ril.db_ecc.id.type=5
+persist.vendor.ril.db_ecc.use.iccid_to_plmn=1
+persist.vendor.ril.enable_set_screen_state=1
+persist.vendor.sys.modem.logging.enable=false
+persist.vendor.verbose_logging_enabled=false
+ro.telephony.default_network=26
+ro.vendor.config.build_carrier=europen
+telephony.active_modems.max_count=2
+
+# Thermal
+persist.vendor.enable.thermal.genl=true
+
+# USB
+persist.vendor.usb.displayport.enabled=1
+ro.usb.data_protection.disable_when_locked.supported=true
+ro.usb.uvc.enabled=true
+
+# Vibrator
+persist.vendor.vibrator.hal.pwle.v2_supported=1
+ro.vendor.vibrator.hal.dvl.lra.non.f0.v=4.4
+
+# Watchdog
+framework_watchdog.fatal_count=3
+framework_watchdog.fatal_window.second=600
+
+# Wi-Fi
+ro.vendor.wifi.manufacturer=broadcom
+
+# ZRAM
+vendor.zram.size?=50p
+
+# Zygote
+zygote.critical_window.minute=10

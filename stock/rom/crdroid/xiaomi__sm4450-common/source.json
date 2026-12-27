@@ -1,0 +1,42 @@
+{
+  "branch": "17.0",
+  "clone_url": "https://github.com/crdroidandroid/android_device_xiaomi_sm4450-common.git",
+  "codename": "sm4450-common",
+  "commit": "83264b5622ed6bd5c8e092b5cfbb0f4876964f24",
+  "file_count": 5,
+  "files": [
+    {
+      "path": "Android.bp",
+      "sha256": "707dfc2d777467f015a5a541aab6a90e1706ce1e3f00369640e8e81cd4eb7e29",
+      "size": 364
+    },
+    {
+      "path": "BoardConfigCommon.mk",
+      "sha256": "0864128f024902933e006e72c6b6b5588fe1f3543e709a8b6708e90945c4d300",
+      "size": 7410
+    },
+    {
+      "path": "extract-files.py",
+      "sha256": "7fd075ed84c86b7f0cdc8c72368646e880c3d7ae96ce8e34270d78dedf20aa41",
+      "size": 3107
+    },
+    {
+      "path": "proprietary-files.txt",
+      "sha256": "2ca399d163566fc8c5f4baffd3f358ac3e7f9f6dc138bd19ae6e0ee9b7f4e68f",
+      "size": 40671
+    },
+    {
+      "path": "sepolicy/vendor/mi_thermald.te",
+      "sha256": "2958f83e13d0f36922599d0ce9dd941ff63e6a62607ce5145b5ce404682735e4",
+      "size": 1488
+    }
+  ],
+  "kind": "common",
+  "repo": "android_device_xiaomi_sm4450-common",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [],
+  "skipped_large": [],
+  "source_id": "crdroid",
+  "upstream_pushed_at": "2026-12-26T12:23:49Z",
+  "vendor": "xiaomi"
+}

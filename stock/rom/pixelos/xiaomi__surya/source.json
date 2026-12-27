@@ -1,14 +1,14 @@
 {
-  "branch": "sixteen-qpr2",
+  "branch": "seventeen-qpr2",
   "clone_url": "https://github.com/PixelOS-Devices/android_device_xiaomi_surya.git",
   "codename": "surya",
-  "commit": "2e9f99d180826043a1c234e16dec9ebd80ea69d2",
+  "commit": "987bc93dbd20c73b4c44a52e6865f6e1135d9055",
   "file_count": 10,
   "files": [
     {
       "path": "Android.bp",
-      "sha256": "dad0489a38ca17dad7225af1f56757f9b388691c1b4f63327c75f32108678a43",
-      "size": 961
+      "sha256": "7cf4e94eaf868353ad68242ea876c43ec16a1f05eabe3861a3de1332ff5996f2",
+      "size": 1022
     },
     {
       "path": "AndroidProducts.mk",
@@ -17,23 +17,23 @@
     },
     {
       "path": "BoardConfig.mk",
-      "sha256": "8e69dba0bf3587b612f6585dfd6d4ab7d6f9a9251760cb1ad88a4e9e89b17b08",
-      "size": 6117
+      "sha256": "16650721ce48053d9a97c5c0983bbe9af267eed839586401d453934fe3976493",
+      "size": 6196
     },
     {
       "path": "device.mk",
-      "sha256": "14826e32c0c31297639cfda2d70becccc7abe5e953710331955a6f668ef837c3",
-      "size": 21012
+      "sha256": "908a96f93ae62024feff0468a8419c3ada5033371da501687ec01ba30edb8fd3",
+      "size": 21558
     },
     {
       "path": "extract-files.py",
-      "sha256": "f36e7187f45d9867778af7e737aff597a4959db6e8a75420a8073e3f476ab43d",
-      "size": 3573
+      "sha256": "68b918bef852b8a9a52f358dc181ccaf5af7f8c8039db3b41c37ff3f7cd78292",
+      "size": 5609
     },
     {
       "path": "proprietary-files.txt",
-      "sha256": "b789442c1870ee1f9ef1b3297a247e05298dd6ee2ec766f3b4f5d6438490104c",
-      "size": 62797
+      "sha256": "9ef04e2050642a60c085801e58ce2dcfd2ee549eefd46d4816891d18f038de36",
+      "size": 65056
     },
     {
       "path": "sepolicy/vendor/mi_thermald.te",
@@ -47,8 +47,8 @@
     },
     {
       "path": "system.prop",
-      "sha256": "e52c2f6122cf1b79845c25d45e4964b48671ed9fd7bae372d2756d4653b6fa63",
-      "size": 702
+      "sha256": "1b6ee44c99dea8878fdffe7e77b6ce5b08bcd56f1ddc7e12b19cd1e5283cdfd5",
+      "size": 811
     },
     {
       "path": "vendor.prop",
@@ -62,6 +62,6 @@
   "serves": [],
   "skipped_large": [],
   "source_id": "pixelos",
-  "upstream_pushed_at": "2026-05-13T15:41:41Z",
+  "upstream_pushed_at": "2026-12-15T13:18:35Z",
   "vendor": "xiaomi"
 }

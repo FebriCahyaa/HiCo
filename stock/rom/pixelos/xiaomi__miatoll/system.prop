@@ -1,6 +1,11 @@
 # Audio
 audio.offload.min.duration.secs=30
 
+# Camera
+persist.vendor.camera.privapp.list=com.android.camera
+ro.com.google.lens.oem_camera_package=com.android.camera
+ro.miui.notch=1
+
 # CNE
 persist.vendor.cne.feature=1
 

@@ -1,0 +1,29 @@
+{
+  "branch": "lineage-24.0",
+  "clone_url": "https://github.com/TheMuppets/proprietary_vendor_xiaomi_duchamp.git",
+  "codename": "duchamp",
+  "commit": "ae7c5af0f185887ee75b5a8a8ba9386887776c87",
+  "file_count": 2,
+  "files": [
+    {
+      "path": "proprietary/vendor/etc/thermal-chg-only.conf",
+      "sha256": "2ee53d10d7feee363931de9ae568c57165f51b65ad5ef808f43cb4e54626921f",
+      "size": 1972
+    },
+    {
+      "path": "proprietary/vendor/etc/thermald-devices.conf",
+      "sha256": "54f2426ce589837dd444109114490663181ac56177a4d81aef1c814b7d886fdd",
+      "size": 2206
+    }
+  ],
+  "kind": "device",
+  "repo": "proprietary_vendor_xiaomi_duchamp",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [
+    "duchamp"
+  ],
+  "skipped_large": [],
+  "source_id": "themuppets",
+  "upstream_pushed_at": null,
+  "vendor": "xiaomi"
+}

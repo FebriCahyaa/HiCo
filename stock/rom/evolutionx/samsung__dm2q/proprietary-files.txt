@@ -13,6 +13,7 @@ vendor/etc/audio_effects_haptic.xml
 vendor/etc/dolby/dax-default.xml
 vendor/etc/situation_audio_policy_volumes_sec.xml
 vendor/etc/usecaseKvManager.xml
+vendor/etc/SoundBoosterParam.txt
 
 # Audio firmware
 vendor/firmware/SoundBoosterParam.bin
@@ -39,7 +40,6 @@ vendor/firmware/dax_param.bin
 vendor/lib64/lib_SamsungRec_08020.so
 vendor/lib64/lib_SoundAlive_play_plus_ver800.so
 vendor/lib64/soundfx/libaudiosaplus_sec.so
-vendor/lib64/soundfx/libsamsungSoundbooster_plus.so
 
 # Bluetooth
 vendor/bin/hw/android.hardware.bluetooth@1.1-service-qti
@@ -53,24 +53,16 @@ vendor/lib64/libsoc_helper.so
 vendor/lib64/vendor.qti.hardware.bttpi-V2-ndk.so
 
 # Bluetooth (A2DP)
-vendor/lib64/btaudio_offload_if.so
-vendor/lib64/hw/android.hardware.bluetooth.audio-impl-qti.so
 vendor/lib64/hw/vendor.qti.hardware.bluetooth_audio@2.0-impl.so
 vendor/lib64/hw/vendor.qti.hardware.bluetooth_audio@2.1-impl.so
 vendor/lib64/hw/vendor.qti.hardware.bluetooth_sar@1.1-impl.so
 vendor/lib64/hw/vendor.qti.hardware.btconfigstore@1.0-impl.so
 vendor/lib64/hw/vendor.qti.hardware.btconfigstore@2.0-impl.so
-vendor/lib64/libbluetooth_audio_session_aidl_qti.so
-vendor/lib64/libbluetooth_audio_session_qti.so
-vendor/lib64/libbluetooth_audio_session_qti_2_1.so
 vendor/lib64/libbt-hidlclient.so
-vendor/lib64/libsehbluetooth_audio_session_aidl.so
 vendor/lib64/vendor.qti.hardware.bluetooth_sar@1.0.so
 vendor/lib64/vendor.qti.hardware.bluetooth_sar@1.1.so
 vendor/lib64/vendor.qti.hardware.fm@1.0.so;MODULE_SUFFIX=_vendor
 vendor/lib64/vendor.samsung.hardware.bluetooth.a2dpsink@1.0.so
-vendor/lib64/vendor.samsung.hardware.bluetooth.audio-V1-ndk.so
-vendor/lib64/vendor.samsung.hardware.bluetooth.audio-impl.so
 vendor/lib64/vendor.samsung.hardware.bluetooth@2.0.so
 
 # Bluetooth firmware
@@ -266,7 +258,6 @@ vendor/firmware/CAMERA_ICP_170.elf
 
 # Display calibration data
 vendor/etc/display/qdcm_calib_data_DM2_S6E3FAC_AMB655AY01.json
-vendor/firmware/DM2_S6E3FAC_AMB655AY01.dat
 
 # EVA firmware
 vendor/firmware/evass.b00
@@ -298,16 +289,16 @@ vendor/lib64/libqfp_sensortest.so
 vendor/lib64/libsfp_teegw.so
 
 # Firmware - from dm2qksx-user 16 BP2A.250605.031.A3 S916NKSS6EZA1 release-keys
-vendor/firmware/a740_zap.b02:vendor/firmware/a740_zap-kor.b02|ea1fefb1fe3bdf21d50b31afb3250bde6cefaf16
-vendor/firmware/a740_zap.mbn:vendor/firmware/a740_zap-kor.mbn|94d654a3746625e846e3fee3e54a5dea27ff3a62
-vendor/firmware/a740_zap.mdt:vendor/firmware/a740_zap-kor.mdt|61b6b868c86a663b562a3e42986ce4f272f42148
-vendor/firmware/CAMERA_ICP.b20:vendor/firmware/CAMERA_ICP-kor.b20|f9b380f0ea359cbe2ea911fd3427620f7ce461f3
-vendor/firmware/CAMERA_ICP.mbn:vendor/firmware/CAMERA_ICP-kor.mbn|620c8a1837e893e15bdd0c9e6caa08cab5d6fcba
-vendor/firmware/CAMERA_ICP.mdt:vendor/firmware/CAMERA_ICP-kor.mdt|5aca12d271341a5a1ef04911e5dee978f89b439a
-vendor/firmware/evass.b19:vendor/firmware/evass-kor.b19|ae5878d2cd206fed798e6da9c27d4f1c7a566ed3
-vendor/firmware/evass.mbn:vendor/firmware/evass-kor.mbn|8bab9b34d5f65648d8229603779d883f12843ac8
-vendor/firmware/evass.mdt:vendor/firmware/evass-kor.mdt|dc7f837c6c26c95422f0e5e95b5c67dcf9d1c7fa
-vendor/firmware/vpu30_4v.mbn:vendor/firmware/vpu30_4v-kor.mbn|d5b0490938ccd1918f5ef913d0c7a07c1fa8b8ed
+vendor/firmware/a740_zap.b02:vendor/firmware/sku/kor/a740_zap.b02|ea1fefb1fe3bdf21d50b31afb3250bde6cefaf16
+vendor/firmware/a740_zap.mbn:vendor/firmware/sku/kor/a740_zap.mbn|94d654a3746625e846e3fee3e54a5dea27ff3a62
+vendor/firmware/a740_zap.mdt:vendor/firmware/sku/kor/a740_zap.mdt|61b6b868c86a663b562a3e42986ce4f272f42148
+vendor/firmware/CAMERA_ICP.b20:vendor/firmware/sku/kor/CAMERA_ICP.b20|f9b380f0ea359cbe2ea911fd3427620f7ce461f3
+vendor/firmware/CAMERA_ICP.mbn:vendor/firmware/sku/kor/CAMERA_ICP.mbn|620c8a1837e893e15bdd0c9e6caa08cab5d6fcba
+vendor/firmware/CAMERA_ICP.mdt:vendor/firmware/sku/kor/CAMERA_ICP.mdt|5aca12d271341a5a1ef04911e5dee978f89b439a
+vendor/firmware/evass.b19:vendor/firmware/sku/kor/evass.b19|ae5878d2cd206fed798e6da9c27d4f1c7a566ed3
+vendor/firmware/evass.mbn:vendor/firmware/sku/kor/evass.mbn|8bab9b34d5f65648d8229603779d883f12843ac8
+vendor/firmware/evass.mdt:vendor/firmware/sku/kor/evass.mdt|dc7f837c6c26c95422f0e5e95b5c67dcf9d1c7fa
+vendor/firmware/vpu30_4v.mbn:vendor/firmware/sku/kor/vpu30_4v.mbn|d5b0490938ccd1918f5ef913d0c7a07c1fa8b8ed
 
 # Firmware - from dm2qzhx-user 16 BP2A.250605.031.A3 S9160ZHS6EZA1 release-keys
 vendor/firmware/a740_zap.b02:odm/firmware/a740_zap.b02|d35d07bcb46c4a6c3e698649355cbddabf130206
@@ -337,12 +328,12 @@ vendor/lib64/libqc2audio_hwaudiocodec.so
 # NFC
 vendor/etc/nfc/libnfc-nxp_RF.conf:vendor/libnfc-nxp_RF.conf
 
-# RIL - from dm2qxxx-user 15 AP3A.240905.015.A2 S916BXXS8DYI3 release-keys
-vendor/bin/qms|973813023511d3c65808f2e3b012d7291d229f9c
-vendor/etc/init/init.vendor.onebinary.rc|b3fab964774039b1f2f6eabf821556919b26369f
-vendor/etc/init/init.vendor.rilcommon.rc|5b86e50d77fb8b83ef0c22afe2d06e0fac5dd626
-vendor/etc/init/vendor.samsung.rilchip.qcom.rc|d02a6cec38528f577a8c13e902e426470c84458e
-vendor/etc/init/vendor.samsung.rild.rc|a4cc7e6d99aa026b4dc438d73b260d4143ae26b6
+# RIL
+vendor/bin/qms
+vendor/etc/init/init.vendor.onebinary.rc
+vendor/etc/init/init.vendor.rilcommon.rc
+vendor/etc/init/vendor.samsung.rilchip.qcom.rc
+vendor/etc/init/vendor.samsung.rild.rc
 
 # Sensors config
 vendor/etc/sensors/config/sns_gyro_cal.json
@@ -363,17 +354,8 @@ vendor/lib64/sensors.ssc.so
 # Touchscreen firmware
 vendor/firmware/tsp_stm/fts2ba61y_dm2q.bin
 
-# VPU firmware
-vendor/firmware/vpu20_4v.mbn
-vendor/firmware/vpu20_4v_unsigned.mbn
-vendor/firmware/vpu30_4v.mbn
-vendor/firmware/vpu30_4v_16mb.mbn
-vendor/firmware/vpu30_4v_16mb_unsigned.mbn
-vendor/firmware/vpu30_4v_unsigned.mbn
-vendor/firmware/vpu33_4v.mbn
-vendor/firmware/vpu33_4v_unsigned.mbn
-
 # Vendor firmware
+vendor/firmware/DM2_S6E3FAC_AMB655AY01.dat
 vendor/firmware/hpbtfw21.tlv
 vendor/firmware/hpnv21.b9a
 vendor/firmware/hpnv21.b9b
@@ -392,6 +374,16 @@ vendor/firmware/mfc/mfc_fw_flash_cps4038.bin
 vendor/firmware/mfc/mfc_fw_flash_s2miw04.bin
 vendor/firmware/ois_mcu_stm32g_fw.bin
 
+# VPU firmware
+vendor/firmware/vpu20_4v.mbn
+vendor/firmware/vpu20_4v_unsigned.mbn
+vendor/firmware/vpu30_4v.mbn
+vendor/firmware/vpu30_4v_16mb.mbn
+vendor/firmware/vpu30_4v_16mb_unsigned.mbn
+vendor/firmware/vpu30_4v_unsigned.mbn
+vendor/firmware/vpu33_4v.mbn
+vendor/firmware/vpu33_4v_unsigned.mbn
+
 # Wifi firmware
 vendor/firmware/Data.msc
 vendor/firmware/qca6490/amss20.bin
@@ -400,12 +392,8 @@ vendor/firmware/qca6490/bdwlan.elf1
 vendor/firmware/qca6490/bdwlan.elf10
 vendor/firmware/qca6490/bdwlan.elf2
 vendor/firmware/qca6490/bdwlang.elf
-vendor/firmware/qca6490/bdwlang.elf.nxp
 vendor/firmware/qca6490/bdwlang.elf1
-vendor/firmware/qca6490/bdwlang.elf1.nxp
 vendor/firmware/qca6490/bdwlang.elf10
-vendor/firmware/qca6490/bdwlang.elf10.nxp
 vendor/firmware/qca6490/bdwlang.elf2
-vendor/firmware/qca6490/bdwlang.elf2.nxp
 vendor/firmware/qca6490/m3.bin
 vendor/firmware/qca6490/regdb.bin

@@ -1,0 +1,62 @@
+{
+  "branch": "lineage-24.0",
+  "clone_url": "https://github.com/LineageOS/android_device_xiaomi_nabu.git",
+  "codename": "nabu",
+  "commit": "8a496ab361d39457f4e3b9be94256814fad14267",
+  "file_count": 9,
+  "files": [
+    {
+      "path": "Android.bp",
+      "sha256": "7b2e3367c2497b086ff890f59946e6df59ce635c144e755d9c55c590742bece7",
+      "size": 115
+    },
+    {
+      "path": "Android.mk",
+      "sha256": "41003a273abc0912a077e1bfc29d5683b0a7fb2b73c2c4ca6e9b9affe6093142",
+      "size": 206
+    },
+    {
+      "path": "AndroidProducts.mk",
+      "sha256": "b59df10b6227d7aceb1c7cc88a681bfbd3ebaf8b7e5cfeda133589fd9a2d9f92",
+      "size": 147
+    },
+    {
+      "path": "BoardConfig.mk",
+      "sha256": "020bb35af2141a0ee406b7411e4f8825fbac7c2c4dc85f5f97006b6ff6940b72",
+      "size": 463
+    },
+    {
+      "path": "device.mk",
+      "sha256": "0c72efb1cfe5a458a734184591d4103c0e834571192ccb8a3312379f3eca3e39",
+      "size": 1255
+    },
+    {
+      "path": "extract-files.py",
+      "sha256": "822dc441a1b30be57dec3321ead5a05963fe822c464a920b6bd1b5ae1096ad4a",
+      "size": 1994
+    },
+    {
+      "path": "lineage.dependencies",
+      "sha256": "e459912f4b0f3a51fbc4b99ae24181d0a1becef718106619e6080c394dd3eb20",
+      "size": 118
+    },
+    {
+      "path": "proprietary-files.txt",
+      "sha256": "ba3f31d4dc168c631f06d273b7be0fb691458d28d9b4686928d513afae185ea4",
+      "size": 15595
+    },
+    {
+      "path": "vendor.prop",
+      "sha256": "719e7e4975bedc6ecf23264e9605b86ca7e2a28e6bce7f69efbcf6909a604d7d",
+      "size": 372
+    }
+  ],
+  "kind": "device",
+  "repo": "android_device_xiaomi_nabu",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [],
+  "skipped_large": [],
+  "source_id": "lineageos",
+  "upstream_pushed_at": "2026-11-30T23:38:18Z",
+  "vendor": "xiaomi"
+}

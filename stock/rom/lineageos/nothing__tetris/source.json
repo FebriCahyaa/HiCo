@@ -1,0 +1,62 @@
+{
+  "branch": "lineage-24.0",
+  "clone_url": "https://github.com/LineageOS/android_device_nothing_Tetris.git",
+  "codename": "tetris",
+  "commit": "6a0959ad179d565c66f7978c3fde87dd5c50e3f5",
+  "file_count": 9,
+  "files": [
+    {
+      "path": "Android.bp",
+      "sha256": "7d6a14ffa67383545290ab5cb8c6892adb6f63a487bc0d6352d2817dbc31a831",
+      "size": 170
+    },
+    {
+      "path": "AndroidProducts.mk",
+      "sha256": "fb04bd87f2b002ff04902caa75517ec9bfcc6dad4c44e9f29cba3151e0b37ec0",
+      "size": 149
+    },
+    {
+      "path": "BoardConfig.mk",
+      "sha256": "d80c0c9dbc628d0f39eca9665fc9991bd0f5e162c53c802a124477d8d31fb755",
+      "size": 7359
+    },
+    {
+      "path": "configs/thermal/thermal_info_config.json",
+      "sha256": "4b8b442d9bbf4e7e6af31cc62efdf7a786968efc6057584289d4252330e3ea6d",
+      "size": 4483
+    },
+    {
+      "path": "device.mk",
+      "sha256": "f3e31bab8d2b385ebb8fc6eda368f246f81c02cfe508bc891c94306a1ff8ec71",
+      "size": 15886
+    },
+    {
+      "path": "extract-files.py",
+      "sha256": "973c2bd9aa3286ced02be5cf36856653ea379a97172df3271d5a95b7d261c50d",
+      "size": 16309
+    },
+    {
+      "path": "lineage.dependencies",
+      "sha256": "abc5c06a966a1298b5a484abbc39b982296a4c5db4bddd080851113461e1d514",
+      "size": 575
+    },
+    {
+      "path": "proprietary-files.txt",
+      "sha256": "b386ac7f85d8c770c94c83798e28538fdde6d9f198e85cbe097fa40d013e5306",
+      "size": 79989
+    },
+    {
+      "path": "vendor.prop",
+      "sha256": "6f5be14faead2966603b3949995a34c2d27f7cf6a8458c6d76d08e65a4e26f78",
+      "size": 19364
+    }
+  ],
+  "kind": "device",
+  "repo": "android_device_nothing_Tetris",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [],
+  "skipped_large": [],
+  "source_id": "lineageos",
+  "upstream_pushed_at": "2026-12-18T03:59:59Z",
+  "vendor": "nothing"
+}

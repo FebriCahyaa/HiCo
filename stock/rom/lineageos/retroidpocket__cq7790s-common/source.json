@@ -1,0 +1,42 @@
+{
+  "branch": "lineage-24.0",
+  "clone_url": "https://github.com/LineageOS/android_device_retroidpocket_cq7790s-common.git",
+  "codename": "cq7790s-common",
+  "commit": "82b743e79409b9d0276af23fd12ac5a82fbd99fa",
+  "file_count": 5,
+  "files": [
+    {
+      "path": "Android.bp",
+      "sha256": "3452f564f422dab7db8d11a4adc1095c80b8e61be84e8937ba5387d4cac87625",
+      "size": 755
+    },
+    {
+      "path": "BoardConfigCommon.mk",
+      "sha256": "81925e284a689efa0428dbee7829f40b6190f09c42cf95650b59bba4677a26e6",
+      "size": 8283
+    },
+    {
+      "path": "extract-files.py",
+      "sha256": "ba34fb6a390ec20eebcf18a09984b7c587872540abb0eb4d921c916f257b1120",
+      "size": 4035
+    },
+    {
+      "path": "lineage.dependencies",
+      "sha256": "451bca3d13f22f77aa2f66c662b64c03fb50c7ee6c47792380b936e246101744",
+      "size": 530
+    },
+    {
+      "path": "proprietary-files.txt",
+      "sha256": "e226f348126eec6b84a6f3f86474139cd3fc37455eaace64df4605770bfd0943",
+      "size": 38182
+    }
+  ],
+  "kind": "common",
+  "repo": "android_device_retroidpocket_cq7790s-common",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [],
+  "skipped_large": [],
+  "source_id": "lineageos",
+  "upstream_pushed_at": "2026-12-25T23:26:36Z",
+  "vendor": "retroidpocket"
+}

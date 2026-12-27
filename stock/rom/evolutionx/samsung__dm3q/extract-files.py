@@ -4,6 +4,11 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+from extract_utils.fixups_blob import (
+    blob_fixup,
+    blob_fixups_user_type,
+)
+
 from extract_utils.fixups_lib import (
     lib_fixups,
     lib_fixups_user_type,
@@ -33,9 +38,15 @@ lib_fixups: lib_fixups_user_type = {
     ): lib_fixup_vendor_suffix,
 }
 
+blob_fixups: blob_fixups_user_type = {
+    ('vendor/etc/dolby/dax-default.xml'): blob_fixup()
+        .regex_replace(r'(<volume-leveler-enable value=")true(")', r'\1false\2'),
+}  # fmt: skip
+
 module = ExtractUtilsModule(
     'dm3q',
     'samsung',
+    blob_fixups=blob_fixups,
     lib_fixups=lib_fixups,
     namespace_imports=namespace_imports,
 )

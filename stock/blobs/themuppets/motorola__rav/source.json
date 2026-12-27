@@ -1,0 +1,29 @@
+{
+  "branch": "lineage-24.0",
+  "clone_url": "https://github.com/TheMuppets/proprietary_vendor_motorola_rav.git",
+  "codename": "rav",
+  "commit": "c233f8f6d8d67615ce13dd4c919e4e260c3479b6",
+  "file_count": 2,
+  "files": [
+    {
+      "path": "proprietary/vendor/etc/thermal-engine-rav-NA.conf",
+      "sha256": "68cdaeb0d4c53936aceea98fa8042c1dfa3994f3b95aeadbe8360efd4cffb14e",
+      "size": 2326
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal-engine-rav.conf",
+      "sha256": "03c329b4f64df6cda21b394227f7f7da3764602053b7bee40d8efab024e376a1",
+      "size": 2326
+    }
+  ],
+  "kind": "device",
+  "repo": "proprietary_vendor_motorola_rav",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [
+    "rav"
+  ],
+  "skipped_large": [],
+  "source_id": "themuppets",
+  "upstream_pushed_at": null,
+  "vendor": "motorola"
+}
