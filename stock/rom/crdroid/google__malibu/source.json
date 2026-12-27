@@ -1,0 +1,77 @@
+{
+  "branch": "17.0",
+  "clone_url": "https://github.com/crdroidandroid/android_device_google_malibu.git",
+  "codename": "malibu",
+  "commit": "36391e3592d0785217d9f00c3bc537538859c776",
+  "file_count": 12,
+  "files": [
+    {
+      "path": "Android.bp",
+      "sha256": "463b28f9e2a10f773579343531bd1f74b987668d25a68e00e6025d664dc51ef5",
+      "size": 1204
+    },
+    {
+      "path": "BoardConfig-16k-common.mk",
+      "sha256": "38e9a152e0a5c5c2ec771f9107aa2ac82aec6406343ce65e61291c13c70ded23",
+      "size": 2243
+    },
+    {
+      "path": "BoardConfig-common.mk",
+      "sha256": "118244b19ff3c18035573d4311944c7a016cbe996a1e0541c3031c026a8d1bce",
+      "size": 9848
+    },
+    {
+      "path": "sepolicy/system_ext/private/connectivity_thermal_power_manager.te",
+      "sha256": "d76120d51fbde1f9da167e2379919e253ecf1df89ed896c2fa8b0ca07234f781",
+      "size": 519
+    },
+    {
+      "path": "sepolicy/system_ext/public/connectivity_thermal_power_manager.te",
+      "sha256": "0139090bc92fa5385e991e1fc72b344d1538077c6b5c400817075db8be10fd52",
+      "size": 49
+    },
+    {
+      "path": "sepolicy/vendor/connectivity_thermal_power_manager.te",
+      "sha256": "5f9223c08fdd89c9eb75826f2e2aec5607c1a3c3ee4c0b2afaf605b9e6ff9dd8",
+      "size": 548
+    },
+    {
+      "path": "sepolicy/vendor/dump_thermal.te",
+      "sha256": "a4aac46238abd273b578b7894863f38443aa99f4d70f3ead307cebacf4cd7bea",
+      "size": 251
+    },
+    {
+      "path": "sepolicy/vendor/hal_thermal_default.te",
+      "sha256": "c1432ca00e63aab7608737f20be46b6bb10783c8b64a1811da4672f3cbc4df6c",
+      "size": 956
+    },
+    {
+      "path": "sepolicy/vendor/init-thermal-logging.sh.te",
+      "sha256": "a689360b150aae79fbe5f2aef9223c777f2583d6222de3bd3e27b30da249e17a",
+      "size": 158
+    },
+    {
+      "path": "sepolicy/vendor/init-thermal-symlinks.sh.te",
+      "sha256": "4b99c882493a581a854573465b126e01f117cca63db0351395a0da877653f01e",
+      "size": 632
+    },
+    {
+      "path": "sepolicy/vendor/pixel-thermal-control.sh.te",
+      "sha256": "33402b7dae79fe4a57c1b572327ea97cdda7388b71c12d34cdb85fe418cadb5b",
+      "size": 161
+    },
+    {
+      "path": "vendor.prop",
+      "sha256": "d8fadc45f3aeb4aeb5186ce98e319f234ff0d82fe864c00b9b52d51b52a8c24b",
+      "size": 5767
+    }
+  ],
+  "kind": "device",
+  "repo": "android_device_google_malibu",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [],
+  "skipped_large": [],
+  "source_id": "crdroid",
+  "upstream_pushed_at": "2026-12-26T11:42:10Z",
+  "vendor": "google"
+}

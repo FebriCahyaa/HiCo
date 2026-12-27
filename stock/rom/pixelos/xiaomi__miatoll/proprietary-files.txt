@@ -291,6 +291,27 @@ vendor/etc/camera/megviifacepp_0_5_2_model:vendor/etc/camera/facedetectpp_0_5_2_
 vendor/lib64/libMegviiFacepp-0.5.2.so:vendor/lib64/libFaceDetectpp-0.5.2.so
 vendor/lib64/libmegface.so:vendor/lib64/libfacedet.so
 
+# Camera (MiuiCamera)
+system/lib64/libcamera_algoup_jni.xiaomi.so:system_ext/lib64/libcamera_algoup_jni.xiaomi.so;SYMLINK=system_ext/priv-app/MiuiCamera/lib/arm64/libcamera_algoup_jni.xiaomi.so
+system/lib64/libcamera_mianode_jni.xiaomi.so:system_ext/lib64/libcamera_mianode_jni.xiaomi.so;SYMLINK=system_ext/priv-app/MiuiCamera/lib/arm64/libcamera_mianode_jni.xiaomi.so
+system/priv-app/MiuiCamera/MiuiCamera.apk:system_ext/priv-app/MiuiCamera/MiuiCamera.apk;OVERRIDES=Aperture
+
+# Camera (MiuiExtraPhoto)
+system/framework/gson.jar:system_ext/framework/miui-gson.jar
+system/lib64/libdoc_photo.so:system_ext/lib64/libdoc_photo.so;DISABLE_DEPS;SYMLINK=system_ext/priv-app/MiuiExtraPhoto/lib/arm64/libdoc_photo.so
+system/lib64/libdoc_photo_c++_shared.so:system_ext/lib64/libdoc_photo_c++_shared.so;DISABLE_DEPS;SYMLINK=system_ext/priv-app/MiuiExtraPhoto/lib/arm64/libdoc_photo_c++_shared.so
+system/lib64/libgallery_arcsoft_dualcam_refocus.so:system_ext/lib64/libgallery_arcsoft_dualcam_refocus.so;DISABLE_DEPS;SYMLINK=system_ext/priv-app/MiuiExtraPhoto/lib/arm64/libgallery_arcsoft_dualcam_refocus.so
+system/lib64/libgallery_arcsoft_portrait_lighting.so:system_ext/lib64/libgallery_arcsoft_portrait_lighting.so;DISABLE_DEPS;SYMLINK=system_ext/priv-app/MiuiExtraPhoto/lib/arm64/libgallery_arcsoft_portrait_lighting.so
+system/lib64/libgallery_arcsoft_portrait_lighting_c.so:system_ext/lib64/libgallery_arcsoft_portrait_lighting_c.so;DISABLE_DEPS;SYMLINK=system_ext/priv-app/MiuiExtraPhoto/lib/arm64/libgallery_arcsoft_portrait_lighting_c.so
+system/lib64/libgallery_mpbase.so:system_ext/lib64/libgallery_mpbase.so;DISABLE_DEPS;SYMLINK=system_ext/priv-app/MiuiExtraPhoto/lib/arm64/libgallery_mpbase.so
+system/lib64/libmibokeh_gallery.so:system_ext/lib64/libmibokeh_gallery.so;DISABLE_DEPS;SYMLINK=system_ext/priv-app/MiuiExtraPhoto/lib/arm64/libmibokeh_gallery.so
+system/lib64/librefocus.so:system_ext/lib64/librefocus.so;DISABLE_DEPS;SYMLINK=system_ext/priv-app/MiuiExtraPhoto/lib/arm64/librefocus.so
+system/lib64/librefocus_mibokeh.so:system_ext/lib64/librefocus_mibokeh.so;DISABLE_DEPS;SYMLINK=system_ext/priv-app/MiuiExtraPhoto/lib/arm64/librefocus_mibokeh.so
+system/priv-app/MiuiExtraPhoto/MiuiExtraPhoto.apk:system_ext/priv-app/MiuiExtraPhoto/MiuiExtraPhoto.apk
+
+# Camera (MiuiScanner)
+system/app/MiuiScanner/MiuiScanner.apk:system_ext/app/MiuiScanner/MiuiScanner.apk
+
 # Camera (Sensors)
 vendor/lib64/camera/com.qti.eeprom.sunny_gc8034.so
 vendor/lib64/camera/com.qti.sensor.curtana_gc02m1.so
@@ -497,6 +518,10 @@ vendor/bin/dspservice
 vendor/etc/init/vendor.qti.hardware.dsp@1.0-service.rc
 vendor/etc/seccomp_policy/vendor.qti.hardware.dsp.policy
 vendor/lib64/vendor.qti.hardware.dsp@1.0.so
+
+# Face unlock
+system/app/MiuiBiometric/MiuiBiometric.apk:vendor/etc/faceunlock/resources.zip
+system/lib64/libstfaceunlockocl.so:vendor/lib64/libstfaceunlockocl.so
 
 # Fingerprint
 vendor/lib64/hw/fingerprint.fpc.default.so
@@ -1058,37 +1083,37 @@ vendor/lib64/vendor.qti.hardware.vpp@1.2.so
 # WiFi
 vendor/bin/cnss-daemon
 
-# WiFi Display (System) - from dada OS3.0.5.0.WOCMIXM
-system/framework/WfdCommon.jar;BOOT_JAR|5c834d8af38bb6aca3cf6d68337261426c1977a8
-system_ext/bin/wfdservice64:system_ext/bin/wfdservice|589621520da356f6724dbe17c5f1209ef1fc7490
+# WiFi Display (System) - from marvel_g A171WEH.20
+system/framework/WfdCommon.jar;BOOT_JAR|27251f8421652af8abffb1f3fd9449fe0ec64ee5|6d1f1d953c48a414e978263256e2ed3aec1580b7
+system_ext/bin/wfdservice64:system_ext/bin/wfdservice|6b738758fe3d21d6d53d3fb522e1321b54592fa9
 system_ext/etc/init/wfdservice.rc|907def8565d8f91f531ca7dfad880af05d540b0c
 system_ext/etc/permissions/wfd-system-ext-privapp-permissions-qti.xml|6669d5ee462c981663b8ac573d84d334e4eed96c
 system_ext/etc/seccomp_policy/wfdservice64.policy|1e331272649395423b11c575892e0bdc9433b820
-system_ext/etc/wfdconfigsink.xml|d718bc1ccb3e6e52a0af7bf4de62445c0b083651
-system_ext/lib64/libmmosal.so|9e67e6fb7e29c9b05bbd6259058c0d8474a290ae
-system_ext/lib64/libmmparser_lite.so|ef94ae07ad3a8484540a55d6aad9dd7b3bd4b060
-system_ext/lib64/libmmrtpdecoder.so|5324c851a20cecae3de825e3f438e3bbfe780ca5
-system_ext/lib64/libmmrtpencoder.so|4653d181f1808c1ca67675f55a81ec2cdb1b27c3
-system_ext/lib64/libwfdavenhancements.so|23b59faef6d423157e0948405ab2fda3c8d6a006
-system_ext/lib64/libwfdclient.so|bfd05e0b5306f6f3c734e4218ef2f0d9364bf6e2
-system_ext/lib64/libwfdcommonutils.so|c4b22b8dddb7e898f072d514a1287ebab43d7fb3
-system_ext/lib64/libwfdconfigutils.so|aa86af82a0075f84989b93a2d585c2f66ae115e0
-system_ext/lib64/libwfddisplayconfig.so|6d5ed77a65d765e48a23f3519c6c7a5005945086
-system_ext/lib64/libwfdmminterface.so|cc61087a298aff53c32832cac5256606e202ce29
-system_ext/lib64/libwfdmmsink.so|122c1e66fc0e922dadb138be865c07dc2a28cd63
-system_ext/lib64/libwfdmmsrc_system.so|9910d4c2d3b8bdbdaebcaca8c601be3e6746112d
-system_ext/lib64/libwfdnative.so;SYMLINK=system_ext/priv-app/WfdService/lib/arm64/libwfdnative.so|25e2662782de919ff6aac8f9deac49b763b9fc43|0d5cd034d5b8c828e6668fa33fc8b063d6ad08d9
-system_ext/lib64/libwfdrtsp.so|bd7e26557b753214be53c233c3e2deac062c269c
-system_ext/lib64/libwfdservice.so|27dddd3ba79fef78b9cfa50b624a26e452356eb4
-system_ext/lib64/libwfdsinksm.so|0ad7086e7231b43db55bed59a44bd9dab5385b51
-system_ext/lib64/libwfduibcinterface.so|de8ae1660abbd14a6df278ae3e0e56296cefea19
-system_ext/lib64/libwfduibcsink.so|2f6debd17ed86e0fc73502b6318f5704dec8c4fa
-system_ext/lib64/libwfduibcsinkinterface.so|70fa6a4228df4a849220c6f375078d689dedcd76
-system_ext/lib64/libwfduibcsrc.so|d4c86e85be9622eca5cb5e095c6ec935e5c7d86a
-system_ext/lib64/libwfduibcsrcinterface.so|587457b2a5f33f996966f2d35ec4af421a6ea6df
-system_ext/lib64/vendor.qti.hardware.wifidisplaysession@1.0.so|2b2563450ad6a8d46d5648b97f63f87c5d9983ca
-system_ext/lib64/vendor.qti.hardware.wifidisplaysession_aidl-V1-ndk.so|58cd9358df40aa16ddf0e603b736c58588623b9e
-system_ext/priv-app/WfdService/WfdService.apk|ccc5d2c44b6368bac49726a15283b69f7a20af40
+system_ext/etc/wfdconfigsink.xml|7bbf8092ff574be7ed951b1a4026471f51e4b6f5
+system_ext/lib64/libmmosal.so|652aa00e3df35ec56fdd78b02c826bd2ba18f606
+system_ext/lib64/libmmparser_lite.so|fd3736d7e6cc37224694fb50a2886d30631dbe77
+system_ext/lib64/libmmrtpdecoder.so|51c486b525879c1239062f0fa6b591c3e0abaaa0
+system_ext/lib64/libmmrtpencoder.so|946d85b6b852ee95e17b40b00c4c85ebfa72c85c
+system_ext/lib64/libwfdavenhancements.so|e5a06c6ea07c0cd4ebb73b030b87bf5e51a553e3
+system_ext/lib64/libwfdclient.so|ae443c8657e680558cce30039409cee1e6ab5505
+system_ext/lib64/libwfdcommonutils.so|27c411978b486ccc075862fa2eff450990b9d47a
+system_ext/lib64/libwfdconfigutils.so|d05d03298caf2e233c69689cf1fed0dd19a02be1
+system_ext/lib64/libwfddisplayconfig.so|2717202736b678390be7518ce6f69a63079e4217
+system_ext/lib64/libwfdmminterface.so|b560306dbc7b2bffb734c8eb6439dd3721f75c12
+system_ext/lib64/libwfdmmsink.so|a250fd4085ec04345db8067f11962f57c3b166f0
+system_ext/lib64/libwfdmmsrc_system.so|69e08746a9557ee5fba3e02a8170032db0fa0105
+system_ext/lib64/libwfdnative.so;SYMLINK=system_ext/priv-app/WfdService/lib/arm64/libwfdnative.so|923acb22f26dc3aab5115cf685a161611e43c018
+system_ext/lib64/libwfdrtsp.so|14eec96c4fa615096c473d5a269ba315a53cfd00
+system_ext/lib64/libwfdservice.so|429839b831a8b16fb858179241dc6183c50bdf13|93356861345e8ebd417b349c9b2fb7deda5233cf
+system_ext/lib64/libwfdsinksm.so|e714120166d6480ada0b629ddd73c499c73c55a2
+system_ext/lib64/libwfduibcinterface.so|62a596c93efa57bdc79b078d74a3ccf4d19d1f58
+system_ext/lib64/libwfduibcsink.so|a6fc5d0245e23648812a535f7338d562c9317f09
+system_ext/lib64/libwfduibcsinkinterface.so|2db07ec7a9a6206d2782439e247b35fbe62a550f
+system_ext/lib64/libwfduibcsrc.so|ac3e0988fb5c36c6c4561f04e0e5d53d7de2ad76
+system_ext/lib64/libwfduibcsrcinterface.so|d19e9b5c35f61cc696a9c999dce6eb11d781bd8c
+system_ext/lib64/vendor.qti.hardware.wifidisplaysession@1.0.so|7b3051498476202797fce711a6dcc42ae6a7b8ea
+system_ext/lib64/vendor.qti.hardware.wifidisplaysession_aidl-V2-ndk.so|b2f864d6ae621758bef6f4081af353e2e11e04d8
+system_ext/priv-app/WfdService/WfdService.apk|7d7e4ce1ec07338f1d2abf39035a8f44714a4a40
 
 # WiFi Display (Vendor)
 vendor/bin/wfdhdcphalservice

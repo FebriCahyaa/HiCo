@@ -1,0 +1,52 @@
+{
+  "branch": "lineage-24.0",
+  "clone_url": "https://github.com/LineageOS/android_device_motorola_sm6125-common.git",
+  "codename": "sm6125-common",
+  "commit": "9a8b2783817a28e3a8e8d5dfc3feb78c11c5389e",
+  "file_count": 7,
+  "files": [
+    {
+      "path": "Android.bp",
+      "sha256": "ff0471e1f8f91468a75f8227c1e4ff297de6815716c4cc036798d18dd7bf14a6",
+      "size": 530
+    },
+    {
+      "path": "BoardConfigCommon.mk",
+      "sha256": "9681c0786c54a006fa1dfc370a1fd90233038f0da1fd2710868ea772587afc5c",
+      "size": 4018
+    },
+    {
+      "path": "extract-files.py",
+      "sha256": "d235eb4dd9c0a34c2b696eb2a393f2709a904b7e253f457e62a9576c55e7d03c",
+      "size": 3238
+    },
+    {
+      "path": "lineage.dependencies",
+      "sha256": "36defcfdb6ffde7f2c2380e81016f7efe595c9d0037083275379994be1c001cb",
+      "size": 203
+    },
+    {
+      "path": "proprietary-files.txt",
+      "sha256": "6762da7f6f4a40c0d883bcab14d57ed46ce9f0928f583f93d5c77b3f7a2bd55c",
+      "size": 47043
+    },
+    {
+      "path": "system.prop",
+      "sha256": "b799e97e79f99130d34c54d4b34907ff14d301f29e1834fa1f2f1a6af300bbd8",
+      "size": 1413
+    },
+    {
+      "path": "vendor.prop",
+      "sha256": "823a033f1578f3c70c1d195be186c6715caddebad04f5853edbdd719ce7d9f20",
+      "size": 7168
+    }
+  ],
+  "kind": "common",
+  "repo": "android_device_motorola_sm6125-common",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [],
+  "skipped_large": [],
+  "source_id": "lineageos",
+  "upstream_pushed_at": "2026-12-25T18:31:37Z",
+  "vendor": "motorola"
+}

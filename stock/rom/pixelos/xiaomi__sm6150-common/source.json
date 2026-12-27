@@ -1,8 +1,8 @@
 {
-  "branch": "seventeen",
+  "branch": "seventeen-qpr2",
   "clone_url": "https://github.com/PixelOS-Devices/android_device_xiaomi_sm6150-common.git",
   "codename": "sm6150-common",
-  "commit": "de7ecac72f12177f653cf50145c54d8951cd3254",
+  "commit": "0f0827e474adc32fad87e5ca78a96bafa015dfa4",
   "file_count": 12,
   "files": [
     {
@@ -12,13 +12,13 @@
     },
     {
       "path": "BoardConfigCommon.mk",
-      "sha256": "458c04e9ad6155b688f6f20f4167e0d20626f456146e3f325e5d49a50fb733bd",
-      "size": 5636
+      "sha256": "93007d096250121c0f4971ea94708f558f7b6c04bebac30de02c12072e094cc7",
+      "size": 5764
     },
     {
       "path": "extract-files.py",
-      "sha256": "340c0408d5be8bc5e124c38ca09768dd6b0ad7e1740a06cde7055605996f75d9",
-      "size": 1989
+      "sha256": "12a384c03f9e8ee0f63b82ee8258e45cf19ad14d9defad11c2924befe3270758",
+      "size": 2203
     },
     {
       "path": "parts/src/org/lineageos/settings/thermal/ThermalService.java",
@@ -42,8 +42,8 @@
     },
     {
       "path": "proprietary-files.txt",
-      "sha256": "1a699ac17a45e13ef2b2e5d82a442a7b6b5754abc27f5e5ad4e2a0cdd65232a6",
-      "size": 27397
+      "sha256": "634c3f2f595caa572516943d59a02fb0625591b8901eb1935be1a2a33efd13fd",
+      "size": 27500
     },
     {
       "path": "sepolicy/vendor/mi_thermald.te",
@@ -72,6 +72,6 @@
   "serves": [],
   "skipped_large": [],
   "source_id": "pixelos",
-  "upstream_pushed_at": "2026-09-23T11:51:44Z",
+  "upstream_pushed_at": "2026-12-25T16:04:35Z",
   "vendor": "xiaomi"
 }

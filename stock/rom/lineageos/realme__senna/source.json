@@ -1,0 +1,52 @@
+{
+  "branch": "lineage-24.0",
+  "clone_url": "https://github.com/LineageOS/android_device_realme_senna.git",
+  "codename": "senna",
+  "commit": "af2e9e10bb9356eba21fde13a34f7c9e0279af7b",
+  "file_count": 7,
+  "files": [
+    {
+      "path": "Android.bp",
+      "sha256": "774bfef301afb67c8342af14eaca97f50b64642fb46123bf058c9b34d8f62cd4",
+      "size": 20
+    },
+    {
+      "path": "AndroidProducts.mk",
+      "sha256": "d28a1a4c73b674f529ab349c1d0a511470413793e5958bf54dd1c91dc98afb57",
+      "size": 148
+    },
+    {
+      "path": "BoardConfig.mk",
+      "sha256": "2e0b873e2788d44d7aadf830cbf8994730bd3cfc8e5615155ecd6f9c58b93043",
+      "size": 929
+    },
+    {
+      "path": "device.mk",
+      "sha256": "402b4203946942fbb32724040c3d6333d671168bb8c9cddaa656ba383ac1b11c",
+      "size": 3188
+    },
+    {
+      "path": "extract-files.py",
+      "sha256": "300ba3412bb1335b53a44c9236e6d9d341bfb0831a3b7a237688d47942412609",
+      "size": 10291
+    },
+    {
+      "path": "lineage.dependencies",
+      "sha256": "3f8f6e13a54e4abcddb87bd606a7be5f9117830f9602c410c537db0b4393f94d",
+      "size": 120
+    },
+    {
+      "path": "proprietary-files.txt",
+      "sha256": "d2ba65b0084bdcc925064adba3b397df6f9956b8b056f522d17828753fc17055",
+      "size": 72506
+    }
+  ],
+  "kind": "device",
+  "repo": "android_device_realme_senna",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [],
+  "skipped_large": [],
+  "source_id": "lineageos",
+  "upstream_pushed_at": "2026-12-21T19:13:45Z",
+  "vendor": "realme"
+}

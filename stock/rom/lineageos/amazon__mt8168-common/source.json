@@ -1,0 +1,47 @@
+{
+  "branch": "lineage-24.0",
+  "clone_url": "https://github.com/LineageOS/android_device_amazon_mt8168-common.git",
+  "codename": "mt8168-common",
+  "commit": "40ca453f3fc18157895c3978e2755b46dfb82f48",
+  "file_count": 6,
+  "files": [
+    {
+      "path": "Android.bp",
+      "sha256": "7b2e3367c2497b086ff890f59946e6df59ce635c144e755d9c55c590742bece7",
+      "size": 115
+    },
+    {
+      "path": "BoardConfigCommon.mk",
+      "sha256": "fc737177c46af2b930fe13dc515630db174f68a07688d4feb116c496e66de087",
+      "size": 3021
+    },
+    {
+      "path": "extract-files.py",
+      "sha256": "1d9ce662209a928d3ad19cd0bff0507059dcd5d0fea6e26eaf6a985d5525a603",
+      "size": 1371
+    },
+    {
+      "path": "lineage.dependencies",
+      "sha256": "b8fa98b0be323687d1c9abdffc1c3829707927cf853445da580561096a7d1e64",
+      "size": 409
+    },
+    {
+      "path": "proprietary-files.txt",
+      "sha256": "ea5a0bad39e1f4cc6c6fd7548774aeb82780ec445d870192ba1d358290636431",
+      "size": 4704
+    },
+    {
+      "path": "vendor.prop",
+      "sha256": "4f7ce95dc5bf243c3d5348d82d3d68ed89c6e62de11662849edd9686fa98423f",
+      "size": 1478
+    }
+  ],
+  "kind": "common",
+  "repo": "android_device_amazon_mt8168-common",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [],
+  "skipped_large": [],
+  "source_id": "lineageos",
+  "upstream_pushed_at": "2026-12-15T12:43:17Z",
+  "vendor": "amazon"
+}

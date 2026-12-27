@@ -13,6 +13,7 @@ vendor/etc/audio_effects_haptic.xml
 vendor/etc/dolby/dax-default.xml
 vendor/etc/situation_audio_policy_volumes_sec.xml
 vendor/etc/usecaseKvManager.xml
+vendor/etc/SoundBoosterParam.txt
 
 # Audio firmware
 vendor/firmware/SoundBoosterParam.bin
@@ -39,7 +40,6 @@ vendor/firmware/dax_param.bin
 vendor/lib64/lib_SamsungRec_08020.so
 vendor/lib64/lib_SoundAlive_play_plus_ver800.so
 vendor/lib64/soundfx/libaudiosaplus_sec.so
-vendor/lib64/soundfx/libsamsungSoundbooster_plus.so
 
 # Bluetooth
 vendor/bin/hw/android.hardware.bluetooth@1.1-service-qti
@@ -53,24 +53,16 @@ vendor/lib64/libsoc_helper.so
 vendor/lib64/vendor.qti.hardware.bttpi-V2-ndk.so
 
 # Bluetooth (A2DP)
-vendor/lib64/btaudio_offload_if.so
-vendor/lib64/hw/android.hardware.bluetooth.audio-impl-qti.so
 vendor/lib64/hw/vendor.qti.hardware.bluetooth_audio@2.0-impl.so
 vendor/lib64/hw/vendor.qti.hardware.bluetooth_audio@2.1-impl.so
 vendor/lib64/hw/vendor.qti.hardware.bluetooth_sar@1.1-impl.so
 vendor/lib64/hw/vendor.qti.hardware.btconfigstore@1.0-impl.so
 vendor/lib64/hw/vendor.qti.hardware.btconfigstore@2.0-impl.so
-vendor/lib64/libbluetooth_audio_session_aidl_qti.so
-vendor/lib64/libbluetooth_audio_session_qti.so
-vendor/lib64/libbluetooth_audio_session_qti_2_1.so
 vendor/lib64/libbt-hidlclient.so
-vendor/lib64/libsehbluetooth_audio_session_aidl.so
 vendor/lib64/vendor.qti.hardware.bluetooth_sar@1.0.so
 vendor/lib64/vendor.qti.hardware.bluetooth_sar@1.1.so
 vendor/lib64/vendor.qti.hardware.fm@1.0.so;MODULE_SUFFIX=_vendor
 vendor/lib64/vendor.samsung.hardware.bluetooth.a2dpsink@1.0.so
-vendor/lib64/vendor.samsung.hardware.bluetooth.audio-V1-ndk.so
-vendor/lib64/vendor.samsung.hardware.bluetooth.audio-impl.so
 vendor/lib64/vendor.samsung.hardware.bluetooth@2.0.so
 
 # Bluetooth firmware
@@ -298,16 +290,16 @@ vendor/lib64/libqfp_sensortest.so
 vendor/lib64/libsfp_teegw.so
 
 # Firmware - from dm1qksx-user 16 BP2A.250605.031.A3 S911NKSS6EZA1 release-keys
-vendor/firmware/a740_zap.b02:vendor/firmware/a740_zap-kor.b02|13677439d51c9e28ad02adf4fde5cd000ab89878
-vendor/firmware/a740_zap.mbn:vendor/firmware/a740_zap-kor.mbn|9746d6b555cdcd7e347ce2a91fef6ea90ce12eef
-vendor/firmware/a740_zap.mdt:vendor/firmware/a740_zap-kor.mdt|a181a436c22b8a3db21d63e4499773e3ad3c1514
-vendor/firmware/CAMERA_ICP.b20:vendor/firmware/CAMERA_ICP-kor.b20|289de2a0472b03ca0156d8acd56840b17422cc62
-vendor/firmware/CAMERA_ICP.mbn:vendor/firmware/CAMERA_ICP-kor.mbn|c11d49a0cd773a2cb6e83b2ddceb47165450ded7
-vendor/firmware/CAMERA_ICP.mdt:vendor/firmware/CAMERA_ICP-kor.mdt|2ccc2b8b3b214da31e6aa669c5d9742740fd99f4
-vendor/firmware/evass.b19:vendor/firmware/evass-kor.b19|9a8bc069543decea23bf85f2f4fe44054f0319d0
-vendor/firmware/evass.mbn:vendor/firmware/evass-kor.mbn|ef12cb7cb97ab51aeef5d6cdcdaae6533c3e7571
-vendor/firmware/evass.mdt:vendor/firmware/evass-kor.mdt|92aeafb8a07f86dd2380fda35f83c647a31086f1
-vendor/firmware/vpu30_4v.mbn:vendor/firmware/vpu30_4v-kor.mbn|805514f84f18ddde53cdee1814a5dd5c33687240
+vendor/firmware/a740_zap.b02:vendor/firmware/sku/kor/a740_zap.b02|13677439d51c9e28ad02adf4fde5cd000ab89878
+vendor/firmware/a740_zap.mbn:vendor/firmware/sku/kor/a740_zap.mbn|9746d6b555cdcd7e347ce2a91fef6ea90ce12eef
+vendor/firmware/a740_zap.mdt:vendor/firmware/sku/kor/a740_zap.mdt|a181a436c22b8a3db21d63e4499773e3ad3c1514
+vendor/firmware/CAMERA_ICP.b20:vendor/firmware/sku/kor/CAMERA_ICP.b20|289de2a0472b03ca0156d8acd56840b17422cc62
+vendor/firmware/CAMERA_ICP.mbn:vendor/firmware/sku/kor/CAMERA_ICP.mbn|c11d49a0cd773a2cb6e83b2ddceb47165450ded7
+vendor/firmware/CAMERA_ICP.mdt:vendor/firmware/sku/kor/CAMERA_ICP.mdt|2ccc2b8b3b214da31e6aa669c5d9742740fd99f4
+vendor/firmware/evass.b19:vendor/firmware/sku/kor/evass.b19|9a8bc069543decea23bf85f2f4fe44054f0319d0
+vendor/firmware/evass.mbn:vendor/firmware/sku/kor/evass.mbn|ef12cb7cb97ab51aeef5d6cdcdaae6533c3e7571
+vendor/firmware/evass.mdt:vendor/firmware/sku/kor/evass.mdt|92aeafb8a07f86dd2380fda35f83c647a31086f1
+vendor/firmware/vpu30_4v.mbn:vendor/firmware/sku/kor/vpu30_4v.mbn|805514f84f18ddde53cdee1814a5dd5c33687240
 
 # Firmware - from dm1qzhx-user 16 BP2A.250605.031.A3 S9110ZHS6EZA1 release-keys
 vendor/firmware/a740_zap.b02:odm/firmware/a740_zap.b02|215f1213cfde9544727c88b3c57d733d65885ce0
@@ -325,8 +317,8 @@ vendor/firmware/vpu30_4v.mbn:odm/firmware/vpu30_4v.mbn|a8d28fdf5e152da723e1a6c71
 vendor/firmware/a740_sqe.fw
 vendor/firmware/a740_zap.b00
 vendor/firmware/a740_zap.b01
-vendor/firmware/a740_zap.b02
 vendor/firmware/a740_zap.elf
+vendor/firmware/a740_zap.b02
 vendor/firmware/a740_zap.mbn
 vendor/firmware/a740_zap.mdt
 vendor/firmware/gmu_gen70200.bin
@@ -337,12 +329,12 @@ vendor/lib64/libqc2audio_hwaudiocodec.so
 # NFC
 vendor/etc/nfc/libnfc-nxp_RF.conf:vendor/libnfc-nxp_RF.conf
 
-# RIL - from dm1qxxx-user 15 AP3A.240905.015.A2 S911BXXS8DYI3 release-keys
-vendor/bin/qms|973813023511d3c65808f2e3b012d7291d229f9c
-vendor/etc/init/init.vendor.onebinary.rc|b3fab964774039b1f2f6eabf821556919b26369f
-vendor/etc/init/init.vendor.rilcommon.rc|5b86e50d77fb8b83ef0c22afe2d06e0fac5dd626
-vendor/etc/init/vendor.samsung.rilchip.qcom.rc|d02a6cec38528f577a8c13e902e426470c84458e
-vendor/etc/init/vendor.samsung.rild.rc|a4cc7e6d99aa026b4dc438d73b260d4143ae26b6
+# RIL
+vendor/bin/qms
+vendor/etc/init/init.vendor.onebinary.rc
+vendor/etc/init/init.vendor.rilcommon.rc
+vendor/etc/init/vendor.samsung.rilchip.qcom.rc
+vendor/etc/init/vendor.samsung.rild.rc
 
 # Sensors config
 vendor/etc/sensors/config/sns_gyro_cal.json

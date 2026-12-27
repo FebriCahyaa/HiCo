@@ -11,6 +11,10 @@ $(call inherit-product, vendor/xiaomi/miuicamera-marble/miuicamera-marble-vendor
 PRODUCT_PACKAGES += \
     MiuiCameraOverlay
 
+# Vendor variant of libui for libmialgoengine
+PRODUCT_PACKAGES += \
+    libui
+
 # Public libraries
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/public.libraries-xiaomi.txt:$(TARGET_COPY_OUT_SYSTEM)/etc/public.libraries-xiaomi.txt

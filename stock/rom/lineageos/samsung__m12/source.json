@@ -1,0 +1,52 @@
+{
+  "branch": "lineage-24.0",
+  "clone_url": "https://github.com/LineageOS/android_device_samsung_m12.git",
+  "codename": "m12",
+  "commit": "24b42f63eaab05c6593cfe20929aa272cbb2f4fa",
+  "file_count": 7,
+  "files": [
+    {
+      "path": "AndroidProducts.mk",
+      "sha256": "94e7b99f05caa0c6f7743a8318d521fe9b908dd673c4592f49ab0bb6f49172c1",
+      "size": 148
+    },
+    {
+      "path": "BoardConfig.mk",
+      "sha256": "c8038b65ef42460c090a5529421b3e38f42c2b779ad5c4a142b2599f9ee791c7",
+      "size": 482
+    },
+    {
+      "path": "device.mk",
+      "sha256": "b877490b72f62e3991bf8c60f21c7cc31c4865355fdd9176f7ab9d017b993ac6",
+      "size": 533
+    },
+    {
+      "path": "extract-files.py",
+      "sha256": "18013bdc2b6effb793bb89b10f8d8d68dea75c825daa0026243a7e7b21d1312f",
+      "size": 538
+    },
+    {
+      "path": "lineage.dependencies",
+      "sha256": "5394e313afc2c76e1282449f79bd0870aa2c16bfdcdf78cdf1f9a22cf8a416da",
+      "size": 128
+    },
+    {
+      "path": "proprietary-files.txt",
+      "sha256": "02d66ae1cfb37e2543f8db0741aaa841a5f7418c6bb6441ffc3a9b3636616133",
+      "size": 206
+    },
+    {
+      "path": "vendor.prop",
+      "sha256": "98edc339614056d801cdafd2717f99b27d95c3c1f50307b2e024922f6b66503c",
+      "size": 93
+    }
+  ],
+  "kind": "device",
+  "repo": "android_device_samsung_m12",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [],
+  "skipped_large": [],
+  "source_id": "lineageos",
+  "upstream_pushed_at": "2026-12-18T21:49:14Z",
+  "vendor": "samsung"
+}

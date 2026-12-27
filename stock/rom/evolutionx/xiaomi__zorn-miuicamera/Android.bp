@@ -1,0 +1,21 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+soong_namespace {
+}
+
+cc_library_shared {
+    name: "libmedia_jni_utils_shim_miuicamera",
+    srcs: ["shims/libmedia_jni_utils/lockimage.c"],
+    shared_libs: ["libmedia_jni_utils"],
+    system_ext_specific: true,
+}
+
+cc_library_shared {
+    name: "libprocessgroup_shim_miuicamera",
+    srcs: ["shims/libprocessgroup/processgroup.cpp"],
+    shared_libs: ["libprocessgroup"],
+    system_ext_specific: true,
+}

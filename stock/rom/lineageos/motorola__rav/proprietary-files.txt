@@ -1,0 +1,140 @@
+## All proprietary files from this list, unless pinned and noted otherwise, are
+## from rav_retail (RPJS31.Q4U-47-35-17).
+
+# ACDB
+vendor/etc/acdbdata/adsp_avs_config.acdb
+vendor/etc/acdbdata/na/Bluetooth_cal.acdb
+vendor/etc/acdbdata/na/Codec_cal.acdb
+vendor/etc/acdbdata/na/General_cal.acdb
+vendor/etc/acdbdata/na/Global_cal.acdb
+vendor/etc/acdbdata/na/Handset_cal.acdb
+vendor/etc/acdbdata/na/Hdmi_cal.acdb
+vendor/etc/acdbdata/na/Headset_cal.acdb
+vendor/etc/acdbdata/na/Speaker_cal.acdb
+vendor/etc/acdbdata/row/Bluetooth_cal.acdb
+vendor/etc/acdbdata/row/Codec_cal.acdb
+vendor/etc/acdbdata/row/General_cal.acdb
+vendor/etc/acdbdata/row/Global_cal.acdb
+vendor/etc/acdbdata/row/Handset_cal.acdb
+vendor/etc/acdbdata/row/Hdmi_cal.acdb
+vendor/etc/acdbdata/row/Headset_cal.acdb
+vendor/etc/acdbdata/row/Speaker_cal.acdb
+
+# ACDB data picker
+vendor/bin/init.audio.specified_para.sh
+
+# ADSP modules
+vendor/lib/rfsa/adsp/tas25xx_TI_0.bin
+vendor/lib/rfsa/adsp/tas25xx_TI_1.bin
+
+# Amplifier
+vendor/etc/motorola/12m/calib_tas25xx.config
+
+# Audio configs
+vendor/etc/audio_platform_info.xml
+vendor/etc/mixer_paths.xml
+
+# Camera (configs)
+vendor/etc/camera/camera_config.xml
+vendor/etc/camera/dual_golden.bin
+vendor/etc/camera/mot_ov16e10_chromatix.xml
+vendor/etc/camera/mot_s5k4h7_chromatix.xml
+vendor/etc/camera/mot_s5k4h7yx03_chromatix.xml
+
+# Camera
+vendor/lib/libmmcamera_mot_ov02a.so
+vendor/lib/libmmcamera_mot_s5k4h7.so 
+vendor/lib/libmmcamera_mot_s5k4h7_eeprom.so
+
+# Display
+vendor/etc/qdcm_calib_data_mipi_mot_vid_boev_720p_639.xml
+vendor/etc/qdcm_calib_data_mipi_mot_vid_dj_720p_639.xml
+vendor/etc/qdcm_calib_data_mipi_mot_vid_inx_720p_639.xml
+vendor/etc/qdcm_calib_data_mipi_mot_vid_inxr_720p_639.xml
+vendor/etc/qdcm_calib_data_mipi_mot_vid_tm_720p_639.xml
+
+# Keylayout
+system/usr/idc/uinput-fpc.idc:vendor/usr/idc/uinput-fpc.idc
+system/usr/keylayout/uinput-fpc.kl:vendor/usr/keylayout/uinput-fpc.kl
+
+# Moto
+vendor/etc/vhw.xml
+
+# Sensors
+vendor/etc/sensors/config/ak991x_polling_0.json
+vendor/etc/sensors/config/default_sensors.json
+vendor/etc/sensors/config/icm4x6xx_0.json
+vendor/etc/sensors/config/lsm6dso_0.json
+vendor/etc/sensors/config/lsm6dso_0_16g.json
+vendor/etc/sensors/config/lsm6dso_0_8g.json
+vendor/etc/sensors/config/ltr2568_0.json
+vendor/etc/sensors/config/mmc5603x_0.json
+vendor/etc/sensors/config/mot_chopchop.json
+vendor/etc/sensors/config/mot_devorient.json
+vendor/etc/sensors/config/mot_dsp_0.json
+vendor/etc/sensors/config/mot_ltv.json
+vendor/etc/sensors/config/nicobar_ak991x_0.json
+vendor/etc/sensors/config/nicobar_icm4x6xx_0-i3c.json
+vendor/etc/sensors/config/nicobar_lsm6dso_0.json
+vendor/etc/sensors/config/nicobar_ltr2568_0.json
+vendor/etc/sensors/config/nicobar_mmc5603x_0.json
+vendor/etc/sensors/config/nicobar_mot_dsp_0.json
+vendor/etc/sensors/config/nicobar_tsl2540.json
+vendor/etc/sensors/config/nicobar_tsl2540_na.json
+vendor/etc/sensors/config/sns_amd.json
+vendor/etc/sensors/config/sns_amd_sw_disabled.json
+vendor/etc/sensors/config/sns_amd_sw_enabled.json
+vendor/etc/sensors/config/sns_aont.json
+vendor/etc/sensors/config/sns_ccd.json
+vendor/etc/sensors/config/sns_cm.json
+vendor/etc/sensors/config/sns_dae.json
+vendor/etc/sensors/config/sns_diag_filter.json
+vendor/etc/sensors/config/sns_distance_bound.json
+vendor/etc/sensors/config/sns_dpc.json
+vendor/etc/sensors/config/sns_fmv.json
+vendor/etc/sensors/config/sns_geomag_rv.json
+vendor/etc/sensors/config/sns_gyro_cal.json
+vendor/etc/sensors/config/sns_mag_cal.json
+vendor/etc/sensors/config/sns_pedometer.json
+vendor/etc/sensors/config/sns_rmd.json
+vendor/etc/sensors/config/sns_rotv.json
+vendor/etc/sensors/config/sns_smd.json
+vendor/etc/sensors/config/sns_tilt.json
+vendor/etc/sensors/config/sns_tilt_sw_disabled.json
+vendor/etc/sensors/config/sns_tilt_sw_enabled.json
+vendor/etc/sensors/config/tsl2540.json
+vendor/etc/sensors/hals.conf
+vendor/etc/sensors/sns_reg_config
+vendor/etc/ssg/ta_config.json
+
+# Sensors (firmware)
+vendor/firmware/AbovCapSense.BIN
+
+# Touchscreen firmware
+vendor/etc/motorola/12m/focaltech-boe-ft8009-rav.ini
+vendor/etc/motorola/12m/focaltech-boev-ft8009-rav.ini
+vendor/etc/motorola/12m/focaltech-dj-ft8009-rav.ini
+vendor/firmware/FT8006U_Pramboot.bin
+vendor/firmware/FT8006U_Pramboot.bin:recovery/root/vendor/firmware/FT8006U_Pramboot.bin
+vendor/firmware/focaltech-boe-ft8009-09-0000-rav.bin
+vendor/firmware/focaltech-boe-ft8009-09-0000-rav.bin:recovery/root/vendor/firmware/focaltech-boe-ft8009-09-0000-rav.bin
+vendor/firmware/focaltech-boev-ft8009-0e-0000-rav.bin
+vendor/firmware/focaltech-boev-ft8009-0e-0000-rav.bin:recovery/root/vendor/firmware/focaltech-boev-ft8009-0e-0000-rav.bin
+vendor/firmware/focaltech-dj-ft8009-0b-0000-rav.bin
+vendor/firmware/focaltech-dj-ft8009-0b-0000-rav.bin:recovery/root/vendor/firmware/focaltech-dj-ft8009-0b-0000-rav.bin
+vendor/firmware/inx_Himax_firmware.bin
+vendor/firmware/inx_Himax_firmware.bin:recovery/root/vendor/firmware/inx_Himax_firmware.bin
+vendor/firmware/inx_Himax_mpfw.bin
+vendor/firmware/inx_Himax_mpfw.bin:recovery/root/vendor/firmware/inx_hx_criteria.csv
+vendor/firmware/inx_hx_criteria.csv
+vendor/firmware/inx_hx_criteria.csv:recovery/root/vendor/firmware/inx_hx_criteria.csv
+vendor/firmware/inxr_Himax_firmware.bin
+vendor/firmware/inxr_Himax_firmware.bin:recovery/root/vendor/firmware/inxr_Himax_firmware.bin
+vendor/firmware/inxr_Himax_mpfw.bin
+vendor/firmware/inxr_Himax_mpfw.bin:recovery/root/vendor/firmware/inxr_Himax_mpfw.bin
+vendor/firmware/inxr_hx_criteria.csv
+vendor/firmware/inxr_hx_criteria.csv:recovery/root/vendor/firmware/inxr_hx_criteria.csv
+
+# Thermal configs
+vendor/etc/thermal-engine-rav-NA.conf
+vendor/etc/thermal-engine-rav.conf

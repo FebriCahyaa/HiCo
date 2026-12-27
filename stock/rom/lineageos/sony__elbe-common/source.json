@@ -1,0 +1,47 @@
+{
+  "branch": "lineage-24.0",
+  "clone_url": "https://github.com/LineageOS/android_device_sony_elbe-common.git",
+  "codename": "elbe-common",
+  "commit": "b186ff7831c3e36279afd912a31a3d7be0531d6e",
+  "file_count": 6,
+  "files": [
+    {
+      "path": "Android.bp",
+      "sha256": "9e28435c7be2765642fefbc18b8a378c3d5d035710bf386319667faf39b61431",
+      "size": 647
+    },
+    {
+      "path": "BoardConfigCommon.mk",
+      "sha256": "07180947c5297a8b714033b8724eb5bf94d7f1dbb47f75133f2f290d37165734",
+      "size": 8777
+    },
+    {
+      "path": "extract-files.py",
+      "sha256": "72b3e41e965bab985464d82f81450a08416bfe0cb4879e453fc23989174b9b65",
+      "size": 5774
+    },
+    {
+      "path": "lineage.dependencies",
+      "sha256": "2595f53ceedb6f81566a58520f60a83cedaee26cfa5b76d1df7e6e0f12314574",
+      "size": 421
+    },
+    {
+      "path": "proprietary-files.txt",
+      "sha256": "a4a90ea43f280ad5e452b9765f8f15b7cb081d7b13959252ea4b031def8f13d3",
+      "size": 64070
+    },
+    {
+      "path": "vendor.prop",
+      "sha256": "1607d3824f05ee586835d57748af8e397723103c52a61334f4a51378f2d88f55",
+      "size": 10631
+    }
+  ],
+  "kind": "common",
+  "repo": "android_device_sony_elbe-common",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [],
+  "skipped_large": [],
+  "source_id": "lineageos",
+  "upstream_pushed_at": "2026-12-25T22:47:41Z",
+  "vendor": "sony"
+}

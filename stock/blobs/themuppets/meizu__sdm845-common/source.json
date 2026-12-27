@@ -1,0 +1,45 @@
+{
+  "branch": "lineage-22.2",
+  "clone_url": "https://github.com/TheMuppets/proprietary_vendor_meizu_sdm845-common.git",
+  "codename": "sdm845-common",
+  "commit": "944eb5609e8c17dfbaa9cde9bb1cfb0973da3cde",
+  "file_count": 5,
+  "files": [
+    {
+      "path": "proprietary/vendor/etc/thermal-engine.conf",
+      "sha256": "b6c2b2b84734ce8be37ab0b7f88a5f8b59b86d7f8fb4b719ff2e4f9b0f8e73d7",
+      "size": 335
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal.benchmark.conf",
+      "sha256": "8be2b36d70b3f6c9e1a68f3857de3d0ef99a730621923b13eb873ab5474557dc",
+      "size": 335
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal.high.conf",
+      "sha256": "95b6a8b983d84c291409c36906c13fc19b9771853eb0156c4e477e360e8ae018",
+      "size": 376
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal.low.conf",
+      "sha256": "3fa6c7ace779548b90e5331301194a38ee89a05f4d1d9cd763c4cd1f60175fab",
+      "size": 335
+    },
+    {
+      "path": "proprietary/vendor/etc/thermal.mid.conf",
+      "sha256": "0d0abb5c6105988120faab6d2d819237d5244eed3d16e858519bcd255667c574",
+      "size": 375
+    }
+  ],
+  "kind": "common",
+  "repo": "proprietary_vendor_meizu_sdm845-common",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [
+    "m1882",
+    "m1892"
+  ],
+  "skipped_large": [],
+  "source_id": "themuppets",
+  "upstream_pushed_at": null,
+  "vendor": "meizu"
+}

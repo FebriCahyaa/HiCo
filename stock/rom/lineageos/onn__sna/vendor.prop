@@ -1,0 +1,34 @@
+## Bluetooth
+bluetooth.device.default_name=onn. Streaming Device 4K pro
+bluetooth.profile.hfp.ag.enabled=false
+bluetooth.profile.opp.enabled=false
+bluetooth.profile.pbap.server.enabled=false
+persist.vendor.bluetooth.prefferedrole=master
+persist.vendor.bluetooth.rtkcoex=true
+persist.vendor.rtkbt.bdaddr_path=none
+persist.vendor.rtkbtadvdisable=false
+
+## Display
+persist.vendor.sys.framerate.priority=true
+
+## FRP
+ro.frp.pst=/dev/block/by-name/frp
+
+# Dolby
+ro.vendor.platform.support.dolby=true
+ro.vendor.platform.support.dolbyvision=false
+vendor.media.support.dolbyvision=false
+
+## NRDP
+ro.vendor.nrdp.modelgroup=REFPLUSSNA4K905X4GTVSTB
+ro.vendor.nrdp.oemmodel=onn_onn. Streaming Device 4K pro
+ro.vendor.nrdp.validation=ninja_10
+
+## Recovery
+ro.minui.blacklist_input_devices=cec_input,ir_keypad_common,adc_keypad
+
+## SOC
+ro.soc.model=AMLS905X4
+
+## Wi-Fi
+vendor.wifi_name=rtl8852bs

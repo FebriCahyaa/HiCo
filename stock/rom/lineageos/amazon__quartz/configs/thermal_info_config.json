@@ -1,0 +1,56 @@
+{
+    "Sensors": [
+        {
+            "Name": "mtktscpu",
+            "Type": "CPU",
+            "Multiplier": 0.001,
+            "Monitor": true,
+            "PollingDelay": 5000,
+            "PassiveDelay": 1000,
+            "HotThreshold": [
+                "NaN",
+                "NaN",
+                "NaN",
+                85.0,
+                95.0,
+                100.0,
+                105.0
+            ],
+            "VrThreshold": 85.0
+        },
+        {
+            "Name": "battery",
+            "Type": "BATTERY",
+            "Multiplier": 0.001,
+            "HotThreshold": [
+                "NaN",
+                "NaN",
+                "NaN",
+                50.0,
+                54.0,
+                56.0,
+                60.0
+            ],
+            "VrThreshold": 50.0
+        },
+        {
+            "Name": "virtual_sensor1",
+            "Type": "SKIN",
+            "Multiplier": 0.001,
+            "Monitor": true,
+            "PollingDelay": 5000,
+            "PassiveDelay": 1000,
+            "HotThreshold": [
+                "NaN",
+                44.5,
+                49.0,
+                53.0,
+                54.0,
+                "NaN",
+                "NaN"
+            ],
+            "VrThreshold": 44.5
+        }
+    ],
+    "CoolingDevices": []
+}

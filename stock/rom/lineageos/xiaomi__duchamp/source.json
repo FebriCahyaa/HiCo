@@ -1,0 +1,77 @@
+{
+  "branch": "lineage-24.0",
+  "clone_url": "https://github.com/LineageOS/android_device_xiaomi_duchamp.git",
+  "codename": "duchamp",
+  "commit": "f87f334c49d78cca6144b82959e60124d97e22b3",
+  "file_count": 12,
+  "files": [
+    {
+      "path": "Android.bp",
+      "sha256": "b657d691deae7c7045c3a3f540813f657f3cbefa9e9efa0d561c8c7683e01565",
+      "size": 164
+    },
+    {
+      "path": "AndroidProducts.mk",
+      "sha256": "aea2ecc7a09993edcf6aca5f617e9ea8cb119535e242f58523aee69087e1f27f",
+      "size": 150
+    },
+    {
+      "path": "BoardConfig.mk",
+      "sha256": "ef8e01cdca04066c94ce8befb4634bec0d428573cb926a641120bb8e5510fc0d",
+      "size": 8532
+    },
+    {
+      "path": "configs/thermal/thermal-decrypt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "path": "configs/thermal/thermal-map.conf",
+      "sha256": "fc497e3e9bbb4ab98642816a74762093f986017df6aa027e53fe583bc27f7745",
+      "size": 24
+    },
+    {
+      "path": "configs/thermal/thermal-normal.conf",
+      "sha256": "d1d81c866047ce720a55ed70fa3988233fdb23c0bf22fbc93b543a91c60a194a",
+      "size": 3162
+    },
+    {
+      "path": "configs/thermal_info_config.json",
+      "sha256": "04776aad1af31db1e1f4cce28e109327084712cc4786a683e8c18877052de86c",
+      "size": 3702
+    },
+    {
+      "path": "device.mk",
+      "sha256": "55ee79dc853a785a99b9d8e49b61b8a6adb675f6da2a280657b43fa19da80361",
+      "size": 13671
+    },
+    {
+      "path": "extract-files.py",
+      "sha256": "cfeae52d1c6d654c3794d84eba6096d73825955c2a450e3e9007dc23163921db",
+      "size": 13309
+    },
+    {
+      "path": "proprietary-files.txt",
+      "sha256": "f3a62cf141f66f8c7da2de064086d5862cd3cfdd3e7c06a54c25539255cdc022",
+      "size": 110658
+    },
+    {
+      "path": "sepolicy/vendor/vendor_mi_thermald.te",
+      "sha256": "39fcdc3ba7f8139845b8db15b15462b919b5793d260c57ce5e64ae8b99b7f039",
+      "size": 925
+    },
+    {
+      "path": "vendor.prop",
+      "sha256": "7afa24894355a310550c2bfeca63c03267d42dfaaaed25c6d1abc43aace1e14f",
+      "size": 11884
+    }
+  ],
+  "kind": "device",
+  "repo": "android_device_xiaomi_duchamp",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [],
+  "skipped_large": [],
+  "source_id": "lineageos",
+  "upstream_pushed_at": "2026-12-24T20:17:22Z",
+  "vendor": "xiaomi"
+}

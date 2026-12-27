@@ -1,0 +1,2437 @@
+# All blobs below are extracted from malbec, build fingerprint:
+# Lenovo/TB390FU/TB390FU:16/BQ2A.250610.001-BP2A.250605.031.A3/ZUI_18.0.10.335_260618_ROW:user/release-keys
+#
+# Generated against the unpacked factory image and maintained by hand since.
+# ⚠️ This line used to name work/scripts/12-gen-proprietary-files.py. There is
+#    no such script and there never has been in this repo — regenerating the
+#    machine-written half is `./setup-makefiles.py`, which is
+#    `./extract-files.py --regenerate_makefiles`. OPEN-ISSUES.md #31.
+#
+# ★ THE 33 ENTRIES WITH `|<sha1>|<sha1>` ARE HASH-PINNED, AND THAT IS THE ONLY
+#   THING STANDING BETWEEN A VENDOR UPDATE AND A SILENTLY HALF-PATCHED BLOB.
+#
+# Those 33 are exactly the ones extract-files.py rewrites (`blob_fixups`), and
+# the two hashes are the file's sha1 BEFORE and AFTER its fixups
+# (extract_utils/module.py:939,968 — `file_path_sha1`, not sha256).
+#
+# The problem this solves: extract-utils compares one hash across a file's WHOLE
+# fixup chain (module.py:846-859) and warns only if nothing changed at all. Four
+# of these files carry two or three separate `regex_replace`/`replace_needed`
+# steps, so one step going dead on the next ZUI drop leaves the other steps
+# still changing the file, still changing the hash, and prints nothing.
+#
+# It matters most for the one fixup in the set that fails OPEN rather than
+# closed. Every other `replace_needed` here rewrites a soname to the only
+# version installed (display.config→V12, graphics.allocator→V2,
+# graphics.common→V7, libtensorflowlite_c→_c_vendor), so losing it leaves an
+# unresolvable NEEDED and either the build or 33-blob-linkcheck.py stops. But
+# libtinyxml2.so AND libtinyxml2_1.so are both installed, and the composer that
+# needs the rewrite also carries ;DISABLE_DEPS — so losing THAT one links
+# cleanly, checks green, and SIGILLs on every boot (the 104-byte
+# tinyxml2::XMLDocument growth; see the fixup's own comment).
+#
+# What a pin does: extraction stops with a hash mismatch instead of shipping the
+# wrong bytes. That is deliberately a hard failure on the day a legitimate ZUI
+# update lands — the cost is re-pinning 33 lines by hand, which is exactly when
+# each fixup needs re-reading anyway. Owner decision, session 23.
+#
+# ⚠️⚠️ THE SENTENCE ABOVE IS ONLY TRUE ON ONE OF THE TWO EXTRACTION PATHS, AND IT
+# IS NOT THE ONE A NEW ZUI DROP TAKES. Measured session 37:
+#
+#   extract_utils/module.py:1054-1068   restore from backup   result CHECKED  ✔
+#   extract_utils/module.py:1096-1101   fresh from image      result DISCARDED ✘
+#
+# On the fresh path a BAD_FIXUP or MISMATCH prints one coloured console line
+# among ~1500 and process_file() returns True anyway, so the makefiles are
+# regenerated and the build goes green with an un-fixed blob. That is the path a
+# fresh clone, a deleted proprietary/ tree, a `--section` run or another machine
+# all take — i.e. precisely the situation the pins exist for. We do not patch
+# tools/extract-utils (a shared LineageOS repo this port does not fork):
+#
+#   ⇒ python3 work/scripts/57-fixup-pin-check.py
+#
+# re-derives BOTH hashes for all 33 pins, from the pristine factory image and
+# from the shipped blob, cross-checks keys against pins in both directions,
+# replays the current recipe, and exits 1 on any problem. It is a blocking
+# 32-acceptance.py check and has a --selftest that makes every known regression
+# class fail on purpose, including post-literal recipe mutation and changed
+# build-affecting File args. It deliberately is not a 40-build.sh pre-flight: a normal
+# source build must not require this private, unversioned factory-image input.
+#
+# To re-pin after a vendor update: extract normally, confirm each fixup still
+# does what its comment says, then recompute both hashes (the pre-hash is the
+# sha1 of the file as it comes out of the factory image, the post-hash is the
+# sha1 of the file that lands in vendor/lenovo/malbec/proprietary/).
+#
+# ⚠️ Every one was verified to have pre != post when the pins were written, i.e.
+# all 33 fixups are live today. The count has moved five times — 26 -> 31 -> 32
+# (session 25 added media_profiles_tuna_v0.xml) -> 34 (session 36 added the
+# camera EIS/NCS lines) -> 33 (session 37 dropped vendor/bin/qguard) — so treat
+# the number in this header as a claim to re-derive, not a fact. Re-deriving it
+# is now one command, `57-fixup-pin-check.py`, which is also the gate. (It said
+# 26 for a
+# session; five
+# targets carried no pin at all, and they were exactly the fail-open ones --
+# work/OPEN-ISSUES.md #56.) A pin where the two hashes are
+# equal means the fixup has already died.
+#
+# Not listed, because the build produces them and a second copy here would
+# race the generated one for the same install path:
+#   vendor/build.prop, vendor/rfs/**, vendor/etc/{passwd,group},
+#   vendor/etc/fs_config_*, vendor/etc/NOTICE.xml.gz,
+#   vendor/etc/aconfig_flags.pb (build/make/core/packaging/flags.mk:80),
+#   vendor/etc/linker.config.pb (build/make/core/Makefile:4074),
+#   vendor/etc/selinux/** (comes from BOARD_VENDOR_SEPOLICY_DIRS),
+#   vendor/etc/vintf/compatibility_matrix.xml (DEVICE_MATRIX_FILE) and
+#   vendor/etc/vintf/manifest_{kera,sun,tuna}.xml (DEVICE_MANIFEST_FILE ships
+#   the tuna one).
+#
+#   ⚠️ This used to say "the tuna one, which is the SoC this device actually
+#   is". That reason was wrong, even though the choice is right. The SoC name
+#   here is `sun` (ro.board.platform=sun, ro.soc.model=SM8735P). What actually
+#   selects the file is the *vendor SKU*: libvintf picks
+#   manifest_<ro.boot.product.vendor.sku>.xml (system/libvintf/VintfObject.cpp,
+#   getDeviceHalManifest -> manifest_{sku}.xml, falling back to manifest.xml
+#   only on NAME_NOT_FOUND), and this unit reports
+#   ro.boot.product.vendor.sku=tuna (checked on the running device). That is
+#   also why the 17 StrongBox/SPU entries only present in manifest_sun.xml are
+#   correctly absent: they are never loaded on this SKU.
+#
+# Not listed either: vendor/overlay/** and vendor/etc/assets/** (the 670 MB
+# PC Engine container images). The overlays are deliberate, not a tooling
+# limitation: RROs belong in the device tree as source (overlay/*Malbec), which
+# is what an upstreamable tree does and what onyx does.
+#
+# system_ext and product carry only the QTI system-side extensions that onyx
+# also ships, minus everything cellular — this is a Wi-Fi-only tablet with no
+# modem, so the qcril/IMS stack would only retry and log.
+#
+# ⚠️ vendor/lib64/libtinyxml2.so is DELIBERATELY ABSENT, and the reason is the
+# single most important thing on this list. Do not "fix" it by adding it back.
+#
+# AOSP e26130265cbfe70dd26a22648b1c719406ce2c9e "Upgrade tinyxml2 to 11.0.0"
+# turned DynArray's and MemPoolT's `int` members into `size_t`, growing
+# sizeof(tinyxml2::XMLDocument) from 776 (0x308) to 880 (0x370). Sixteen blobs
+# here link libtinyxml2.so and SEVEN construct an XMLDocument by value, so each
+# construction overruns its slot by 104 bytes:
+#
+#   libpowercore.so          two embedded at this+0x128 / this+0x438, stride 0x310
+#   libaudioeffecthal.qti.so memsets exactly 0x308 of stack, constructs there
+#   libcamxcoreutils.so      \
+#   libcamxods.so             |  not yet triggered -- these fire on first
+#   libquasar.so              |  camera open / effect load
+#   libapengine.so            |
+#   liblearningmodule.so     /
+#
+# The exported symbol sets of the factory and tree builds are IDENTICAL
+# (231 = 231, `diff` of the sorted name lists is empty), because everything that
+# moved is private. check_elf_file, 33-blob-linkcheck.py and every other
+# symbol-based gate is structurally blind to this class of break.
+#
+# We cannot ship the factory copy. Android 16 closes all three routes, each
+# measured, not assumed:
+#
+#   1. plain blob entry -> Soong rejects it outright.
+#      external/tinyxml2/Android.bp:36 is a plain cc_library with
+#      vendor_available, so its partition is `system` even for the vendor
+#      variant, and build/soong/android/prebuilt.go:508-517 makes changing
+#      partition a hard invariant with its own regression test
+#      (prebuilt_test.go:443):
+#        "partition is different: system(libtinyxml2) != vendor(prebuilt_libtinyxml2)"
+#
+#   2. ;MAKE_COPY_RULE_ONLY (a PRODUCT_COPY_FILES rule) -> blocked by the
+#      check-non-elf-file-timestamps rule:
+#        "found ELF prebuilt in PRODUCT_COPY_FILES, use cc_prebuilt_binary /
+#         cc_prebuilt_library_shared instead."
+#
+#   3. ;MODULE_SUFFIX=_vendor (a differently named prebuilt whose stem still
+#      lands on the contested path) -> blocked by the Soong filesystem creator:
+#        build/soong/fsgen/Android.bp:41 module "custom_malbec_generated_vendor_image":
+#        "packaging conflict at lib64/libtinyxml2.so"
+#      Note this one is NEW in Android 16 and it means the "blob wins a
+#      contested path" mechanisms in work/analysis/BLOB-CRITERION.md no longer
+#      work for anything that lands in a Soong-generated filesystem image.
+#      BUILD_BROKEN_DUP_RULES is a kati-level flag and does not apply here.
+#
+# So the fix is on the consumer side instead: poweropt-service is dropped (it is
+# Qualcomm's power-tuning daemon, not needed to boot) and libaudioeffecthal.qti
+# is built from source, where it is compiled against the v11 header and reserves
+# the right 880 bytes. The five CamX/effects libraries above are still armed;
+# see work/OPEN-ISSUES.md for the exposure and the options.
+
+# APEX
+vendor/apex/com.google.android.widevine.nonupdatable.apex
+
+# Apps
+vendor/app/CACertService/CACertService.apk
+vendor/app/TimeService/TimeService.apk
+vendor/app/TrustZoneAccessService/TrustZoneAccessService.apk
+vendor/app/com.qualcomm.qti.gpudrivers.sun.api35/com.qualcomm.qti.gpudrivers.sun.api35.apk;PRESIGNED
+vendor/priv-app/pasrservice/pasrservice.apk
+
+# ⚠️ The whole QVR / SXR / xrcomm (Qualcomm XR) stack is DELIBERATELY ABSENT.
+# 58 entries were removed in session 12. Do not re-extract them.
+#
+# Two independent reasons:
+#
+#   1. It is an active memory-corruption hazard on Android 16.
+#      frameworks/native df868baf2a "Introduce a dependency monitor for fences"
+#      added mDependencyMonitor to android::GraphicBuffer, taking it from 256 to
+#      3376 bytes (A16 DWARF DW_AT_byte_size = 0x0d30, verified against
+#      out/.../symbols/system/lib64/libui.so). Exactly three shipped blobs import
+#      GraphicBuffer's constructors -- criterion `llvm-nm -D -u | grep
+#      _ZN7android13GraphicBufferC[123]E`, swept over every blob in the image:
+#
+#        vendor/lib64/libqvrservice.so           (4 operator new(256) sites)
+#        vendor/lib64/libsxrservice.so           (14)
+#        vendor/lib64/libxrcommnetworkservice.so (1)
+#
+#      Each one allocates 256 bytes and then runs the A16 constructor, which
+#      writes out to 0xd30 -- a 3120-byte heap overflow per buffer. These are not
+#      dormant: the s12 boot log has "sxrservice: QVRSplitService instantiated"
+#      and "sxrservice: started". libui cannot be pinned to A15 (the whole
+#      graphics stack sits on it) and the XR blobs have no source, so removal is
+#      the only correct fix. Same class as the tinyxml2 break in extract-files.py,
+#      and equally invisible to every symbol-based gate -- GraphicBuffer's
+#      exported symbol set did not change at all.
+#
+#   2. This is a tablet. There is no headset, no 6DoF tracking rig and no XR
+#      display. The only qvr config sets shipped are for other reference boards
+#      (mtpkailua = soc 519, mtplanai = soc 557); this unit is soc 694, and the
+#      log shows exactly that: "QVRServiceConfiguration: opendir failed for
+#      /vendor/etc/qvr/cfg/694/0/65536/".
+#
+# Verified safe before removing: no non-XR file anywhere in the built image has
+# any of the 30 XR .so files in its DT_NEEDED, and no non-XR config names one.
+#
+# Removing the stack also deletes vendor/bin/init.qvrd.usb_mtu_set.sh, which was
+# the single shipped vendor service with no SELinux exec label.
+
+# ⚠️ Four more entries are deliberately absent, all "declared but not
+# implemented" dead weight (removed in session 12):
+#
+#   vendor/etc/vintf/manifest/vendor.qti.hardware.power.powermodule.xml
+#   vendor/lib64/vendor.qti.hardware.power.powermodule-V1-ndk.so
+#   vendor/lib64/libpowercallback.so
+#     Session 11 dropped vendor/bin/poweropt-service (its libpowercore.so
+#     embeds a tinyxml2::XMLDocument by value and SIGSEGV'd), but left the VINTF
+#     fragment behind. The device was therefore ADVERTISING
+#     vendor.qti.hardware.power.powermodule.IPowerModule/default with nothing
+#     implementing it -- confirmed present in the built image with
+#     `debugfs -R "ls -l /etc/vintf/manifest" vendor.img` (313 bytes). Nothing
+#     blocks on it today (libpowercallback.so has zero consumers anywhere in the
+#     image, checked by DT_NEEDED sweep) but a false declaration is a trap.
+#
+#   vendor/bin/hw/android.hardware.keymaster@4.0-service-qti
+#     No .rc anywhere and no VINTF declaration -- on the factory image either.
+#     It has never been started on this device. Pure dead weight.
+
+# ⚠️ vendor/etc/**/sku_kera/** and vendor/etc/**/sku_sun/** (and their _qssi
+# variants) are DELIBERATELY ABSENT. Removed in session 12.
+#
+# The factory vendor image is shared across three SoCs and ships all three SKU
+# trees. This unit is `tuna` and can never read the other two. Proven twice, from
+# both ends:
+#
+#   · the consumers build the path from a property, not from a build-time choice:
+#       strings libar-pal.so            -> "ro.boot.product.vendor.sku", "/vendor/etc/audio/sku_"
+#       strings libaudiocorehal.qti.so  -> same
+#     and the device reports ro.boot.product.vendor.sku=tuna.
+#   · the running device only ever opened the tuna copies -- from the s12 boot
+#     log, /vendor/etc/audio/sku_tuna/{mixer_paths_tuna_qrd,audio_effects_config,
+#     resourcemanager_tuna_qrd,mcs_defs_tuna_qrd}.xml and
+#     /vendor/etc/permissions/sku_tuna/*.xml, with zero hits for kera or sun.
+#
+# Same reasoning already applies to the VINTF manifests: libvintf picks
+# manifest_<ro.boot.product.vendor.sku>.xml, which is why only manifest_tuna.xml
+# is shipped (see the note at the top of this file).
+#
+# ⚠️ Do NOT generalise this to "delete anything with another SoC's name in it"
+# without first finding what selects the file. sku_tuna is chosen by a property
+# here; elsewhere the selector may be a build variable or a DT lookup.
+
+# ⚠️ 157 more entries are deliberately absent, removed in session 14. Each was
+# re-verified three ways before deletion, because the previous rounds were burned
+# by exactly the checks that get skipped: a DT_NEEDED index over all 3043 ELFs in
+# the built image, a raw byte-string scan of the whole image tree for the
+# basename AND for the soname with `.so` stripped (this is what finds a dlopen /
+# System.loadLibrary that the link graph cannot show — libsdmextension.so was
+# missed that way once), and a service/reference sweep over all 222 shipped .rc
+# files. Evidence per line is in work/analysis/S14-cleanup.md.
+#
+#   64  Telephony / RIL / IMS / UIM / LPA / CNE interface libraries, plus
+#       vendor/bin/nicmd + nicmd.rc + libnicm_modemproxy.so. ro.baseband=apq,
+#       no modem, zero radio HALs. Session 13 removed the implementations and
+#       left the interface libraries; the cluster is closed — every one of them
+#       has either no DT_NEEDED consumer at all or only consumers inside the
+#       set. nicmd is Qualcomm's Network Interface Configuration Manager
+#       (rmnet/cellular data plumbing): it was `class main`, no `disabled`,
+#       running as root on every boot, and it is the ONLY consumer of
+#       libnicm_modemproxy.so. The other libnicm* libraries stay — libnicm.so
+#       is still pulled in by libdsi_netctrl.so / libnicm_dsi.so / libnicm_vh.so.
+#
+#   54  vendor/etc/sensors/config/{eliza,pakala}_*.json — two other boards'
+#       sensor registries. This board is the `bonito_` family: dumpsys
+#       sensorservice on the running unit reports exactly lsm6dsv (STMicro),
+#       gs6155 (goodix), aw963xx0 (awinic SAR) and bu52053nvx (ROHM hall), and
+#       only bonito_* has a config for the first three. eliza/pakala carry
+#       lsm6dso, icm4x6xx, mmc56x3x, tmd3765/tmd2755, sx932x, sht4x, lps22df —
+#       none of which the device has ever registered.
+#       json.lst still names them, and that is fine: the registry loader
+#       tolerates missing entries. Stock's OWN json.lst names 4 files that do
+#       not exist in stock's own config dir (qsh_camera_imx688_4.json,
+#       sns_amd_sw_disabled.json, sns_presence_detect.json,
+#       sns_tilt_sw_disabled.json) and stock's sensors work.
+#
+#   14  The poweropt cluster: six /vendor/etc/pwr/*.xml and seven .so
+#       (libpowercore + lib{aod,camera,game,offscreen,psm,video}optfeature +
+#       libstandbyfeature). Session 11 already dropped its only loader,
+#       vendor/bin/poweropt-service — that binary is the sole DT_NEEDED consumer
+#       of libpowercore.so in the FACTORY image, and nothing in ours consumes any
+#       of the seven. PowerFeatureConfig.xml is named by libpowercore.so and by
+#       nothing else. This also retires one of the seven live tinyxml2 hazards
+#       listed above for free.
+#       ⚠️ libstandbyfeature.so is in this list even though it is not an
+#       "optfeature": it DT_NEEDEDs libpowercore.so, so removing libpowercore
+#       without it would leave a dangling dependency and 33-blob-linkcheck.py
+#       would go red.
+#
+#   10  Sample / test artefacts with 0 .rc stanzas and 0 references anywhere:
+#       drm_sample_app, TrustedUISampleTAClient, smcinvoke_{example,skeleton,
+#       skeleton_cpp}, GPTEE_Sample_client, qmi_test_mt_client_init_instance,
+#       libvpptestutils.so, and vendor/etc/perf/test{common,target}resourceconfigs.xml
+#       (libqti-perfd.so names commonresourceconfigs.xml and
+#       targetresourceconfigs.xml, never the test* pair).
+#       ⚠️ vendor/lib64/libtestutils.so is NOT one of these — despite the name it
+#       is a DT_NEEDED of libsdmextension.so. vendor/bin/mm-audio-ftm is not
+#       either; it has one .rc reference and two binary references.
+#
+#    8  Foreign camera sensors. The four modules on this board are named in the
+#       sensormodule/tuned pairs below: malbec_{ofilm_ov08f10,qtech_ov13b10,
+#       sunwin_gc08a8,txd_ov13b10}. Removed: the IMX688 and OV32C4C qsh JSONs and
+#       .pb tuning blobs (the three .pb files in vendor/lib64/camera were the
+#       ONLY .pb files there — this board ships none), and
+#       com.qti.eeprom.gt24p128e2csli_s5kjn1.so (Samsung S5KJN1; none of the four
+#       sensormodule .bin files names gt24p128e2csli or s5kjn1 — they name
+#       malbec_ov13b10_eeprom and malbec_txd_ov13b10_eeprom).
+#
+#    2  Fingerprint residue on a device with no fingerprint sensor:
+#       vendor.qti.hardware.fingerprint@1.0.so (0 consumers) and
+#       vendor/etc/permissions/qti_fingerprint_interface.xml, which declared a
+#       shared library at /system/framework/vendor.qti.hardware.fingerprint-V1-java.jar
+#       — a jar this build does not contain.
+#
+#    2  XR eye-tracking stubs the session-12 XR purge missed:
+#       vendor/lib/rfsa/adsp/libeye_tracking_dsp_sample_skel.so and
+#       vendor/lib64/libeye_tracking_dsp_sample_stub.so. 0 consumers each; a
+#       headset feature, on a tablet, and by name a *sample*.
+#
+#    2  GNSS residue: libslimclient.so (0 consumers; slim_daemon went in s13) and
+#       vendor/etc/sap.conf (SLIM/SAP sensor-assisted positioning). sap.conf is
+#       named only by libgps.utils.so, in a table of eleven /vendor/etc/*.conf
+#       paths of which FOUR are already absent from this image (gps.conf,
+#       izat.conf, xtwifi.conf, gnss_antenna_info.conf) while the LOWI Wi-Fi
+#       location stack keeps working — loc_read_conf falls back to defaults.
+#
+#    1  vendor/etc/permissions/noRil/apq_excluded_telephony_features.xml. It is
+#       inert where it sits: SystemConfig.readPermissions(parser, dir, flags)
+#       does `for (File f : libraryDir.listFiles()) if (!f.isFile()) continue;`
+#       (frameworks/base/.../SystemConfig.java:797+), and the only subdirectories
+#       it descends into are sku_$(ro.boot.product.vendor.sku) and
+#       sku_$(ro.boot.product.hardware.sku). `noRil` is neither, so its twelve
+#       <unavailable-feature android.hardware.telephony*> lines were never read.
+#       Removing it changes nothing at runtime: nothing in this image declares
+#       any android.hardware.telephony feature in the first place (the only other
+#       hit for that string is two comment lines in handheld_core_hardware.xml).
+#
+# ⚠️ Two entries the session-14 audit proposed and this list DELIBERATELY KEEPS:
+#
+#   vendor/etc/media_codecs_google_telephony.xml
+#     It has two live consumers, both of them files we also ship:
+#     vendor/etc/media_codecs.xml:113 and vendor/etc/media_codecs_tuna_v0.xml:110
+#     each carry <Include href="media_codecs_google_telephony.xml" />. The parse
+#     failure would be benign (MediaCodecsXmlParser.cpp:528-533 sets
+#     NAME_NOT_FOUND, and combineStatus() at :113-118 explicitly folds
+#     NAME_NOT_FOUND into OK), but deleting the target of an <Include> we ship
+#     without also patching the two includes is half a change for 900 bytes.
+#
+#   vendor/lib64/camera/bitmlconfig_sm7550.bin
+#     It names another SoC, but the retained and heavily consumed
+#     vendor/lib64/libbitmlenginev2.so contains the literal string
+#     "bitmlconfig_sm7550.bin" next to "bitmlconfig.bin", and picks between them
+#     through SocUtils::GetSocId() / OverrideSocId. Which SoC ids map to which
+#     file is inside generated code (g_bitml/camxbitmlconfig.cpp) that we cannot
+#     read. 620 bytes is not worth guessing at the camera. See the warning above
+#     about "another SoC's name in it".
+
+# Firmware
+vendor/firmware/CAMERA_ICP.b00
+vendor/firmware/CAMERA_ICP.b01
+vendor/firmware/CAMERA_ICP.b02
+vendor/firmware/CAMERA_ICP.b03
+vendor/firmware/CAMERA_ICP.b04
+vendor/firmware/CAMERA_ICP.b05
+vendor/firmware/CAMERA_ICP.b06
+vendor/firmware/CAMERA_ICP.b07
+vendor/firmware/CAMERA_ICP.b08
+vendor/firmware/CAMERA_ICP.b09
+vendor/firmware/CAMERA_ICP.b10
+vendor/firmware/CAMERA_ICP.b11
+vendor/firmware/CAMERA_ICP.b12
+vendor/firmware/CAMERA_ICP.b13
+vendor/firmware/CAMERA_ICP.b14
+vendor/firmware/CAMERA_ICP.b15
+vendor/firmware/CAMERA_ICP.b16
+vendor/firmware/CAMERA_ICP.b17
+vendor/firmware/CAMERA_ICP.b18
+vendor/firmware/CAMERA_ICP.b19
+vendor/firmware/CAMERA_ICP.b20
+vendor/firmware/CAMERA_ICP.elf
+vendor/firmware/CAMERA_ICP.mbn
+vendor/firmware/CAMERA_ICP.mdt
+vendor/firmware/CAMERA_ICP_1.b00
+vendor/firmware/CAMERA_ICP_1.b01
+vendor/firmware/CAMERA_ICP_1.b02
+vendor/firmware/CAMERA_ICP_1.b03
+vendor/firmware/CAMERA_ICP_1.b04
+vendor/firmware/CAMERA_ICP_1.b05
+vendor/firmware/CAMERA_ICP_1.b06
+vendor/firmware/CAMERA_ICP_1.b07
+vendor/firmware/CAMERA_ICP_1.b08
+vendor/firmware/CAMERA_ICP_1.b09
+vendor/firmware/CAMERA_ICP_1.b10
+vendor/firmware/CAMERA_ICP_1.b11
+vendor/firmware/CAMERA_ICP_1.b12
+vendor/firmware/CAMERA_ICP_1.b13
+vendor/firmware/CAMERA_ICP_1.b14
+vendor/firmware/CAMERA_ICP_1.b15
+vendor/firmware/CAMERA_ICP_1.b16
+vendor/firmware/CAMERA_ICP_1.b17
+vendor/firmware/CAMERA_ICP_1.b18
+vendor/firmware/CAMERA_ICP_1.b19
+vendor/firmware/CAMERA_ICP_1.b20
+vendor/firmware/CAMERA_ICP_1.elf
+vendor/firmware/CAMERA_ICP_1.mbn
+vendor/firmware/CAMERA_ICP_1.mdt
+vendor/firmware/aw882xx_acf.bin
+# ★ BOTH panel suppliers. This panel is dual sourced -- BOE nt36536e and
+# CSOT nt36536 -- and nvt_touch.ko builds the firmware filename from the
+# panel name it reads at probe. Our own boot log, on a CSOT unit:
+#     [NVT-ts] nvt_update_tp_module_info: fw name = csot_novatek_ts_fw.bin
+# so on a BOE unit it asks for boe_novatek_ts_fw.bin instead. Session 15
+# dropped the BOE pair as "another panel"; it is not another panel, it is
+# the same panel from the other supplier, and without these two files a BOE
+# unit gets no touch firmware update at all. 0.5 MB for a whole hardware
+# variant of this exact model.
+vendor/firmware/boe_novatek_ts_fw.bin
+vendor/firmware/boe_novatek_ts_mp.bin
+vendor/firmware/csot_novatek_ts_fw.bin
+vendor/firmware/csot_novatek_ts_mp.bin
+vendor/firmware/evass.b00
+vendor/firmware/evass.b01
+vendor/firmware/evass.b02
+vendor/firmware/evass.b03
+vendor/firmware/evass.b04
+vendor/firmware/evass.b05
+vendor/firmware/evass.b06
+vendor/firmware/evass.b07
+vendor/firmware/evass.b08
+vendor/firmware/evass.b09
+vendor/firmware/evass.b10
+vendor/firmware/evass.b11
+vendor/firmware/evass.b12
+vendor/firmware/evass.b13
+vendor/firmware/evass.b14
+vendor/firmware/evass.b15
+vendor/firmware/evass.b16
+vendor/firmware/evass.b17
+vendor/firmware/evass.b18
+vendor/firmware/evass.b19
+vendor/firmware/evass.mbn
+vendor/firmware/evass.mdt
+vendor/firmware/gen80000_aqe.fw
+vendor/firmware/gen80000_sqe.fw
+vendor/firmware/gen80000_zap.mbn
+vendor/firmware/gen80600_gmu.bin
+vendor/firmware/vpu30_2v.mbn
+vendor/gpu/kbc/sequence_manifest.bin
+vendor/gpu/kbc/unified_kbcs_32.bin
+vendor/gpu/kbc/unified_kbcs_64.bin
+vendor/gpu/kbc/unified_ksqs.bin
+
+# Init
+vendor/etc/init/android.hardware.bluetooth@aidl-service-qti.rc
+vendor/etc/init/android.hardware.drm@1.1-service.wfdhdcp.rc
+vendor/etc/init/android.hardware.gatekeeper-service-qti.rc
+vendor/etc/init/android.hardware.identity-service-qti.rc
+vendor/etc/init/android.hardware.power-service.rc
+vendor/etc/init/android.hardware.security.keymint-service-qti.rc
+vendor/etc/init/com.qualcomm.qti.wifidisplayhal@1.0-service.rc
+vendor/etc/init/dcfd.rc
+vendor/etc/init/dms-service.rc
+vendor/etc/init/dvs-aidl-service.rc
+vendor/etc/init/feature_enabler_client.rc
+vendor/etc/init/hexlpservice.rc
+vendor/etc/init/hlosminkdaemon.rc
+vendor/etc/init/hw/init.qcom.rc|349faf1da7d2694d1d7fbc7729421f9ffffa2b74|c0c583b30c25fdf0f7a8b5472c21729427b55146
+vendor/etc/init/hw/init.qcom.usb.rc
+vendor/etc/init/hw/init.qti.kernel.rc
+vendor/etc/init/hw/init.qti.kernel.target.rc
+vendor/etc/init/hw/init.target.rc|6c741d5cc5fa107b86048e9eaac5e8839fe79447|ceb48bbcc208860784c2f3d426b610d4ebdc8e0c
+vendor/etc/init/init.extend_reclaim.rc
+vendor/etc/init/init.qlm-service.rc
+vendor/etc/init/init.qt-service.rc
+vendor/etc/init/init.qti.media.rc
+vendor/etc/init/init.qti.qcv.rc
+vendor/etc/init/init.spdaemon.rc
+vendor/etc/init/init.time_daemon.rc
+vendor/etc/init/init.vendor.sensors.rc
+vendor/etc/init/init.vendor.wlan.rc|cf8dbc3a20454932cc79d0270689fc4926401449|e259d8165dd082960aee377511abd2aeadfa4410
+vendor/etc/init/init_thermal-engine-v2.rc|3ebe0e867707876cea6cfcd51d34626d775107be|6e7fda5c7471a567460f91d8104ecd300dbaf12c
+vendor/etc/init/prop_init.rc
+vendor/etc/init/qconfig.rc
+vendor/etc/init/qdcmss.rc
+vendor/etc/init/qesdk-manager.rc
+vendor/etc/init/qesdk-secmanager.rc
+# ★★ vendor/etc/init/qguard.rc, vendor/bin/qguard and vendor/etc/qguard.json are
+# DELIBERATELY NOT EXTRACTED, and the same reasoning covers the four diag entries
+# further down. Session 37.
+#
+# QTI declare both domains only in device/qcom/sepolicy_vndr/sm8750/generic/
+# vendor/test/ — qguard.te:28-29 and
+# device/qcom/sepolicy_vndr/sm8750/generic/vendor/test/file_contexts:95 — and
+# device/qcom/sepolicy_vndr/sm8750/SEPolicy.mk:42-46 adds that directory ONLY
+# for userdebug/eng. On the
+# `user` build this port now ships, /vendor/bin/qguard falls to the catch-all
+# vendor_file with no *_exec type, init cannot domain-transition, and under
+# enforcing the service simply fails to start on every boot
+# (system/core/init/service.cpp:102-113). qguard.rc has no `disabled`, so init
+# retries it every boot for as long as the file ships.
+#
+# ★ Stock cannot run it either, and that is the part worth writing down: neither
+# `vendor_qguard` nor `vendor_qguard_exec` appears anywhere in the factory
+# odm/etc/selinux/precompiled_sepolicy, and /vendor/bin/qguard is unlabelled in
+# the factory vendor_file_contexts. ZUI is itself a `user` build, so Lenovo ship
+# a root watchdog their own policy cannot start. Dropping it is BETTER than
+# stock parity, not a regression against it.
+#
+# ⚠️ Do NOT port the domain here instead. test/qguard.te:28-70 gives it
+# `capability KILL`, `domain:process { signal sigstop sigkill }`, write on
+# proc_sysrq and set_prop(powerctl_prop), plus mlstrustedsubject — i.e. a root
+# process able to SIGKILL any domain and trigger sysrq. QTI gate it to userdebug
+# on purpose. Stated loss: whatever hang recovery it offers, which is also the
+# loss stock already takes. Confirmed zero `qguard` lines in a full boot logcat
+# and dmesg on the flashed build.
+vendor/etc/init/qseecomd.rc
+vendor/etc/init/qwesd.rc
+vendor/etc/init/shsusrd.rc
+vendor/etc/init/snapdragon_services.rc
+vendor/etc/init/ssgtzd.rc
+vendor/etc/init/tlpd.rc
+vendor/etc/init/tn_vendor_performance.rc
+vendor/etc/init/trusteduilistener.rc
+vendor/etc/init/vendor.dolby.media.c2-default-service-dax.rc
+vendor/etc/init/vendor.lenovo.hardware.battery-service.rc
+vendor/etc/init/vendor.lenovo.hardware.display-service.rc
+vendor/etc/init/vendor.lenovo.hardware.hyperschedule-service.rc
+vendor/etc/init/vendor.lenovo.hardware.keyboard.rc
+vendor/etc/init/vendor.lenovo.hardware.misc-service.rc
+vendor/etc/init/vendor.lenovo.hardware.performance-service.rc
+vendor/etc/init/vendor.lenovo.hardware.touchscreen-service.rc
+vendor/etc/init/vendor.lenovo.hardware.usb.rc
+vendor/etc/init/vendor.microtrust.hardware.afw-service.rc
+vendor/etc/init/vendor.qsap.qapeservice.rc
+vendor/etc/init/vendor.qsap.sensors.rc
+vendor/etc/init/vendor.qti.MemHal-service.rc
+vendor/etc/init/vendor.qti.adsprpc-guestos-service.rc
+vendor/etc/init/vendor.qti.camera.provider-service_64.rc
+vendor/etc/init/vendor.qti.cdsprpc-service.rc
+# ★★ The four diag entries are DELIBERATELY NOT EXTRACTED — vendor.qti.diag.rc,
+# vendor/bin/diag-router, vendor/etc/vintf/manifest/vendor.qti.diag.hal.service.xml
+# and vendor/lib64/vendor.qti.diaghal-V1-ndk.so. Session 37, and this is the
+# action sepolicy/vendor/service_contexts:24-30 prescribed in advance.
+#
+# Same mechanism as qguard above (the domain, its exec type and the service type
+# all live in sm8750/generic/vendor/test/, which
+# device/qcom/sepolicy_vndr/sm8750/SEPolicy.mk:42-46 includes only for
+# userdebug/eng) — but the consequence is a whole class worse, because this
+# one is DECLARED IN VINTF.
+#
+# A declared HAL that never registers is an untimed waitForDeclaredService() on
+# whichever thread asks, and servicemanager refuses the registration before the
+# enforcing check even runs (Access.cpp:165-170 fails the selabel lookup), so
+# permissive would not save it either. HANDOFF fact 2 and closed #34 are the same
+# failure: a black screen that points at nothing.
+#
+# ⚠️ The tempting fix — adding `vendor.qti.diaghal.Idiag/default ...
+# vendor_hal_diaghal_service` to our service_contexts — FAILS THE BUILD at
+# checkfc on `user`, because the type does not exist in that policy; and
+# declaring the type ourselves collides with QTI's on userdebug. There is no
+# label-side answer. Drop the blobs.
+#
+# Cost: nil. `ro.boot.vendor.qspa.modem = disabled` (the SoC fuse map), there is
+# no modem remoteproc, no diag client ships (diag_mdlog, QXDM, qcomsysd are all
+# absent), and vendor.qti.diaghal-V1-ndk.so had exactly one consumer in the whole
+# image — diag-router itself.
+vendor/etc/init/vendor.qti.hardware.alarm-service.rc
+vendor/etc/init/vendor.qti.hardware.capabilityconfigstore-service.rc
+vendor/etc/init/vendor.qti.hardware.display.color-service.rc
+vendor/etc/init/vendor.qti.hardware.dsp-service.rc
+vendor/etc/init/vendor.qti.hardware.lights.service.rc
+vendor/etc/init/vendor.qti.hardware.minkipcbinder@1.0-service.rc
+vendor/etc/init/vendor.qti.hardware.perf2-hal-service.rc
+vendor/etc/init/vendor.qti.hardware.qseecom@1.0-service.rc
+vendor/etc/init/vendor.qti.hardware.secureprocessor.rc
+vendor/etc/init/vendor.qti.hardware.sensorscalibrate-service.rc
+vendor/etc/init/vendor.qti.hardware.servicetrackeraidl-service.rc
+vendor/etc/init/vendor.qti.hardware.trustedui-aidl-service-qti.rc
+vendor/etc/init/vendor.qti.hardware.wifi.wifilearner-service.rc
+vendor/etc/init/vendor.qti.media.c2@1.0-service.rc
+vendor/etc/init/vendor.qti.media.c2audio@1.0-service.rc
+vendor/etc/init/vendor.qti.memory.pasrmanager-service.rc
+vendor/etc/init/vendor.qti.psiclient@1.0-service.rc
+vendor/etc/init/vendor.qti.qspmhal-service.rc
+vendor/etc/init/vendor.qti.rmt_storage.rc
+vendor/etc/init/vendor.qti.smp2p.rc
+vendor/etc/init/vendor.qti.syshealthmon-service.rc
+vendor/etc/init/vendor.qti.tftp.rc
+vendor/etc/init/vendor.sensors.qti.rc
+vendor/etc/init/vendor.sensors.sscrpcd.rc
+vendor/etc/init/vppservice.rc
+vendor/etc/init/wfdvndservice.rc
+vendor/etc/init/wifisar.rc
+
+# VINTF
+#
+# Seven QTI source binaries leak their legacy `vintf_fragments:` rule even when
+# `prefer: true` selects the proprietary implementation. Their extracted
+# same-basename prebuilts used to keep those otherwise-unreachable paths alive,
+# at the cost of seven duplicate install recipes. The tuple-equivalent
+# declarations now live in the device-owned, uniquely named
+# manifest_malbec_proprietary.xml `vintf_fragment`; filenames have no VINTF
+# semantics, and the unique name avoids Make recipe arbitration.
+vendor/etc/vintf/manifest/android.hardware.drm-service.xml
+vendor/etc/vintf/manifest/android.hardware.security.keymint-service-qti.xml
+vendor/etc/vintf/manifest/bcs-ranging.xml
+vendor/etc/vintf/manifest/bluetooth-finder.xml
+vendor/etc/vintf/manifest/bluetooth_hci.xml
+vendor/etc/vintf/manifest/bluetooth_sar.xml
+vendor/etc/vintf/manifest/bt_lmp_event-saidl.xml
+vendor/etc/vintf/manifest/bttpi-saidl.xml
+vendor/etc/vintf/manifest/c2_manifest_vendor.xml
+vendor/etc/vintf/manifest/c2_manifest_vendor_audio.xml
+vendor/etc/vintf/manifest/cacert-saidl.xml
+vendor/etc/vintf/manifest/dms-service.xml
+vendor/etc/vintf/manifest/dvs-aidl-service.xml
+vendor/etc/vintf/manifest/manifest_afw.xml
+vendor/etc/vintf/manifest/manifest_btaudiocoreservices_qti.xml
+vendor/etc/vintf/manifest/manifest_identity_credential.xml
+vendor/etc/vintf/manifest/qasr_vintf.xml
+vendor/etc/vintf/manifest/qesdk-manager.xml
+vendor/etc/vintf/manifest/snapdragon_services.xml
+vendor/etc/vintf/manifest/vendor.dolby.media.c2-default-service-dax.xml
+vendor/etc/vintf/manifest/vendor.lenovo.hardware.battery-service.xml
+vendor/etc/vintf/manifest/vendor.lenovo.hardware.display-service.xml
+vendor/etc/vintf/manifest/vendor.lenovo.hardware.hyperschedule-service.xml
+vendor/etc/vintf/manifest/vendor.lenovo.hardware.keyboard.xml
+vendor/etc/vintf/manifest/vendor.lenovo.hardware.misc-service.xml
+vendor/etc/vintf/manifest/vendor.lenovo.hardware.performance-service.xml
+vendor/etc/vintf/manifest/vendor.lenovo.hardware.touchscreen-service.xml
+vendor/etc/vintf/manifest/vendor.lenovo.hardware.usb.xml
+vendor/etc/vintf/manifest/vendor.qti.MemHal.xml
+vendor/etc/vintf/manifest/vendor.qti.camera.aon-impl.xml
+vendor/etc/vintf/manifest/vendor.qti.camera.offlinecamera-impl.xml
+vendor/etc/vintf/manifest/vendor.qti.camera.provider.xml
+vendor/etc/vintf/manifest/vendor.qti.hardware.alarm.xml
+vendor/etc/vintf/manifest/vendor.qti.hardware.bluetooth.xpanprovider.xml
+vendor/etc/vintf/manifest/vendor.qti.hardware.capabilityconfigstore-service.xml
+vendor/etc/vintf/manifest/vendor.qti.hardware.dsp-service.xml
+vendor/etc/vintf/manifest/vendor.qti.hardware.hexlp-service.xml
+vendor/etc/vintf/manifest/vendor.qti.hardware.lights.service.xml
+vendor/etc/vintf/manifest/vendor.qti.hardware.minkipcbinder-service.xml
+vendor/etc/vintf/manifest/vendor.qti.hardware.perf2.xml
+vendor/etc/vintf/manifest/vendor.qti.hardware.qconfig-service.xml
+vendor/etc/vintf/manifest/vendor.qti.hardware.qseecom@1.0-service.xml
+vendor/etc/vintf/manifest/vendor.qti.hardware.secureprocessor.xml
+vendor/etc/vintf/manifest/vendor.qti.hardware.sensorscalibrate.xml
+vendor/etc/vintf/manifest/vendor.qti.hardware.servicetrackeraidl-service.xml
+vendor/etc/vintf/manifest/vendor.qti.hardware.trustedui-aidl-service.xml
+vendor/etc/vintf/manifest/vendor.qti.hardware.vpp-service.xml
+vendor/etc/vintf/manifest/vendor.qti.hardware.wifi.wifilearner-service.xml
+vendor/etc/vintf/manifest/vendor.qti.hardware.wifidisplaysession-service.xml
+vendor/etc/vintf/manifest/vendor.qti.memory.pasrmanager-service.xml
+vendor/etc/vintf/manifest/vendor.qti.qspmhal-service.xml
+vendor/etc/vintf/manifest/vendor.qti.syshealthmon-service.xml
+
+# Permissions
+#
+# ⚠️ Only the three Qualcomm-owned files are left here. The other 34 —
+# handheld_core_hardware.xml, every android.hardware.*/android.software.* feature
+# XML, and the six sensor files stock hid under sku_tuna/ — moved to
+# PRODUCT_COPY_FILES in device.mk in session 25 (work/OPEN-ISSUES.md #64).
+#
+# The reason is the failure mode, not tidiness. A feature XML has no build-time
+# edge of any kind: nothing links it, no check_elf_file inspects it, no VINTF
+# check reads it. A re-extraction that dropped handheld_core_hardware.xml would
+# produce a GREEN build of a tablet with no launcher, no input method and no lock
+# screen, because that one file declares android.software.home_screen,
+# android.software.input_methods and android.software.secure_lock_screen. 34 of
+# the 36 were verified byte-identical to files already in this checkout, so
+# nothing was lost by sourcing them upstream; the two that were not have copies in
+# configs/permissions/ with their derivations written down.
+#
+# ⚠️ Do NOT re-add the moved lines on the next ZUI drop. If a future drop changes
+# one of them, the acceptance gate is what should tell you: 24-blob-reconcile.py
+# compares stock's partition against ours by path, and these paths still ship.
+vendor/etc/permissions/privapp-permissions-qti-vendor.xml
+vendor/etc/permissions/vendor.qti.dcf.xml
+vendor/etc/permissions/vendor.qti.qva.xml
+
+# Seccomp
+vendor/etc/seccomp_policy/c2audio.vendor.base-arm.policy
+vendor/etc/seccomp_policy/c2audio.vendor.base-arm64.policy
+vendor/etc/seccomp_policy/c2audio.vendor.ext-arm.policy
+vendor/etc/seccomp_policy/c2audio.vendor.ext-arm64.policy
+vendor/etc/seccomp_policy/codec2.vendor.base-arm64.policy
+vendor/etc/seccomp_policy/codec2.vendor.ext-arm64.policy
+vendor/etc/seccomp_policy/qesdk.policy
+vendor/etc/seccomp_policy/qesdksec.policy
+vendor/etc/seccomp_policy/qsap_dcfd.policy
+vendor/etc/seccomp_policy/qsap_qapeservice.policy
+vendor/etc/seccomp_policy/qsap_sensors.policy
+vendor/etc/seccomp_policy/qspm.policy
+vendor/etc/seccomp_policy/qti-systemd.policy
+vendor/etc/seccomp_policy/qwesd@2.0.policy
+vendor/etc/seccomp_policy/syshealthmon.policy
+vendor/etc/seccomp_policy/vendor.qti.hardware.dsp.policy
+vendor/etc/seccomp_policy/wfdhdcphalservice.policy
+vendor/etc/seccomp_policy/wfdvndservice.policy
+vendor/etc/seccomp_policy/wifidisplayhalservice.policy
+
+# Charger
+
+# Battery
+vendor/bin/hw/vendor.lenovo.hardware.battery-service
+vendor/etc/charger_fw_fstab.qti
+
+# ⚠️ THE bm5a* FILES BELOW ARE NOT BATTERY ANYTHING. They inherited this section
+# header by position and it has been misleading ever since — "bm" is not
+# "battery model". Identified in session 22 by reading one of them:
+#
+#     min_arch=73; num_hmx=4; hvx_threads=4; vtcm_mb=8; hmx_type=fg;
+#     ConvLayer.opt.weights_to_vtcm@Xpb.xpb.  @DmaCheckpointSet  @SyncOp
+#
+# They are **compiled Qualcomm Hexagon NPU (HTP) neural-network graphs**. The 73
+# in the name is the Hexagon architecture and matches `min_arch=73` inside the
+# file, which is what settles that the bm5a79* family belongs to a different
+# NSP revision and is correctly not extracted.
+#
+# ★ 51 files x ~5 MB = 211 MB, i.e. ROUGHLY 18 % OF THE VENDOR PARTITION, and
+# this tree cannot say what loads them. Measured in session 22:
+#
+#   · A byte-level scan of every file in every stock partition — vendor, odm,
+#     system, product, system_ext — for "bm5a", "s13n", "73v0" and "79v0" finds
+#     NOTHING. Every hit is a coincidence inside a mangled C++ or Rust symbol.
+#     So the filename is constructed at runtime from pieces, or nothing loads
+#     them at all.
+#   · On the running device, no process has one open or mapped
+#     (/proc/*/maps and /proc/*/fd swept).
+#
+# Stock ships three families (bm5a73v04, bm5a73v08, bm5a79v08 — 154 files,
+# ~640 MB). This tree takes the 51 bm5a73v08.
+#
+# ★★ SETTLED IN SESSION 24 — the consumer has a name, and v08 is right for this
+# SoC. The loader is /vendor/lib64/libbitmlenginev2.so, Qualcomm's CamX "BITML
+# Engine V2", and the reason no byte scan could ever find these filenames is that
+# it never contains one: CamX::BITMLNetwork::setNetworkConfig() builds the path
+# by appending seven short fragments —
+#
+#     "/vendor/lib64/" + "bm5" + <arch> + <vtcm> + "s13" + "n" + <2-digit id> + ".bin"
+#
+# — then fopen()s it and hands the buffer to bitml_nsp_v2_domains_deserialize()
+# over FastRPC to the CDSP.
+#
+# ✔ Confirmed without disassembly, which is what makes it checkable here:
+# `strings -n 3` on that library yields each of `bm5`, `a68`, `a73`, `a75`,
+# `a79`, `v04`, `v08`, `s13`, `.bin` and `/vendor/lib64/` EXACTLY ONCE, as
+# standalone strings. Ten single-use fragments is the append construction made
+# visible.
+#
+# Selection is by soc_id (SocUtils::GetSocId(), overridable by an `OverrideSocId`
+# line in camxoverridesettings.txt, which our shipped copy does not have):
+# 655/694 -> a73 + v08. This unit reads 694 / TUNAP
+# (`cat /sys/devices/soc0/soc_id /sys/devices/soc0/machine`). `v04`/`v08` are
+# literally vtcm_mb=4 / vtcm_mb=8, matching the blobs' own metadata.
+#
+# ★ So v08 is not a coin toss and it is not per-unit: soc_id is fixed for the
+# whole TB390FU model, so unlike the media_tuna_v1 / camera-tuning cases there is
+# no other unit to insure against. The tree was already coherent with itself
+# without knowing why — it ships vendor/lib64/rfs/dsp/libbitml_nsp_73na_skel.so
+# and deliberately not the _79na_ skel, which is the DSP side only the a79 blobs
+# could use.
+#
+# ⚠️ Still do NOT also ship v04 or a79: 211 MB and 211 MB respectively, for
+# families this SoC's selection chain provably never reaches.
+#
+# (The 26 missing indices in the n00-n77 range are not gaps —
+# getNetworkIDFromName bounds at 77 contiguous IDs and not every network has a
+# compiled graph for this arch/vtcm build.) See work/OPEN-ISSUES.md #39/#52.
+vendor/lib64/bm5a73v08s13n00.bin
+vendor/lib64/bm5a73v08s13n01.bin
+vendor/lib64/bm5a73v08s13n02.bin
+vendor/lib64/bm5a73v08s13n03.bin
+vendor/lib64/bm5a73v08s13n04.bin
+vendor/lib64/bm5a73v08s13n06.bin
+vendor/lib64/bm5a73v08s13n07.bin
+vendor/lib64/bm5a73v08s13n08.bin
+vendor/lib64/bm5a73v08s13n09.bin
+vendor/lib64/bm5a73v08s13n10.bin
+vendor/lib64/bm5a73v08s13n11.bin
+vendor/lib64/bm5a73v08s13n12.bin
+vendor/lib64/bm5a73v08s13n13.bin
+vendor/lib64/bm5a73v08s13n14.bin
+vendor/lib64/bm5a73v08s13n15.bin
+vendor/lib64/bm5a73v08s13n28.bin
+vendor/lib64/bm5a73v08s13n29.bin
+vendor/lib64/bm5a73v08s13n30.bin
+vendor/lib64/bm5a73v08s13n31.bin
+vendor/lib64/bm5a73v08s13n32.bin
+vendor/lib64/bm5a73v08s13n33.bin
+vendor/lib64/bm5a73v08s13n34.bin
+vendor/lib64/bm5a73v08s13n37.bin
+vendor/lib64/bm5a73v08s13n40.bin
+vendor/lib64/bm5a73v08s13n41.bin
+vendor/lib64/bm5a73v08s13n42.bin
+vendor/lib64/bm5a73v08s13n43.bin
+vendor/lib64/bm5a73v08s13n44.bin
+vendor/lib64/bm5a73v08s13n45.bin
+vendor/lib64/bm5a73v08s13n46.bin
+vendor/lib64/bm5a73v08s13n49.bin
+vendor/lib64/bm5a73v08s13n50.bin
+vendor/lib64/bm5a73v08s13n51.bin
+vendor/lib64/bm5a73v08s13n52.bin
+vendor/lib64/bm5a73v08s13n53.bin
+vendor/lib64/bm5a73v08s13n54.bin
+vendor/lib64/bm5a73v08s13n55.bin
+vendor/lib64/bm5a73v08s13n63.bin
+vendor/lib64/bm5a73v08s13n64.bin
+vendor/lib64/bm5a73v08s13n65.bin
+vendor/lib64/bm5a73v08s13n66.bin
+vendor/lib64/bm5a73v08s13n67.bin
+vendor/lib64/bm5a73v08s13n68.bin
+vendor/lib64/bm5a73v08s13n69.bin
+vendor/lib64/bm5a73v08s13n70.bin
+vendor/lib64/bm5a73v08s13n71.bin
+vendor/lib64/bm5a73v08s13n72.bin
+vendor/lib64/bm5a73v08s13n73.bin
+vendor/lib64/bm5a73v08s13n74.bin
+vendor/lib64/bm5a73v08s13n75.bin
+vendor/lib64/bm5a73v08s13n76.bin
+vendor/lib64/libaudiochargerlistener.so
+vendor/lib64/libbatterylistener.so;DISABLE_DEPS
+vendor/lib64/vendor.lenovo.hardware.battery-V5-ndk.so
+
+# ── Session 20's removals; the evidence is in the allowlist ──────────────────
+#
+# SOTER (fingerprint-payment attestation on a device with no fingerprint
+# sensor), C2PA content credentials (the Java half is ZUI-side), three
+# ZUI-app-only JNI libraries, the Wi-Fi Alliance sigma_dut certification
+# plumbing, six binaries with no `service` stanza in ANY shipped or factory .rc,
+# two debug kernel-tuning scripts, one Hexagon skel whose own dependency is
+# absent from the factory package, and libquasar.so.
+#
+# ⚠️ TWO CORRECTIONS, session 27. This used to claim "35 entries" including
+# "five thermal profiles vendor.thermal.mode can never select here": #22 put all
+# five back and they are in this file, at the thermal-engine-malbec-* block.
+# And the reasoning was said to live "under the nine `s20-*` categories" of the
+# allowlist; there are TWO `s20-*` rules in it, both `s20-quasar`, and no
+# thermal rule at all. The count is gone rather than corrected — it is a
+# hand-maintained number describing a file that a script reads.
+# OPEN-ISSUES.md #77.
+#
+# The per-entry reasoning is in work/analysis/vendor-gap-allowlist.txt, which is
+# also what keeps 32-acceptance.py check 2 honest about them. It is written
+# there rather than here because that file is what the check reads: a
+# justification only this file carries is a justification the tooling cannot
+# see.
+#
+# ⚠️ Two of the traps that survived the sweep, recorded so nobody "finishes the
+# job" by removing them:
+#   * libsoc_helper.so (no `_jni`) is DT_NEEDED by the shipped Bluetooth HAL.
+#     Only libsoc_helper_jni.so went.
+#   * libjnihelper.so looks dead by soname and is loaded by CACertService.apk as
+#     "jnihelper" — System.loadLibrary uses the SHORT name, so a soname search
+#     cannot see it.
+
+# Audio
+vendor/bin/adsprpcd
+vendor/bin/audioadsprpcd
+# The Awinic smart-amplifier calibration tool. Not on the playback path — nothing
+# starts it, there is no .rc for it, and leaving it out cost nothing at runtime.
+# It is here because it is the ONLY working instrument for reading the amplifier
+# algorithm's state back out of the DSP, and its absence is what let a wrong
+# diagnosis survive seven rounds.
+#
+# The four sysfs nodes that look like the instrument — algo_state, dsp_re,
+# f0_show, cali_re — are compile-time CONSTANTS of this kernel module build.
+# The reason is one fact, and it is stronger and simpler than what this comment
+# used to claim: **aw882xx_dlkm.ko imports no apr_/gpr_/afe_/q6 symbol of any
+# kind.** Its only sound imports are snd_soc_register_component,
+# snd_soc_add_component_controls, snd_soc_info_volsw/enum_double and
+# misc_register. On an AudioReach/SPF platform the DSP is not reachable from
+# the kernel at all — it is reached from userspace through AGM/GSL — so the
+# whole in-kernel aw882xx_dsp_* family is vestigial code from the legacy
+# ADSP/APR variant of this driver. The message layer exists; there is no
+# transport under it. aw882xx_cali_read_re_from_nvram is a 12-byte
+# `mov w0,wzr; ret` stub, so the kernel never opens aw_cali.bin either. These
+# nodes print "read algo run state failed!" and three zeroes in every state, on
+# stock ZUI included.
+#
+# ⚠️ Two corrections to what stood here, session 35, both measured:
+#   * it said aw_read_msg_from_dsp_v_1_0_0_0 "has an empty transport hook and
+#     zero indirect calls". It is NOT empty — it does mutex_lock, a
+#     __kmalloc(size+0x28) and real work, and aw882xx_dsp_read_r0/read_f0/
+#     write_cali_re all call aw882xx_dsp_{read,write}_dsp_msg normally. The
+#     conclusion was right and the supporting detail was wrong; the missing
+#     imports above are the actual reason and they are not a matter of degree.
+#   * it cited "work/OPEN-ISSUES.md #13" for the derivation. #13 is the
+#     LineageOS touch HAL entry and always has been. That is the #31 class of
+#     defect — a citation that resolves to the wrong thing is worse than none,
+#     because it reads as verified. The derivation is in this comment now.
+#
+# ★ And the thing a future reader will actually be chasing when they get here:
+# the boot log carries `[Awinic]aw_check_dsp_ready: rx topo id is 0x0` and
+# `aw882xx_dev_init_cali_re: out range re value: 0` on all four amps, and
+# NEITHER is a fault. Both printed values are compile-time constants in the
+# codegen (`mov w2, wzr` / `mov w3, wzr`), the "failure" branch of
+# aw_check_dsp_ready falls into the same continuation label as its success
+# branch, and aw882xx_startup discards the return value and starts the monitor
+# work regardless. Calibration is applied by PAL in userspace and it works —
+# measured on this build and, line for line with the SAME per-unit values, on
+# stock ZUI:
+#   aw_ar_cali_dev_get_re_from_file: read re value is 6798/7081/6952/7094
+#   SpeakerProtection: spkrProtProcessingMode: Awinic set cali re success
+# Protection runs in two independent places, both confirmed live: the SPF graph
+# algorithm, and the amps' own ACF monitor tables (`monitor enable: 1`). There
+# is nothing to fix, and no property, DT node or file could change those two
+# messages in a prebuilt .ko that is byte-identical to stock's.
+#
+# This tool instead goes the way PAL does — aw_ar_dsp_get_miid over tinyalsa
+# mixer controls into the SPF graph — so it can actually read the DSP:
+#   aw882xx_cali aw882xx_smartpa get_spkr_st    R0/F0 per channel
+#   aw882xx_cali aw882xx_smartpa get_re_range   the accepted Re window
+#   aw882xx_cali aw882xx_smartpa cali           re-run calibration
+# It is also the only way to regenerate /mnt/vendor/persist/factory/audio/
+# aw_cali.bin if that per-unit file is ever lost, which no other shipped
+# component can do.
+vendor/bin/aw882xx_cali
+vendor/bin/hw/vendor.qti.media.c2audio@1.0-service
+vendor/bin/trusteduilistener|502bd540adc15ab77d4eacfba99736c6482cb51d|7aea8486a37548a0d0d2c7d9214be9612eaad818
+vendor/etc/a2dp_audio_policy_configuration.xml
+vendor/etc/acdbdata/ffv_models/ffv__7.1.1_0.1__eai_4.8_enpu_v5.pmd
+vendor/etc/acdbdata/ffv_models/ffv__7.1.1_0.2__eai_4.8_enpu_v5.pmd
+vendor/etc/acdbdata/ffv_models/hk01b_relu_eAI_4.6_eNPU_V5_adsp_i.pmd
+vendor/etc/acdbdata/nn_ns_models/fai__2.9.0_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_4.6_enpuv5.pmd
+vendor/etc/acdbdata/nn_ns_models/fai__2.9.2_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_4.11.0_enpuv5.pmd
+vendor/etc/acdbdata/nn_ns_models/fai__2.9.2_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_4.6_enpuv5.pmd
+vendor/etc/acdbdata/nn_ns_models/fai__4.60.0_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_4.6.0_enpuv5.pmd
+vendor/etc/acdbdata/nn_ns_models/fai__4.60.0_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__11.6.0_1.0__19.0.1_1.0__eai_4.6.0_enpuv5.pmd
+vendor/etc/acdbdata/nn_ns_models/fai__4.60.0_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_4.6.0_enpuv5.pmd
+vendor/etc/acdbdata/nn_ns_models/fai__4.60.1.3_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__11.6.0_1.0__19.0.1_1.0__eai_4.6.0_enpuv5.pmd
+vendor/etc/acdbdata/nn_ns_models/fai__4.8.14_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__11.0.0_0.0__19.0.1_0.0__eai_4.11.0_enpuv5.pmd
+vendor/etc/acdbdata/nn_ns_models/fai__4.8.4_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_4.6_enpuv5.pmd
+vendor/etc/acdbdata/nn_ns_models/fai__8.0.2_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_4.2_enpuv5.pmd
+vendor/etc/acdbdata/nn_ns_models/fai__8.0.2_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_4.6_enpuv5.pmd
+vendor/etc/acdbdata/nn_vad_models/fai__3.0.0_0.0__eai_4.6_enpuv5.pmd
+# ⚠️ FOURTEEN ENTRIES ARE DELIBERATELY ABSENT, removed session 34, reclaiming
+# 11,478,645 bytes. ★ /vendor was 100% full with 3.3 MB free, so this stopped
+# being tidiness and became the difference between having headroom and not: the
+# next blob this port needs would not have fitted.
+#
+# Every one is hardware this unit does not have, from the shared vendor image
+# Lenovo builds across several SKUs. Each was measured, not inferred:
+#
+#   acdbdata/tuna_qrd_2418{hs,yc}/*                        8,319,804 B
+#       0x2418 is the AW88470 amplifier. All four amps on i2c bus 5 report
+#       0x2308 (AW88461) -- 5-0034 YC_0x2308, 5-0035/6/7 HS_0x2308 -- and the
+#       live selector reads vendor.audio.device.switch = YC_0x2308_AW88461, so
+#       libagm opens tuna_qrd_2308yc. The 2418 pair could never be selected.
+#       ⚠️ tuna_qrd_2308hs is KEPT: the selector is per unit and reading it once
+#       does not prove the hs set is unreachable on every unit or every boot.
+#
+#   vendor/firmware/vpu30_2v_unsigned.mbn                  2,328,584 B
+#       The UNFUSED-silicon video firmware; PIL authentication rejects it on a
+#       production part. msm_video.ko builds its request from the constant
+#       "vpu30_2v" + "%s.mbn", i.e. it asks for vpu30_2v.mbn, which also ships
+#       and is the one that loads. The string "vpu30_2v_unsigned" appears in no
+#       kernel module, no blob and no /vendor/etc file on either image.
+#
+#   vendor/etc/display/qdcm_calib_data_csot_af_nt36536_144hz_vid.json  498,677 B
+#       A third panel name. This unit is ro.boot.lcd_info =
+#       csot_nt36536_144hz_vid; the two documented sources are BOE nt36536e and
+#       CSOT nt36536. "csot_af_" is neither.
+#
+#   vendor/lib64/hw/vendor.qti.hardware.bluetooth_audio@2.{0,1}-impl.so  253,504 B
+#       HIDL passthrough implementations. There is no hwservicemanager in this
+#       ROM by design, so nothing can register or dlopen them.
+#       ⚠️ NOT the same as vendor.qti.hardware.bluetooth_audio@2.{0,1}, the
+#       generated INTERFACE libraries, which stay: libbluetooth_audio_session_qti*.so
+#       link them for their type definitions.
+#
+#   vendor/bin/fan_service + vendor/etc/init/init_fan_service.rc  52,136 B
+#       There is no fan. max31760_fan has refcount 0, none of the 119 thermal
+#       entries is a fan-* type, and both init stanzas are `disabled` with
+#       nothing issuing ctl.start.
+#
+#   vendor/etc/sensors/config/bonito_{icm4x6xx_0,icm4x6xx_0_factory,stk6b9x_0}.json  19,597 B
+#       Second-source parts. dumpsys sensorservice reports an STMicro lsm6dsv
+#       and a goodix gs6155; ICM4x6xx and STK6B9x are neither. These slipped
+#       past the bonito_qrd_*/bonito_mtp_* patterns the earlier sweep used.
+#
+#   vendor/etc/media_sun/video_system_specs.json           6,343 B
+#       init.qti.media.sh:59-71 puts soc_id 694 in the _tuna_v0 arm; the _sun
+#       arm is unreachable on this silicon.
+#
+# ⚠️ Two things that LOOK like the same class and must NOT be removed, checked
+# against the live camera provider's /proc/<pid>/maps rather than by name:
+# com.qti.feature2.generic.so is mapped ALONGSIDE generic.sm8750.so, and 7 of
+# the 12 depth/iToF libraries are mapped. CamX builds its node list from the
+# component directory wholesale.
+#
+# A further ~43 MB is plausible (the duplicate second-source camera modules, the
+# com.qti.feature2.* fallbacks superseded by .sm8750 twins) and is NOT taken
+# here: each needs one reading of that maps file after exercising night mode,
+# high zoom and video, and a blob removed on a guess is a camera that fails to
+# open.
+vendor/etc/acdbdata/tuna_qrd_2308hs/QRD_tuna1_acdb_cal.acdb
+vendor/etc/acdbdata/tuna_qrd_2308hs/QRD_tuna1_workspaceFileXml.qwsp
+vendor/etc/acdbdata/tuna_qrd_2308yc/QRD_tuna2_acdb_cal.acdb
+vendor/etc/acdbdata/tuna_qrd_2308yc/QRD_tuna2_workspaceFileXml.qwsp
+vendor/etc/aidl/le_audio/aidl_audio_set_configurations.json
+vendor/etc/aidl/le_audio/aidl_audio_set_scenarios.json
+vendor/etc/audio/audio_module_config_primary.xml
+vendor/etc/audio/sku_tuna/audio_effects.xml
+vendor/etc/audio/sku_tuna/audio_effects_config.xml|daca9f2e744554e4a66564ddfb4f4e33a4732746|45fa6eb2551cc8708b23c2ada6524f6715f28dcc
+vendor/etc/audio/sku_tuna/audio_effects_config_stub.xml
+vendor/etc/audio/sku_tuna/audio_policy_configuration.xml
+vendor/etc/audio/sku_tuna/mixer_paths_tuna_qrd.xml
+vendor/etc/audio/sku_tuna/resourcemanager_tuna_qrd.xml
+vendor/etc/audio/sku_tuna_qssi/audio_policy_configuration.xml
+vendor/etc/audio/vendor_audio_interfaces.xml
+vendor/etc/audio_policy_configuration.xml
+vendor/etc/audio_policy_volumes.xml
+vendor/etc/bluetooth_qti_audio_policy_configuration.xml
+vendor/etc/bluetooth_qti_hearing_aid_audio_policy_configuration.xml
+vendor/etc/media_codecs_c2_audio.xml
+vendor/etc/media_codecs_dolby_audio.xml
+
+# Dolby Media Service loads the profile and endpoint database from this file.
+# Without it, DAP still registers but profile writes silently do nothing.
+vendor/etc/dolby/dax-default.xml|a2bb9f048b26d5434298b8e5bfc03bc5352d7fda
+vendor/etc/media_codecs_google_audio.xml
+vendor/etc/media_codecs_google_c2_audio.xml
+vendor/etc/media_codecs_vendor_audio.xml
+vendor/etc/r_submix_audio_policy_configuration.xml
+vendor/etc/sar/sar-vendor-cmd.xml
+vendor/etc/sensors/config/bonito_aw963xx_0_sar_register_a.json
+vendor/etc/stub_audio_policy_configuration.xml
+vendor/etc/usb_audio_policy_configuration.xml
+vendor/lib/rfsa/adsp/libQnnHtpV73Skel.so
+vendor/lib/rfsa/adsp/libadsp_jpege_skel.so
+vendor/lib/rfsa/adsp/libhalide_hexagon_remote_skel.so
+vendor/lib/rfsa/adsp/libhme_dsp_skel.so
+vendor/lib/rfsa/adsp/libmctfengine_skel.so
+vendor/lib/rfsa/adsp/libmlawbpostproc_dsp_skel.so
+vendor/lib64/btaudio_offload_if.so;DISABLE_DEPS
+vendor/lib64/hw/android.hardware.bluetooth.audio-impl-qti.so;DISABLE_DEPS
+vendor/lib64/hw/android.hardware.bluetooth.audio_sw.so;DISABLE_DEPS
+vendor/lib64/hw/audio.bluetooth_qti.default.so;DISABLE_DEPS
+vendor/lib64/hw/audio/libQnnHtp.so;MODULE_SUFFIX=_audio
+vendor/lib64/hw/libaudiocorehal.default.so;DISABLE_DEPS
+vendor/lib64/hw/libaudiocorehal.qti.so;DISABLE_DEPS
+vendor/lib64/libadsp_default_listener.so
+vendor/lib64/libadsprpc.so
+vendor/lib64/libagm.so
+vendor/lib64/libagm_compress_plugin.so
+vendor/lib64/libagm_mixer_plugin.so
+vendor/lib64/libagm_pcm_plugin.so
+vendor/lib64/libagmclient.so
+vendor/lib64/libagmipcservice.so
+vendor/lib64/libar-acdb.so
+vendor/lib64/libar-gpr.so
+vendor/lib64/libar-gsl.so
+vendor/lib64/libar-pal.so
+vendor/lib64/libaudio_log_utils.so
+vendor/lib64/libaudioplatformconverter.qti.so;DISABLE_DEPS
+vendor/lib64/libaudioserviceexampleimpl.so;DISABLE_DEPS|cee1a3eaa4458ebcdbe8d8d4ba6ab4fb818ebfd3|eda5601b513d432389aad6f86287fb749aa1ad6b
+vendor/lib64/libbluetooth_audio_session_aidl_qti.so;DISABLE_DEPS
+vendor/lib64/libbluetooth_audio_session_qti.so
+vendor/lib64/libbluetooth_audio_session_qti_2_1.so
+vendor/lib64/libcdsp_default_listener.so
+vendor/lib64/libcodec2_soft_ac4dec.so
+vendor/lib64/libcodec2_soft_ddpdec.so
+vendor/lib64/libcodec2_store_dolby.so
+vendor/lib64/libfmpal.so
+vendor/lib64/libhfp_pal.so
+vendor/lib64/liblistensoundmodel2vendor.so|6018f0d2e9bb8cd92488eb094095dd8ae99c8c91|c443ff626b8dfe0466f6ede11173402906744cb9
+vendor/lib64/liblistensoundmodelaidl.so
+vendor/lib64/liblx-ar_util.so
+vendor/lib64/libmcs.so;DISABLE_DEPS
+vendor/lib64/libnbaio_mono.so
+vendor/lib64/libpalclient.so
+vendor/lib64/libpaleventnotifier.so;DISABLE_DEPS
+vendor/lib64/libpalipcservice.so
+vendor/lib64/libqc2audio_base.so
+vendor/lib64/libqc2audio_basecodec.so
+vendor/lib64/libqc2audio_core.so
+vendor/lib64/libqc2audio_hooks.so
+vendor/lib64/libqc2audio_hwaudiocodec.so;DISABLE_DEPS
+vendor/lib64/libqc2audio_platform.so
+vendor/lib64/libqc2audio_swaudiocodec.so
+vendor/lib64/libqc2audio_utils.so
+vendor/lib64/libqcodec2_base.so
+vendor/lib64/libqcodec2_basecodec.so
+vendor/lib64/libqcodec2_core.so|0384241a7e904a1beb2fa7d40a16e5bbf6787141|1fc2322aa31e096051ac079e355c950dd14f50a2
+vendor/lib64/libqcodec2_cvpfilter.so
+vendor/lib64/libqcodec2_dolbydecoderfilter.so
+vendor/lib64/libqcodec2_filterbase.so
+vendor/lib64/libqcodec2_hooks.so
+vendor/lib64/libqcodec2_imgtxrfilter.so
+vendor/lib64/libqcodec2_mockfilter.so
+vendor/lib64/libqcodec2_platform.so
+vendor/lib64/libqcodec2_streaminteg_filter.so
+vendor/lib64/libqcodec2_utils.so|6bae3c08d7b64f5e9089995080e59c7659c89bed|c1681ad8ea441b0144cb02a1b27debff111c9f20
+vendor/lib64/libqcodec2_v4l2codec.so
+vendor/lib64/libsfeShiftExtrapolation.so
+vendor/lib64/libssc_default_listener.so
+vendor/lib64/rfs/dsp/libevadsp.so
+vendor/lib64/rfs/dsp/libfastcvadsp.so
+vendor/lib64/soundfx/libbundleaidl.so;DISABLE_DEPS
+vendor/lib64/soundfx/libdownmixaidl.so;DISABLE_DEPS
+vendor/lib64/soundfx/libdynamicsprocessingaidl.so;DISABLE_DEPS
+vendor/lib64/soundfx/libloudnessenhanceraidl.so;DISABLE_DEPS
+vendor/lib64/soundfx/libqcompostprocbundle.so;DISABLE_DEPS
+vendor/lib64/soundfx/libqcomvisualizer.so;DISABLE_DEPS
+vendor/lib64/soundfx/libqcomvoiceprocessing.so;DISABLE_DEPS
+vendor/lib64/soundfx/libreverbaidl.so;DISABLE_DEPS
+vendor/lib64/soundfx/libswdapaidl.so;DISABLE_DEPS
+vendor/lib64/soundfx/libvisualizeraidl.so;DISABLE_DEPS
+vendor/lib64/soundfx/libvolumelistener.so;DISABLE_DEPS
+vendor/lib64/vendor.qti.hardware.ListenSoundModelAidl-V1-ndk.so
+vendor/lib64/vendor.qti.hardware.bluetooth_sar-V1-ndk.so
+
+# Bluetooth
+vendor/bin/hw/android.hardware.bluetooth@aidl-service-qti
+vendor/etc/aidl/le_audio/aidl_audio_set_configurations.bfbs
+vendor/lib64/android.hardware.bluetooth.audio-impl.so;DISABLE_DEPS
+vendor/lib64/hw/android.hardware.bluetooth.lmp_event-impl-qti.so
+vendor/lib64/hw/android.hardware.bluetooth.ranging@aidl-impl-qti.so
+vendor/lib64/hw/android.hardware.bluetooth@1.0-impl-qti.so;DISABLE_DEPS
+vendor/lib64/hw/android.hardware.bluetooth@aidl-impl-qti.so
+vendor/lib64/hw/vendor.qti.hardware.bluetooth.finder-impl-qti.so
+vendor/lib64/hw/vendor.qti.hardware.bluetooth.xpanprovider-impl-qti.so
+vendor/lib64/hw/vendor.qti.hardware.bluetooth_sar@aidl-impl.so
+vendor/lib64/lib_bt_aptx.so
+vendor/lib64/lib_bt_ble.so
+vendor/lib64/lib_bt_bundle.so
+vendor/lib64/libbluetooth_audio_session_aidl.so;DISABLE_DEPS
+vendor/lib64/libxpan_wifi_hal.so
+vendor/lib64/vendor.qti.hardware.bluetooth.xpanprovider-V1-ndk.so
+
+# Camera
+vendor/bin/hw/vendor.qti.camera.provider-service_64
+vendor/etc/camera/camxoverridesettings.txt|8060fef06acf8641a2ab58aa456271f6a292b721|4155dcfd83c5d2bd2532f90ce3fca02b4ac4f76b
+vendor/etc/camera/thirdappsize.json
+vendor/etc/display/camera_alignments.json
+vendor/etc/eva/facedetection/bias.dat
+vendor/etc/eva/facedetection/weight.dat
+vendor/etc/eva/facelandmark/bias_1_1.dat
+vendor/etc/eva/facelandmark/bias_1_2.dat
+vendor/etc/eva/facelandmark/bias_2.dat
+vendor/etc/eva/facelandmark/bias_3_1.dat
+vendor/etc/eva/facelandmark/bias_3_2.dat
+vendor/etc/eva/facelandmark/weight_1_1.dat
+vendor/etc/eva/facelandmark/weight_1_2.dat
+vendor/etc/eva/facelandmark/weight_2.dat
+vendor/etc/eva/facelandmark/weight_3_1.dat
+vendor/etc/eva/facelandmark/weight_3_2.dat
+vendor/etc/eva/itof/tuning_params_sensor_type_1.json
+vendor/etc/sensors/config/qsh_camera_common.json
+vendor/etc/sensors/config/qsh_camera_common_sm8735.json
+vendor/lib64/camera/bitmlconfig.bin
+vendor/lib64/camera/bitmlconfig_sm7550.bin
+vendor/lib64/camera/camxfl115indices.bin
+vendor/lib64/camera/camxfl300v1indices.bin
+vendor/lib64/camera/camxfl300v2indices.bin
+vendor/lib64/camera/camxflcustom300indices.bin
+vendor/lib64/camera/chifdnodeconfig.bin
+vendor/lib64/camera/com.qti.chi.featurecompatibilityspecification.sm8750.bin
+vendor/lib64/camera/com.qti.eeprom.malbec_gc08a8.so
+vendor/lib64/camera/com.qti.eeprom.malbec_ov08f10.so
+vendor/lib64/camera/com.qti.eeprom.malbec_ov13b10.so
+vendor/lib64/camera/com.qti.eeprom.malbec_txd_ov13b10_eeprom.so
+vendor/lib64/camera/com.qti.ofe.profiledb.default.bin
+vendor/lib64/camera/com.qti.sensor.malbec_gc08a8.so
+vendor/lib64/camera/com.qti.sensor.malbec_ov08f10.so
+vendor/lib64/camera/com.qti.sensor.malbec_ov13b10.so
+vendor/lib64/camera/com.qti.sensor.malbec_txd_ov13b10.so
+vendor/lib64/camera/com.qti.sensormodule.malbec_ofilm_ov08f10.bin
+vendor/lib64/camera/com.qti.sensormodule.malbec_qtech_ov13b10.bin
+vendor/lib64/camera/com.qti.sensormodule.malbec_sunwin_gc08a8.bin
+vendor/lib64/camera/com.qti.sensormodule.malbec_txd_ov13b10.bin
+vendor/lib64/camera/com.qti.sensorsocmap.socid_map.bin
+vendor/lib64/camera/com.qti.tuned.malbec_ofilm_ov08f10.bin
+vendor/lib64/camera/com.qti.tuned.malbec_qtech_ov13b10.bin
+vendor/lib64/camera/com.qti.tuned.malbec_sunwin_gc08a8.bin
+vendor/lib64/camera/com.qti.tuned.malbec_txd_ov13b10.bin
+vendor/lib64/camera/components/com.qti.eisv2.so
+vendor/lib64/camera/components/com.qti.eisv3.so
+vendor/lib64/camera/components/com.qti.hvx.addconstant.so
+vendor/lib64/camera/components/com.qti.hvx.binning.so
+vendor/lib64/camera/components/com.qti.hwcfg.bps.so
+vendor/lib64/camera/components/com.qti.hwcfg.ife.so
+vendor/lib64/camera/components/com.qti.hwcfg.ipe.so
+vendor/lib64/camera/components/com.qti.hwcfg.mctfe.so
+vendor/lib64/camera/components/com.qti.hwcfg.ofe.so
+vendor/lib64/camera/components/com.qti.node.afbfusion.so
+vendor/lib64/camera/components/com.qti.node.aon.so
+vendor/lib64/camera/components/com.qti.node.customhwnode.so
+vendor/lib64/camera/components/com.qti.node.depth.so
+vendor/lib64/camera/components/com.qti.node.depthprovider.so
+vendor/lib64/camera/components/com.qti.node.dewarp.so|49e0b29b3453fedc40bedb1084f3c0899f9321a7|e79e706aa3fd0631b1f29804551afe6aa26bbb33
+vendor/lib64/camera/components/com.qti.node.dummydepth.so
+vendor/lib64/camera/components/com.qti.node.dummyrtb.so
+vendor/lib64/camera/components/com.qti.node.dummysat.so
+vendor/lib64/camera/components/com.qti.node.eisv2.so
+vendor/lib64/camera/components/com.qti.node.eisv3.so
+vendor/lib64/camera/components/com.qti.node.evadepth.so
+vendor/lib64/camera/components/com.qti.node.evaitof.so
+vendor/lib64/camera/components/com.qti.node.evawarp.so
+vendor/lib64/camera/components/com.qti.node.evs.so
+vendor/lib64/camera/components/com.qti.node.fcv.so
+vendor/lib64/camera/components/com.qti.node.fd.so
+vendor/lib64/camera/components/com.qti.node.formatconversion.so
+vendor/lib64/camera/components/com.qti.node.frc.so
+vendor/lib64/camera/components/com.qti.node.gme.so
+vendor/lib64/camera/components/com.qti.node.gpu.so
+vendor/lib64/camera/components/com.qti.node.gyrornn.so
+vendor/lib64/camera/components/com.qti.node.hdr10pgen.so
+vendor/lib64/camera/components/com.qti.node.hdr10phist.so
+vendor/lib64/camera/components/com.qti.node.hdralign.so
+vendor/lib64/camera/components/com.qti.node.itofpreprocess.so
+vendor/lib64/camera/components/com.qti.node.mctfalign.so
+vendor/lib64/camera/components/com.qti.node.memcpy.so
+vendor/lib64/camera/components/com.qti.node.ml.so
+vendor/lib64/camera/components/com.qti.node.mlinference.so
+vendor/lib64/camera/components/com.qti.node.mmfalign.so
+vendor/lib64/camera/components/com.qti.node.muxer.so
+vendor/lib64/camera/components/com.qti.node.qsatalign.so
+vendor/lib64/camera/components/com.qti.node.rectification.so
+vendor/lib64/camera/components/com.qti.node.remosaic.so
+vendor/lib64/camera/components/com.qti.node.sat.so
+vendor/lib64/camera/components/com.qti.node.seg.so
+vendor/lib64/camera/components/com.qti.node.spdepth.so
+vendor/lib64/camera/components/com.qti.node.stich.so
+vendor/lib64/camera/components/com.qti.node.swaidenoiser.so
+vendor/lib64/camera/components/com.qti.node.swbestats.so
+vendor/lib64/camera/components/com.qti.node.swcac.so
+vendor/lib64/camera/components/com.qti.node.swec.so
+vendor/lib64/camera/components/com.qti.node.swfusion.so
+vendor/lib64/camera/components/com.qti.node.swhme.so
+vendor/lib64/camera/components/com.qti.node.swlsc.so
+vendor/lib64/camera/components/com.qti.node.swmctf.so
+vendor/lib64/camera/components/com.qti.node.swmlremosaic.so
+vendor/lib64/camera/components/com.qti.node.swpdpc.so
+vendor/lib64/camera/components/com.qti.node.swpreprocess.so
+vendor/lib64/camera/components/com.qti.node.swregistration.so
+vendor/lib64/camera/components/com.qti.node.swvrt.so
+vendor/lib64/camera/components/com.qti.stats.aec.so
+vendor/lib64/camera/components/com.qti.stats.aecwrapper.so
+vendor/lib64/camera/components/com.qti.stats.aecxcore.so
+vendor/lib64/camera/components/com.qti.stats.af.so
+vendor/lib64/camera/components/com.qti.stats.afc.so
+vendor/lib64/camera/components/com.qti.stats.afd.so
+vendor/lib64/camera/components/com.qti.stats.afwrapper.so
+vendor/lib64/camera/components/com.qti.stats.asd.so
+vendor/lib64/camera/components/com.qti.stats.awb.so
+vendor/lib64/camera/components/com.qti.stats.awbr.so
+vendor/lib64/camera/components/com.qti.stats.awbwrapper.so
+vendor/lib64/camera/components/com.qti.stats.caflogicaldriver.so
+vendor/lib64/camera/components/com.qti.stats.cnndriver.so
+vendor/lib64/camera/components/com.qti.stats.exampleaf.so
+vendor/lib64/camera/components/com.qti.stats.haf.so
+vendor/lib64/camera/components/com.qti.stats.hafoverride.so
+vendor/lib64/camera/components/com.qti.stats.localhistogram.so
+vendor/lib64/camera/components/com.qti.stats.pdlib.so
+vendor/lib64/camera/components/com.qti.stats.pdlibsony.so
+vendor/lib64/camera/components/com.qti.stats.pdlibwrapper.so
+vendor/lib64/camera/components/com.qti.stats.roimixer.so
+vendor/lib64/camera/components/com.qti.stats.roimixerlib.so
+vendor/lib64/camera/components/com.qti.stats.statsgenerator.so
+vendor/lib64/camera/components/com.qti.stats.tracker.so
+vendor/lib64/camera/components/com.qtistatic.stats.aec.so
+vendor/lib64/camera/components/com.qtistatic.stats.af.so
+vendor/lib64/camera/components/com.qtistatic.stats.awb.so
+vendor/lib64/camera/components/com.qtistatic.stats.pdlib.so
+vendor/lib64/camera/components/libcamxdummysatsnapshotfusionwrapper.so
+vendor/lib64/camera/components/libcamxdummysatsoftwarefusionwrapper.so
+vendor/lib64/camera/components/libcamxdummysatwrapper.so
+vendor/lib64/camera/components/libcamxevainterface.so
+vendor/lib64/camera/components/libdepthmapwrapper.so
+vendor/lib64/camera/components/libdepthmapwrapper_itof.so
+vendor/lib64/camera/components/libdepthmapwrapper_secure.so
+vendor/lib64/camera/fdconfigoffline.bin
+vendor/lib64/camera/fdconfigpreview.bin
+vendor/lib64/camera/fdconfigpreviewlite.bin
+vendor/lib64/camera/fdconfigsecure.bin
+vendor/lib64/camera/fdconfigvideo.bin
+vendor/lib64/camera/fdconfigvideolite.bin
+vendor/lib64/camera/qfdserviceconfig.bin
+vendor/lib64/camx.device-impl.so
+vendor/lib64/camx.provider-impl.so
+vendor/lib64/com.qti.camx.chiiqutils.so
+vendor/lib64/hw/camera.qcom.sm8750.so
+vendor/lib64/hw/camera.qcom.so
+vendor/lib64/hw/com.qti.chi.offline.so
+vendor/lib64/hw/com.qti.chi.override.so|8c1b90deff4010fa9a45b396d18f0e85a44f84d6|d79f36c35595587d09bda98f9f020e891d3a112a
+vendor/lib64/libaidenoiser.so
+vendor/lib64/libaidenoiserv2.so
+vendor/lib64/libcamxcommonutils.so
+vendor/lib64/libcamxcoreutils.so|4d29301b7a3d89626ed9ae8ef5f226a50d698a45|87d04a2724335eac9d2b89afe99ce8ef5dee4059
+vendor/lib64/libcamxcsl.so
+vendor/lib64/libcamxexternalformatutils.so
+vendor/lib64/libcamxfdengine.so
+vendor/lib64/libcamxhwlfrontend.so
+vendor/lib64/libcamxhwlipedriver.so
+vendor/lib64/libcamxhwnodecontext.so
+vendor/lib64/libcamxifestriping.so
+vendor/lib64/libcamximageformatutils.so|0857d3c9d2bb45d20d72c9d334023a23de1437ce|c00f7863f915bb42dfc6e11a0cb37688bb7341db
+vendor/lib64/libcamxncsdatafactory.so
+vendor/lib64/libcamxods.so|8dc243414b2c4fac539cb4b9974dac2b0a665257|f0745e336e07e4133bdcfd7b5a3855d9f572e5ff
+vendor/lib64/libcamxofehwl.so
+vendor/lib64/libcamxqsatalgo.so
+vendor/lib64/libcamxsettingsmanager.so
+vendor/lib64/libcamxstatscore.so
+vendor/lib64/libcamxswispiqmodule.so
+vendor/lib64/libcamxswprocessalgo.so
+vendor/lib64/libcamxtintlessalgo.so
+vendor/lib64/libcamxvppservicebase.so
+vendor/lib64/libchinodeevautils.so
+vendor/lib64/libdolbyottcameracontrol.so
+vendor/lib64/libeva.so
+vendor/lib64/libeva_util.so
+vendor/lib64/libmmcamera_bestats.so
+vendor/lib64/libmmcamera_cac.so
+vendor/lib64/libmmcamera_lscv35.so
+vendor/lib64/libmmcamera_mfnr.so
+vendor/lib64/libmmcamera_mfnr_t4.so
+vendor/lib64/libmmcamera_pdpc.so
+vendor/lib64/libois_channel_stub.so
+vendor/lib64/liboischannel.so
+vendor/lib64/libqshcamera.so
+vendor/lib64/libsynx.so
+vendor/lib64/vendor.qti.hardware.camera.aon-service-impl.so
+vendor/lib64/vendor.qti.hardware.camera.offlinecamera-service-impl.so|4c7013e5f886d330f42cba078e2622623576fa5e|1eb971f6b1b5076aff8285036bd608408a7d38d9
+
+# Display
+# ⚠️ The whole SDM cluster below is a BLOB, and reverting that to a source build
+# is what cost session 11 an entire round. Read this before "cleaning it up".
+#
+# The factory SDM is a Lenovo/Motorola private fork. It is not any public CAF
+# tag, and the fork is not published:
+#
+#   nm -D --defined-only work/unpacked/parts/vendor/lib64/libsdmcore.so | c++filt
+#     sdm::DisplayBase::SetMotoColor(unsigned, int, snapdragoncolor::MotoColorParams*)
+#     sdm::DisplayBase::SetRGBASplit(int)
+#     sdm::DPUColorManager::ColorMgrSetMotoColor(...)      libsdmclient: SDMDisplay::*
+#     sdm::HWDeviceDRM::SetMotoPAHsic(...)                 libsdmdal:    HWDeviceDRM::*
+#   grep -rn "SetMotoColor\|RGBASplit" hardware/qcom-caf/sm8750/display/   ->  0 hits
+#
+# The fork changed class layout. Measured with llvm-nm -S -D (symbol sizes) and
+# the non-virtual thunk offsets, factory vs a source build of the same library:
+#
+#   sdm::DisplayBase        161 vtable slots   vs 159   (+2: the two Moto methods)
+#   sdm::DisplayBuiltIn     208                vs 206
+#   sdm::DisplayPluggable   196                vs 194
+#   DisplayBase data        +48 bytes  (thunks 12864/12872/12880 vs 12816/12824/12832)
+#   control: libsdmclient thunk offsets are IDENTICAL in both, so the measurement
+#            detects real differences rather than build noise.
+#
+# libsdmextension.so (2.3 MB, the SDM resource manager and strategy) is closed
+# source and is built from that fork. libsdmcore dlopen()s it -- core_impl.cpp:80,
+# name from extension_interface.h:49 -- so it appears in NO DT_NEEDED and no
+# link-graph tool can see the coupling. DispLayerStack* is handed straight across
+# that boundary (resource_interface.h:75-118, strategy_interface.h:58,72,
+# partial_update_interface.h:49), all pure virtual, implemented in the blob.
+#
+# Building the open half from source against that blob produced 50 tombstones,
+# all in sdm::DispLayerStack::Clear(), in three flavours -- 26 "Pointer tag was
+# truncated" (free() on a garbage pointer), 23 "ubsan: mul-overflow", 1 "Scudo
+# misaligned pointer". Three different aborts in one function is memory
+# corruption, not arithmetic. The corrupted field is HWLayersInfo::layer_exts
+# (hw_info_types.h:1108) -- and `grep -rn layer_exts` over the entire sm8750
+# display tree returns only the declaration. The open source never writes it;
+# only the blob does (sdm::ResourceAlloc::HandleExclRect(DispLayerStack*)).
+#
+# Note what is NOT the reason: sizeof(HWLayersInfo) is 107408 and sizeof(Layer)
+# is 6336 on BOTH sides. The structs crossing the boundary did not change size.
+# This is a behavioural fork mismatch, not a struct-layout ABI break, and the
+# exact instruction where the blob corrupts the vector was never pinned down.
+#
+# Swapping in only libsdmcore.so does not work either: libsdmclient and libsdmdal
+# are forked too, and a source-built libsdmclient makes virtual calls on
+# DisplayInterface* against a vtable that has two extra slots. Symbol closure
+# resolving is NOT the same as vtable slots lining up.
+#
+# The factory ROM is the existence proof that this blob set is correct here: its
+# fingerprint is TB390FU:16/... -- Android 16 framework over a 202404-frozen
+# vendor, exactly the Treble configuration this tree ships. onyx does the same
+# (its proprietary-files.txt:2261,2274-2296,2320 take the entire cluster).
+#
+# device.mk must NOT put any of these back into PRODUCT_PACKAGES.
+vendor/bin/hw/vendor.lenovo.hardware.display-service
+vendor/bin/hw/vendor.qti.hardware.display.allocator-service
+vendor/bin/hw/vendor.qti.hardware.display.color-service
+vendor/bin/hw/vendor.qti.hardware.display.composer-service;DISABLE_DEPS|4c3e5116fce5862b578fe75a7157b617876cf891|18bfef7b11099b4c59e74dc53f9c03f00892fba6
+vendor/bin/hw/vendor.qti.hardware.display.demura-service
+vendor/bin/qdcmss
+vendor/bin/wifidisplayhalservice
+vendor/etc/display/DPU1230.xml
+vendor/etc/display/SVIConfig.xml
+vendor/etc/display/advanced_sf_offsets.xml
+vendor/etc/display/cpu_alignments.json
+vendor/etc/display/default_alignments.json
+vendor/etc/display/display_alignments.json
+vendor/etc/display/formats.json
+vendor/etc/display/graphics_alignments.json
+vendor/etc/display/moto_stc_profile.xml
+# Same reason as the touch firmware above: colour calibration for both
+# suppliers of this one panel. SDM picks the file by panel name.
+vendor/etc/display/qdcm_calib_data_boe_nt36536e_144hz_vid.json
+vendor/etc/display/qdcm_calib_data_csot_nt36536_144hz_vid.json
+vendor/etc/display/sdm_display_resolution_extn.xml
+vendor/etc/display/thermallevel_to_fps.xml
+vendor/etc/display/ubwc_alignments.json
+vendor/etc/display/video_alignments.json
+vendor/etc/snapdragon_color_libs_config.xml
+vendor/lib64/hw/android.hardware.graphics.mapper@4.0-impl-qti-display.so
+vendor/lib64/hw/mapper.qti.so
+vendor/lib64/libdemura_oem_plugin.so
+vendor/lib64/libdisplayconfig.qti.so
+vendor/lib64/libdisplaydebug.so
+vendor/lib64/libdisplayqos.so
+vendor/lib64/libdisplayskuutils.so
+vendor/lib64/libdrmutils.so
+vendor/lib64/libfilefinder.so
+vendor/lib64/libgralloc.qti.so
+vendor/lib64/libgralloccore.so
+vendor/lib64/libgrallocutils.so
+vendor/lib64/libhistogram.so
+vendor/lib64/libmapperutils.so
+vendor/lib64/libqdMetaData.so
+vendor/lib64/libqdcm-algo.so
+vendor/lib64/libqdcm-json-mode-parser.so
+vendor/lib64/libqdcm-mode-parser.so
+vendor/lib64/libqdutils.so
+vendor/lib64/libqservice.so
+vendor/lib64/libsdedrm.so
+vendor/lib64/libsdm-brightnessaware-parser.so
+vendor/lib64/libsdm-color.so
+vendor/lib64/libsdm-colormgr-algo.so
+vendor/lib64/libsdm-disp-vndapis.so
+vendor/lib64/libsdmclient.so|8d444d3a6126b82459dc706744fdf245fbc59fed|56e02d6571a0cbde3deb89ac298e3d6e7b773aa1
+vendor/lib64/libsdmcore.so
+vendor/lib64/libsdmdal.so
+vendor/lib64/libsdmextension.so
+vendor/lib64/libsdmutils.so
+vendor/lib64/libsnapdragoncolor-qdcm.so
+vendor/lib64/libwfddisplayconfig_vendor.so|04e527733f617bd16b46ae9d929e2b76d70e221a|695085ccf6e73f9019df7f6a5256cf04cfcfa4ee
+vendor/lib64/vendor.lenovo.hardware.display-V1-ndk.so
+vendor/lib64/vendor.qti.hardware.display.snapalloc-impl.so
+vendor/lib64/vendor.qti.hardware.wifidisplaysession_aidl-V1-ndk.so;MODULE_SUFFIX=_vendor
+vendor/lib64/vendor.qti.hardware.wifidisplaysessionl@1.0-halimpl.so
+vendor/persist/display/dolby_vision.cfg
+
+# ★ SIXTEEN HIDL INTERFACE LIBRARIES ARE DELIBERATELY ABSENT, 2.86 MB:
+#
+#     vendor.display.color@1.0.so … @1.7.so          vendor.display.postproc@1.0.so
+#     vendor.qti.hardware.iop@1.0.so, @2.0.so        vendor.qti.hardware.qdutils_disp@1.0.so
+#     vendor.qti.hardware.qseecom@1.0.so             vendor.qti.hardware.qteeconnector@1.0.so
+#     vendor.qti.hardware.trustedui@1.0.so           vendor.qti.power.pasrmanager@1.0.so
+#
+# Nothing on this device can reach a HIDL service: /system/bin/hwservicemanager
+# is a dangling symlink, `lshal --types=b` is empty, libhidlbase logs "hwserv
+# icemanager is not supported on the device", and ZERO fragments in the built
+# vendor manifest declare format="hidl" — the @1.0-named services that do exist
+# (qseecom, trustedui, pasrmanager, display.color) all declare format="aidl" and
+# link *-V1-ndk.so instead. Verified per library across all 2692 ELF files in the
+# built image: no DT_NEEDED edge and no file of any type contains the name,
+# including a fragment-level scan for a dlopen name assembled at runtime (the
+# libbitmlenginev2.so failure mode). vendor.display.color@1.0…1.7 is a CLOSED
+# RING — each version is needed only by higher ones and @1.7 by nothing at all.
+#
+# ⚠️ DO NOT generalise this to "@x.y libraries are dead". 209 such libraries ship
+# and 167 of them are mapped in live processes right now: HIDL-generated
+# libraries also carry TYPE definitions that non-HIDL code links against
+# (graphics.common, media.c2, sensors, keymaster). These sixteen were each
+# checked individually. work/OPEN-ISSUES.md #58.
+
+# DRM
+vendor/lib64/libdrmfs.so
+vendor/lib64/libdrmtime.so
+vendor/lib64/liboemcrypto.so|ef48b52894619325b1c3a7fb3613cb65577c2d5e|d4005e1ecc2ec2382d52f7cd440c6282e375f8b2
+
+# GPS
+
+# Graphics
+vendor/lib64/egl/eglSubDriverAndroid.so
+vendor/lib64/egl/libEGL_adreno.so;SYMLINK=vendor/lib64/libEGL_adreno.so
+vendor/lib64/egl/libGLESv1_CM_adreno.so
+vendor/lib64/egl/libGLESv2_adreno.so;SYMLINK=vendor/lib64/libGLESv2_adreno.so
+vendor/lib64/egl/libVkLayer_ADRENO_qprofiler.so
+vendor/lib64/egl/libq3dtools_adreno.so;SYMLINK=vendor/lib64/libq3dtools_adreno.so
+vendor/lib64/egl/libq3dtools_esx.so
+vendor/lib64/hw/vulkan.adreno.so
+vendor/lib64/libOpenCL.so
+vendor/lib64/libOpenCL_adreno.so
+vendor/lib64/libadreno_app_profiles.so
+vendor/lib64/libadreno_compiler_cl.so
+vendor/lib64/libadreno_utils.so
+vendor/lib64/libdolbyeglcore.so
+vendor/lib64/libgpudataproducer.so
+vendor/lib64/libhalide_hexagon_host.so
+
+# Media
+vendor/etc/media_codecs_google_c2.xml
+vendor/lib64/libOmxCore.so
+vendor/lib64/libmm-omxcore.so
+vendor/lib64/libqc2vppfilter.so
+
+# Perf
+system_ext/app/PowerOffAlarm/PowerOffAlarm.apk
+vendor/bin/hw/android.hardware.power-service
+# ★ The thermal HAL is a BLOB, and it is the one QTI HAL in this tree whose
+# source build is provably wrong for this board.
+#
+# hardware/qcom-caf/thermal is Qualcomm's reference config, keyed on soc_id. For
+# 694 (tuna) thermalConfig.cpp:2487-2500 maps TemperatureType::SKIN to thermal
+# zone `sys-therm-3`, and Lenovo's board does not populate it. Measured: all 75
+# zones enumerated, the only sys-therm-* present are -0 (live) and -2/-4 (both
+# read -40960, i.e. open circuit). Stock's own zone dump has the identical set,
+# so this is the board, not a kernel difference.
+#
+# The consequence is not a missing number, it is a missing framework subsystem:
+#
+#   E ThermalManagerService$ThermalHalWrapper: Couldn't getTemperatureThresholds
+#     due to invalid status ... IllegalStateException: ThermalHAL given sensor
+#     type not initialized.
+#       at ...TemperatureWatcher.getAndUpdateThresholds(:2019)
+#
+# TemperatureWatcher IS thermal headroom. With no SKIN sensor,
+# PowerManager.getThermalHeadroom() has nothing to compute from, skin
+# temperature never raises THERMAL_STATUS_*, and
+# HardwarePropertiesManager.getDeviceTemperatures(SKIN) returns nothing. Games
+# and the camera use all three to slow themselves down before the tablet gets
+# uncomfortable to hold. (Hardware protection is unaffected — thermal-engine and
+# the kernel cooling devices never went through this HAL.)
+#
+# The right zone is `quiet-therm`, proven rather than guessed. Stock's dumpsys
+# and its sysfs snapshot were taken at the same instant — vbat reads 4.434 /
+# 4434 and battery 29.9 / 29900 in the pair — and in that same instant:
+#
+#     stock dumpsys :  Temperature{mValue=31.328, mType=3, mName=skin}
+#     stock sysfs   :  quiet-therm = 31323     <- 5 millidegrees, one sample
+#                      sys-therm-0 = 32790
+#                      ap-therm    = 33341
+#
+# So Lenovo's blob has the mapping this board needs and the tree's source build
+# cannot get it: hardware/qcom-caf/thermal is upstream, the config is a compiled
+# table, and there is no property, file or soong_config hook to override it.
+#
+# ✔ Proven on the hardware before being written down. Bind-mounted the stock
+# blob over ours and restarted vendor.thermal-hal:
+#     Temperature{mValue=31.084, mType=3, mName=skin}   (quiet-therm = 31089)
+#     the full threshold table prints with NO exception, skin thresholds
+#     [-, 48, 49, 50, 60, 61, 90] — identical to tuna_specific's, i.e. the same
+#     config with a zone name that exists.
+#
+# Why the ABI is safe, which is the question this tree always asks of an
+# Android-15 blob (libgpu_tonemapper, libaudioeffecthal.qti, vndservicemanager):
+# readelf -d gives a NEEDED list byte-identical to our source build, and the C++
+# undefined symbols are libc++ (stable ABI) plus four android::base::LogMessage
+# entry points plus BnThermal from the FROZEN android.hardware.thermal-V2-ndk —
+# the same version our source build links. Not one libutils C++ symbol, so there
+# is no AOSP object whose size could have grown underneath it. vndservicemanager
+# was the opposite case: it implements a libbinder C++ Bn* whose vtable AOSP
+# reorders at will.
+#
+# ⚠️ The .rc and the VINTF fragment MUST come with it. They reach the image today
+# as the source module's init_rc:/vintf_fragments:, and `prefer: true` disables
+# that module completely. A binary with no .rc never starts; a service with no
+# fragment is never declared. Both halves of OPEN-ISSUES.md #34, in one change.
+#
+# ⚠️ Acceptance test after the next flash, because a 90-second bind-mount does
+# not exercise the callback path: `dumpsys thermalservice` must list
+# `mType=3, mName=skin`, and a sustained load must move `Thermal Status` off 0
+# without a HAL death.
+vendor/bin/hw/android.hardware.thermal-service.qti
+vendor/bin/hw/vendor.lenovo.hardware.hyperschedule-service
+vendor/bin/hw/vendor.lenovo.hardware.performance-service
+vendor/bin/hw/vendor.qti.hardware.perf2-hal-service
+vendor/bin/power_off_alarm
+vendor/bin/thermal-engine-v2
+vendor/bin/tn_vendor_performance.sh
+# ★ BOTH vidc revisions of the media config, and the _v1 half is insurance for a
+# tablet that is not this one.
+#
+# /vendor/bin/init.qti.media.sh:60-71 picks the suffix at RUNTIME off a silicon
+# register, not off the model:
+#
+#     sku_ver=`cat /sys/devices/platform/soc/aa00000.qcom,vidc/sku_version`
+#     if [ $sku_ver -eq 1 ]; then setprop vendor.media.target_variant "_tuna_v1"; fi
+#
+# This unit reads 0, and `getprop vendor.media.target_variant` confirms `_tuna_v0`
+# — so shipping only _v0 works here and would keep working here forever. On a
+# TB390FU whose vidc reports 1 it selects `_tuna_v1`, finds nothing, and the media
+# framework comes up with no codec list, no performance table and no profiles.
+# The device tree cannot know which revision someone else's tablet has.
+#
+# 95 KB for four files against a whole-subsystem failure that would only ever
+# appear on hardware the maintainer does not own. Found by the blob-gap sweep
+# (OPEN-ISSUES.md #39); it is the clearest case in that list of a gap that is
+# invisible on the bench and fatal in the field.
+vendor/etc/media_codecs_performance_tuna_v0.xml
+vendor/etc/media_codecs_performance_tuna_v1.xml
+vendor/etc/perf/avcsysnodesconfigs.xml
+vendor/etc/perf/commonresourceconfigs.xml
+vendor/etc/perf/commonsysnodesconfigs.xml
+vendor/etc/perf/factorsconfig.xml
+vendor/etc/perf/perfboostsconfig.xml
+vendor/etc/perf/powerhint.xml
+vendor/etc/perf/qapeboostsconfig.xml
+vendor/etc/perf/qapeconfigstore.xml
+vendor/etc/perf/qapegameconfig.txt
+vendor/etc/perf/targetavcsysnodesconfigs.xml
+vendor/etc/perf/targetconfig.xml
+vendor/etc/perf/targetresourceconfigs.xml
+vendor/etc/perf/targetsysnodesconfigs.xml
+vendor/etc/powerhint.xml
+vendor/etc/sensors/config/bonito_power_0.json
+vendor/etc/thermal-engine-malbec-audio.conf
+vendor/etc/thermal-engine-malbec-camera.conf
+vendor/etc/thermal-engine-malbec-floating.conf
+vendor/etc/thermal-engine-malbec-off.conf
+vendor/etc/thermal-engine-malbec-skynet.conf
+vendor/etc/thermal-engine-malbec-normal.conf
+vendor/etc/thermal-engine.conf
+vendor/lib64/liblmthermallistner.so
+vendor/lib64/libmemperfd.so
+vendor/lib64/libnspschedulerservice.so
+vendor/lib64/libperfconfig.so
+vendor/lib64/libperfdb.so
+vendor/lib64/libperfioctl.so
+vendor/lib64/libq-perflog.so
+vendor/lib64/libqti-perfd-client.so
+vendor/lib64/libqti-perfd.so|43fb254c5113798f8382a5565c99b5cf6755f3db|b20987c4a2ae98b7c143384ce0e8d3f3594a0b22
+vendor/lib64/libqti-perfextn-intf.so
+vendor/lib64/libthermalclient.so
+vendor/lib64/vendor.lenovo.hardware.hyperschedule-V2-ndk.so
+vendor/lib64/vendor.lenovo.hardware.performance-V1-ndk.so
+vendor/lib64/vendor.qti.hardware.perf2-V1-ndk.so
+
+# Sensors
+vendor/bin/hw/vendor.qti.hardware.sensorscalibrate-service
+vendor/bin/init.qcom.sensors.sh
+vendor/bin/qsap_sensors
+vendor/bin/sensors.qti
+vendor/etc/sensors/config/bonito_aw963xx_0.json
+vendor/etc/sensors/config/bonito_bu52053nvx_0.json
+vendor/etc/sensors/config/bonito_ccd_base.json
+vendor/etc/sensors/config/bonito_default_sensors.json
+vendor/etc/sensors/config/bonito_dynamic_sensors.json
+vendor/etc/sensors/config/bonito_dynamic_sensors_template.json
+vendor/etc/sensors/config/bonito_gs6155.json
+vendor/etc/sensors/config/bonito_irq.json
+vendor/etc/sensors/config/bonito_lsm6dsv_0.json
+vendor/etc/sensors/config/bonito_lsm6dsv_0_factory.json
+vendor/etc/sensors/config/bonito_qrd_default_sensors.json
+vendor/etc/sensors/config/bonito_qsh_ble_0.json
+vendor/etc/sensors/config/json.lst
+vendor/etc/sensors/config/qsh_ble.json
+vendor/etc/sensors/config/sns_amd.json
+vendor/etc/sensors/config/sns_amd_sw_enabled.json
+vendor/etc/sensors/config/sns_aont.json
+vendor/etc/sensors/config/sns_basic_gestures.json
+vendor/etc/sensors/config/sns_bring_to_ear.json
+vendor/etc/sensors/config/sns_ccd_v1_0_amd.json
+vendor/etc/sensors/config/sns_ccd_v1_0_ttw.json
+vendor/etc/sensors/config/sns_ccd_v2_0_walk.json
+vendor/etc/sensors/config/sns_ccd_v3_0_walk.json
+vendor/etc/sensors/config/sns_ccd_v3_1_walk.json
+vendor/etc/sensors/config/sns_ccd_v4_0_sensors.json
+vendor/etc/sensors/config/sns_ccd_v4_0_te_cd_regs.json
+vendor/etc/sensors/config/sns_ccd_v5_0.json
+vendor/etc/sensors/config/sns_ccd_v5_0_te_cd_regs.json
+vendor/etc/sensors/config/sns_ccd_v5_1_te_cd_regs.json
+vendor/etc/sensors/config/sns_ccd_v6_0.json
+vendor/etc/sensors/config/sns_ccd_v6_0_sensors.json
+vendor/etc/sensors/config/sns_ccd_v6_0_te_cd_regs.json
+vendor/etc/sensors/config/sns_cm.json
+vendor/etc/sensors/config/sns_dae.json
+vendor/etc/sensors/config/sns_device_orient.json
+vendor/etc/sensors/config/sns_diag_filter.json
+vendor/etc/sensors/config/sns_direct_channel.json
+vendor/etc/sensors/config/sns_distance_bound.json
+vendor/etc/sensors/config/sns_dpc.json
+vendor/etc/sensors/config/sns_facing.json
+vendor/etc/sensors/config/sns_flight_md.json
+vendor/etc/sensors/config/sns_fmv.json
+vendor/etc/sensors/config/sns_fmv_legacy.json
+vendor/etc/sensors/config/sns_gyro_cal.json
+vendor/etc/sensors/config/sns_heart_rate.json
+vendor/etc/sensors/config/sns_mag_cal.json
+vendor/etc/sensors/config/sns_mag_cal_legacy.json
+vendor/etc/sensors/config/sns_multishake.json
+vendor/etc/sensors/config/sns_offbody_detect_phone.json
+vendor/etc/sensors/config/sns_pedometer.json
+vendor/etc/sensors/config/sns_psd_disable.json
+vendor/etc/sensors/config/sns_psd_enable.json
+vendor/etc/sensors/config/sns_rmd.json
+vendor/etc/sensors/config/sns_rotv.json
+vendor/etc/sensors/config/sns_smd.json
+vendor/etc/sensors/config/sns_tilt.json
+vendor/etc/sensors/config/sns_tilt_sw_enabled.json
+vendor/etc/sensors/config/sns_tilt_to_wake.json
+vendor/etc/sensors/config/sns_transport_ppe.json
+vendor/etc/sensors/config/sns_wrist_pedo.json
+vendor/etc/sensors/hals.conf
+vendor/etc/sensors/sns_odp_config
+vendor/etc/sensors/sns_reg_config
+vendor/lib64/libSensorsInterface.so
+vendor/lib64/libsensor_calibration.so
+vendor/lib64/libsensorcal.so
+vendor/lib64/libsensorslog.so
+vendor/lib64/sensors.qsh.so
+vendor/lib64/vendor.qti.hardware.sensorscalibrate-V1-ndk.so
+
+# Telephony
+#
+# Three survivors of the session-14 sweep, and none of them is telephony:
+#   media_codecs_google_telephony.xml is <Include>d by media_codecs.xml and
+#     media_codecs_tuna_v0.xml (see the header note).
+#   libqcrilNrLogger.so / libqcrilNrQtiMutex.so are named "qcril" but are
+#     generic logging and mutex helpers: their DT_NEEDED consumers are
+#     vendor/lib64/qtiwakelock.so and vendor/lib64/qtiPeripheralMgr.so, which
+#     have nothing to do with the modem. Session 13 already retracted these two
+#     once for the same reason; do not "finish the job" on them.
+vendor/etc/media_codecs_google_telephony.xml
+
+# TEE / Keystore
+vendor/bin/hw/android.hardware.gatekeeper-service-qti
+vendor/bin/hw/android.hardware.security.keymint-service-qti
+vendor/bin/hw/vendor.microtrust.hardware.afw-service
+vendor/bin/hw/vendor.qti.hardware.qseecom@1.0-service
+vendor/bin/hw/vendor.qti.hardware.trustedui-aidl-service-qti
+vendor/bin/qseecomd
+vendor/lib64/hw/libqtigatekeeper.so
+vendor/lib64/hw/vendor.qti.hardware.qseecom@1.0-impl.so
+vendor/lib64/libQSEEComAPI.so
+vendor/lib64/libTrustedInputAIDL.so
+vendor/lib64/libTrustedInputUtils.so
+vendor/lib64/libTrustedUIAIDL.so|cf046ac7976d0c4192f7616c43bbe55ece4140cc|64b45973aff4da6f85001756e57935cb1b41eb75
+vendor/lib64/libafw.so
+vendor/lib64/libkeymasterdeviceutils.so
+vendor/lib64/libkeymasterprovision.so
+vendor/lib64/libkeymasterutils.so
+vendor/lib64/libqtikeymaster4.so
+vendor/lib64/libqtikeymint.so
+vendor/lib64/libtrustedapploader.so
+vendor/lib64/vendor.microtrust.hardware.afw-V1-ndk.so
+vendor/lib64/vendor.qti.hardware.qseecom-V1-ndk.so
+vendor/lib64/vendor.qti.hardware.trustedui-V1-ndk.so
+
+# USB
+vendor/bin/hw/vendor.lenovo.hardware.usb-service
+vendor/bin/init.qcom.usb.sh
+vendor/etc/usb_compositions.conf
+vendor/lib64/vendor.lenovo.hardware.usb-V2-ndk.so
+
+# WLAN
+vendor/bin/wifilearner
+vendor/bin/wifisar.sh
+vendor/etc/hostapd/hostapd.accept
+vendor/etc/hostapd/hostapd.deny
+vendor/etc/hostapd/hostapd_default.conf
+vendor/etc/wifi/p2p_supplicant_overlay.conf
+vendor/etc/wifi/vendor_cmd.xml
+vendor/etc/wifi/wcn7750/WCNSS_qcom_cfg.ini
+vendor/lib64/vendor.qti.hardware.wifi.wifilearner-V1-ndk.so
+
+# System-side QTI
+#
+# system_ext/lib64/libdiag_system.so is deliberately NOT extracted. It needs
+# vendor.qti.diaghal-V1-ndk.so, which exists only in /vendor/lib64 and is out of
+# reach of the system_ext linker namespace (Android 16 has no VNDK, so the system
+# section sees only /system/lib64 and /system_ext/lib64).
+# On stock its consumers are diag_mdlog_system, dpmd, mmi and lib-imsvt.so — the
+# diagnostic and IMS components this tree deliberately does not extract. A
+# binary-safe scan of this whole image finds zero references. Installing it would
+# ship a library guaranteed to fail to resolve.
+# ⚠️ Since session 37 the argument is stronger still: vendor.qti.diaghal-V1-ndk.so
+# is no longer extracted either, along with diag-router, its .rc and its VINTF
+# fragment (the derivation is above, next to vendor.qti.diag.rc's old line). So
+# the NEEDED it names is now absent from every partition, not merely from the
+# wrong one.
+# The old QTI system_ext Miracast client is deliberately not extracted. Its
+# pre-Android-16 SurfaceComposerClient::Transaction stack object is 0x160 bytes;
+# the current constructor writes through 0x1d8, corrupting its canary and saved
+# registers before __stack_chk_fail. With WfdCommon absent, the framework uses
+# its current-built RemoteDisplay fallback. The separate vendor AIDL WFD
+# services and their source-session libraries remain extracted below.
+# ★ The boot animation is NOT extracted. It was, up to session 20, and the
+# reason it is not any more is a real difference between the two ROMs rather
+# than a change of taste.
+#
+# Under PixelOS there was no choice. That project ships three fixed PORTRAIT
+# assets (720/1080/1440) and picks one by TARGET_SCREEN_WIDTH, and BootAnimation
+# does NOT scale — playAnimation computes
+#
+#     animationY = (display.height - animation.height) / 2
+#
+# and draws at native pixel size (BootAnimation.cpp:1649-1665; ratioW/ratioH are
+# display.width/display.initWidth, i.e. 1.0 here). Against this device's 3504x2190
+# landscape boot surface the 1080 asset gives animationY = (2190 - 2424) / 2 =
+# -117 and clips 13 px off the bottom; the 1440 asset clips 4. Nothing selectable
+# fit, so stock's `3504 2190 12` animation was the only one that did.
+#
+# LineageOS GENERATES the animation at this device's own size instead of picking
+# a prebuilt: vendor/lineage/bootanimation/gen-bootanimation.sh:35-52 takes
+# IMAGEWIDTH = min(TARGET_SCREEN_HEIGHT, TARGET_SCREEN_WIDTH) = 2190 and emits
+# 2190x730 frames with a matching desc.txt. On the landscape boot surface that
+# leaves 657 px of margin either side and 730 above and below. The constraint
+# that forced the extraction simply does not exist here.
+#
+# The device owner asked for the LineageOS animation (session 21).
+#
+# Two consequences worth knowing:
+#   · one of the 23 duplicate install targets disappears —
+#     product/media/bootanimation.zip no longer has a blob PRODUCT_COPY_FILES
+#     competing with vendor/lineage's module. Re-record with
+#     `python3 work/scripts/30-dup-installs.py --write`.
+#   · TARGET_BOOTANIMATION_HALF_RES is deliberately left at its `false` default
+#     (vendor/lineage/config/BoardConfigSoong.mk:26). Half res does not shrink
+#     the animation — desc.txt still says 2190x730 — it renders 1095x365 PNGs and
+#     lets BootAnimation upscale them 2x, which on a 3.5K panel is visible.
+system_ext/app/FrameworksUtilsSysService/FrameworksUtilsSysService.apk
+system_ext/etc/permissions/qti_permissions.xml
+system_ext/etc/sysconfig/qti_whitelist_system_ext.xml
+system_ext/etc/vintf/manifest/vendor.qti.qesdsys.service.xml
+system_ext/framework/vendor.qti.hardware.alarm-V1.0-java.jar
+system_ext/lib64/libqesdk_ndk_platform.qti.so
+
+# Misc
+vendor/bin/cdsprpcd
+vendor/bin/cnss-daemon
+vendor/bin/cnss_diag
+vendor/bin/dspservice
+vendor/bin/feature_enabler_client
+vendor/bin/hexlpservice
+vendor/bin/hlosminkdaemon
+vendor/bin/hw/android.hardware.identity-service-qti
+vendor/bin/hw/dvs-aidl-service
+vendor/bin/hw/qconfigservice
+vendor/bin/hw/vendor.dolby.dms.service
+vendor/bin/hw/vendor.dolby.media.c2-default-service-dax
+vendor/bin/hw/vendor.lenovo.hardware.keyboard-service
+vendor/bin/hw/vendor.lenovo.hardware.misc-service
+vendor/bin/hw/vendor.lenovo.hardware.touchscreen-service
+vendor/bin/hw/vendor.qti.MemHal-service
+vendor/bin/hw/vendor.qti.hardware.alarm-service
+vendor/bin/hw/vendor.qti.hardware.capabilityconfigstore-service
+vendor/bin/hw/vendor.qti.hardware.lights.service
+vendor/bin/hw/vendor.qti.hardware.memtrack-service
+vendor/bin/hw/vendor.qti.hardware.minkipcbinder@1.0-service
+vendor/bin/hw/vendor.qti.hardware.secureprocessor
+vendor/bin/hw/vendor.qti.hardware.servicetrackeraidl-service
+vendor/bin/hw/vendor.qti.media.c2@1.0-service
+vendor/bin/hw/vendor.qti.memory.pasrmanager-service
+vendor/bin/hw/vendor.qti.psiclient@1.0-service
+vendor/bin/init.class_main.sh
+vendor/bin/init.crda.sh
+vendor/bin/init.kernel.init_boot-memory.sh
+vendor/bin/init.kernel.post_boot-memory.sh
+vendor/bin/init.kernel.post_boot-tuna.sh
+vendor/bin/init.kernel.post_boot-tuna_1_3_1_1.sh
+vendor/bin/init.kernel.post_boot-tuna_1_3_2_1.sh
+vendor/bin/init.kernel.post_boot-tuna_2_2_2_1.sh
+vendor/bin/init.kernel.post_boot-tuna_2_3_1_1.sh
+vendor/bin/init.kernel.post_boot-tuna_2_3_2_0.sh
+vendor/bin/init.kernel.post_boot-tuna_default_2_3_2_1.sh|c3fede5da8fd76ab06c2861c60ee2653c8543bd2|b0e15572f79d24913a31e72273990aa3338a6152
+vendor/bin/init.kernel.post_boot.sh
+vendor/bin/init.qcom.cabl.high.sh
+vendor/bin/init.qcom.cabl.low.sh
+vendor/bin/init.qcom.cabl.medium.sh
+vendor/bin/init.qcom.cabl.off.sh
+vendor/bin/init.qcom.cabl.sh
+vendor/bin/init.qcom.class_core.sh
+vendor/bin/init.qcom.early_boot.sh
+vendor/bin/init.qcom.post_boot.sh
+vendor/bin/init.qcom.sdio.sh
+vendor/bin/init.qcom.sh
+vendor/bin/init.qcom.svi.off.sh
+vendor/bin/init.qcom.svi.sh
+vendor/bin/init.qti.kernel.sh
+vendor/bin/init.qti.media.sh
+vendor/bin/init.qti.qcv.sh
+vendor/bin/init.qti.write.sh
+vendor/bin/irsc_util
+vendor/bin/pd-mapper
+vendor/bin/pm-proxy
+vendor/bin/pm-service
+vendor/bin/ppd
+vendor/bin/prop_init
+vendor/bin/qesdk-manager
+vendor/bin/qesdk-secmanager
+vendor/bin/qlm-service
+vendor/bin/qrtr-ns
+vendor/bin/qsap_dcfd
+vendor/bin/qsap_qapeservice
+vendor/bin/qt-service
+vendor/bin/qwes_cli
+vendor/bin/qwesd
+vendor/bin/rmt_storage
+vendor/bin/sec_nvm
+vendor/bin/shsusrd
+vendor/bin/snapdragon_services
+vendor/bin/spdaemon
+vendor/bin/sscrpcd
+vendor/bin/ssgqmigd
+vendor/bin/ssgtzd
+vendor/bin/ssr_setup
+vendor/bin/system_dlkm_modprobe.sh
+vendor/bin/tftp_server
+vendor/bin/time_daemon
+vendor/bin/tlpd
+vendor/bin/vendor.qti.qspmhal-service
+vendor/bin/vendor.qti.syshealthmon-service
+vendor/bin/vendor_cmd_tool
+vendor/bin/vendor_modprobe.sh
+vendor/bin/vppservice
+vendor/bin/wfdhdcphalservice;DISABLE_DEPS
+vendor/bin/wfdvndservice
+vendor/etc/cablconfig.xml
+vendor/etc/card-defs.xml
+# ★ The two Haptics files, on a tablet with no vibrator motor — added session 25 as
+# insurance, not as a feature.
+#
+# libar-pal.so names exactly four absolute XML paths, and three of them ship:
+#   /vendor/etc/card-defs.xml  /vendor/etc/mem_logger_config.xml
+#   /vendor/etc/usecaseKvManager.xml  /vendor/etc/Hapticsconfig.xml   <- was missing
+#
+# It is inert TODAY for a better reason than "there is no motor" (#6's argument,
+# which depends on a hardware claim): resourcemanager_tuna_qrd.xml:54 says
+# `<param key="haptics_through_wsa" value="false"/>`, ResourceManager.cpp:579
+# initialises the flag false and only :9396 sets it from that key, and the call at
+# :1063-1070 is inside `if (isHapticsthroughWSA)`. So the file is never opened.
+#
+# ⚠️ Why it ships anyway. AudioHapticsInterface.cpp:65-73 does not degrade on a
+# parse failure — it `throw std::runtime_error("error in haptics xml parsing")`,
+# and ResourceManager's constructor throws again on a non-zero return. That is an
+# exception out of the constructor of the object audiohalservice.qti is built
+# around: **no audio at all, plus a respawn loop**, with a log line pointing at
+# haptics on a device with no vibrator. The whole distance between inert and that
+# is one attribute in a 94 KB vendor file nobody diffs. 25.8 KB against an
+# audio-dead boot is the media_tuna_v1 trade (HANDOFF lesson 8), not the bm5a* one.
+vendor/etc/Hapticsconfig.xml
+vendor/etc/HapticsPolicy.xml
+vendor/etc/clstc_config_library.xml
+vendor/etc/country_code_list.xml
+vendor/etc/data/dsi_config.xml
+vendor/etc/data/tlpd_oem_config.xml
+vendor/etc/default_volume_tables.xml
+vendor/etc/dolby_vision.cfg
+vendor/etc/excluded-input-devices.xml
+vendor/etc/fstab.zram_wb
+vendor/etc/gpfspath_oem_config.xml
+vendor/etc/lm/AppClassifierFeature.xml
+vendor/etc/lm/LightningLaunchesFeature.xml
+vendor/etc/lm/PreKillFeature.xml
+vendor/etc/lm/PrefAppsFeature.xml
+vendor/etc/lm/ProCompFeature.xml
+vendor/etc/lm/QAPE.xml
+vendor/etc/lm/QGPE.xml
+vendor/etc/lm/QGPEActionMap.xml
+vendor/etc/lm/SilkyScrollsFeature.xml
+vendor/etc/lm/prekill/prekill_2GB.data
+vendor/etc/lm/prekill/prekill_4GB.data
+vendor/etc/lm/prekill/prekill_6GB.data
+vendor/etc/media_codecs.xml
+vendor/etc/media_codecs_google_c2_video.xml
+vendor/etc/media_codecs_google_video.xml
+vendor/etc/media_codecs_google_video_le.xml
+vendor/etc/media_codecs_tuna_v0.xml
+vendor/etc/media_codecs_tuna_v1.xml
+vendor/etc/media_profiles.xml
+vendor/etc/media_profiles_V1_0.xml
+vendor/etc/media_profiles_tuna_v0.xml|24ed6c193fde931ec01cd1834eb421a096d35449|58c915e0f8c75028943f81a8df5d600d3d0f3309
+vendor/etc/media_profiles_tuna_v1.xml
+vendor/etc/media_tuna_v0/video_system_specs.json
+vendor/etc/media_tuna_v1/video_system_specs.json
+vendor/etc/mem_logger_config.xml
+vendor/etc/microphone_characteristics.xml
+vendor/etc/models/acd/environment.eai
+vendor/etc/models/acd/event.eai
+vendor/etc/models/acd/music.eai
+vendor/etc/models/acd/speech.eai
+vendor/etc/public.libraries.txt
+vendor/etc/qspa/nav_disabled.rc
+vendor/etc/sec_config
+vendor/etc/smomo_setting.xml
+vendor/etc/ssg/ta_config.json
+vendor/etc/ssg/tz_whitelist.json
+vendor/etc/sysconfig/cacert-oem-defined-uids.xml
+vendor/etc/ueventd.rc
+vendor/etc/usecaseKvManager.xml
+vendor/etc/wfdconfig.xml
+vendor/lib64/android.hardware.common-V2-ndk_platform.so
+vendor/lib64/com.qti.chifeaturecompatibility.so
+vendor/lib64/com.qti.chiusecaseselector.so
+vendor/lib64/com.qti.feature2.afbrckt.so
+vendor/lib64/com.qti.feature2.anchorsync.so
+vendor/lib64/com.qti.feature2.demux.so
+vendor/lib64/com.qti.feature2.derivedoffline.so
+vendor/lib64/com.qti.feature2.frc.so
+vendor/lib64/com.qti.feature2.fusion.so
+vendor/lib64/com.qti.feature2.generic.sm8750.so
+vendor/lib64/com.qti.feature2.generic.so
+vendor/lib64/com.qti.feature2.gs.sm8750.so
+vendor/lib64/com.qti.feature2.hdr.so
+vendor/lib64/com.qti.feature2.mcreprocrt.sm8750.so
+vendor/lib64/com.qti.feature2.mcreprocrt.so
+vendor/lib64/com.qti.feature2.memcpy.so
+vendor/lib64/com.qti.feature2.metadataserializer.so
+vendor/lib64/com.qti.feature2.mfsr.sm8750.so
+vendor/lib64/com.qti.feature2.mfsr.so
+vendor/lib64/com.qti.feature2.ml.so
+vendor/lib64/com.qti.feature2.mux.so
+vendor/lib64/com.qti.feature2.qcfa.so
+vendor/lib64/com.qti.feature2.raw2yuvhdr.so
+vendor/lib64/com.qti.feature2.rawhdr.so
+vendor/lib64/com.qti.feature2.realtimeserializer.so
+vendor/lib64/com.qti.feature2.rt.so
+vendor/lib64/com.qti.feature2.rtmcx.sm8750.so
+vendor/lib64/com.qti.feature2.rtmcx.so
+vendor/lib64/com.qti.feature2.rtpostproc.sm8750.so
+vendor/lib64/com.qti.feature2.rtpostproc.so
+vendor/lib64/com.qti.feature2.serializer.so
+vendor/lib64/com.qti.feature2.statsregeneration.so
+vendor/lib64/com.qti.feature2.stub.so
+vendor/lib64/com.qti.feature2.swmf.so
+vendor/lib64/com.qti.qseeaon.so
+vendor/lib64/com.qti.qseeutils.so
+vendor/lib64/com.qti.settings.sm8750.so
+vendor/lib64/com.qti.stats.common.so
+vendor/lib64/com.qualcomm.mcx.distortionmapper.so
+vendor/lib64/com.qualcomm.mcx.linearmapper.so
+vendor/lib64/com.qualcomm.mcx.nonlinearmapper.so
+vendor/lib64/com.qualcomm.mcx.policy.mfl.so
+vendor/lib64/com.qualcomm.mcx.policy.sfl.so
+vendor/lib64/com.qualcomm.qti.mcx.usecase.extension.so
+vendor/lib64/hw/libsoundtriggerhal.qti.so;DISABLE_DEPS
+vendor/lib64/hw/mbedtls_qti.so
+vendor/lib64/hw/qc_bcs_lib.so
+vendor/lib64/hw/vendor.qti.hardware.alarm-impl.so
+vendor/lib64/hw/vendor.qti.hardware.bttpi-impl.so
+vendor/lib64/hw/vendor.qti.hardware.capabilityconfigstore-impl.so
+vendor/lib64/hw/vendor.qti.hardware.fm-impl.so
+vendor/lib64/hw/vendor.qti.hardware.servicetrackeraidl-impl.so
+vendor/lib64/hw/vendor.qti.memory.pasrmanager-impl.so
+vendor/lib64/libAlacSwDec.so
+vendor/lib64/libApeSwDec.so
+vendor/lib64/libCB.so
+vendor/lib64/libDcfHalFramework.so
+vendor/lib64/libDcfHalLogger.so
+vendor/lib64/libEvrcSwCodec.so
+vendor/lib64/libFileMux_proprietary.so
+vendor/lib64/libFlacSwDec.so
+vendor/lib64/libGPMTEEC_vendor.so
+vendor/lib64/libGPTEE_vendor.so
+vendor/lib64/libGPreqcancel.so
+vendor/lib64/libGPreqcancel_svc.so
+vendor/lib64/libLenovoNvram.so
+vendor/lib64/libPeripheralStateUtils.so
+vendor/lib64/libQcelp13SwCodec.so
+vendor/lib64/libQnnHtp.so
+vendor/lib64/libQnnHtpNetRunExtensions.so
+vendor/lib64/libQnnHtpPrepare.so
+vendor/lib64/libQnnHtpProfilingReader.so
+vendor/lib64/libQnnHtpV73Stub.so
+vendor/lib64/libVoiceSdk.so|b7e99e3595a50991f466367d09420f5b106f462d|2acdd2f1579d9828d6fbdb98b2255ac144b10771
+vendor/lib64/libadm.so
+vendor/lib64/libapengine.so|0702cb01c0f523796bbd1d0f243a22e3a0df7918|68acf3659ce7622e2b437328bfc573cbcad52bcc
+vendor/lib64/libappclassifier.so
+vendor/lib64/libarmemlog.so;DISABLE_DEPS
+vendor/lib64/libats.so
+vendor/lib64/libbacklight-calib.so
+vendor/lib64/libbase64.so
+vendor/lib64/libbitmlengine.so
+vendor/lib64/libbitmlenginev2.so
+# ⚠️ Keep. The session-15 blob audit proposed dropping this as a dead chain
+# ("only consumer is libboot_control_qti.so, which itself has 0 consumers").
+# The second half is false and the build said so immediately:
+#   readelf -d vendor/bin/hw/android.hardware.boot-service.qti
+#     -> NEEDED libboot_control_qti.so
+#   readelf -d vendor/lib64/libboot_control_qti.so
+#     -> NEEDED librecovery_updater.so
+# Dropping it takes out A/B slot selection and therefore OTA. Its sibling
+# librecovery_updater_msm.so really does have zero referrers image-wide and is
+# gone; the two names look alike and are not the same thing.
+vendor/lib64/libbtnv.so
+vendor/lib64/libcacertclient.so
+vendor/lib64/libcapiv2svacnnvendor.so
+vendor/lib64/libcapiv2svarnnvendor.so
+vendor/lib64/libcapiv2udk7vendor.so
+vendor/lib64/libcapiv2uvvendor.so|69a01e611956e28d0ce7cc6b53f88fc9370623d8|8f5775f333da8563978475ac067f716bedda2273
+vendor/lib64/libcdsprpc.so
+vendor/lib64/libchifeature2.so|54b14bf960d10b95e27e9a9f5001d5d8b06556a1|9cd5784f94c641e47635b3e1f6fec54b1f54ccd3
+vendor/lib64/libchilog.so
+vendor/lib64/libchinodehmeutils.so
+vendor/lib64/libclstc_algorithm_adapter.so
+vendor/lib64/libclstc_gcp_adapter.so
+vendor/lib64/libclstc_tm.so
+vendor/lib64/libcom.qti.chinodeutils.so
+vendor/lib64/libcommonchiutils.so
+vendor/lib64/libconfigdb.so
+vendor/lib64/libcpion.so
+vendor/lib64/libcrypto_data.so
+vendor/lib64/libcustomva_intf.so
+vendor/lib64/libcv_common.so
+vendor/lib64/libdapparamstorage.so
+vendor/lib64/libdeccfg.so
+vendor/lib64/libdepthcomputation.so
+vendor/lib64/libdiag.so
+vendor/lib64/libdigital-dimming.so
+vendor/lib64/libdisp-aba.so
+vendor/lib64/libdlbdsservice.so
+vendor/lib64/libdlbpreg.so
+vendor/lib64/libdmshal.so
+vendor/lib64/libdolbyclstc.so
+vendor/lib64/libdolbydecoderprocessor.so
+vendor/lib64/libdpp_manager.so
+vendor/lib64/libdpps.so
+vendor/lib64/libdsd2pcm.so
+vendor/lib64/libdsi_netctrl.so
+vendor/lib64/libdsutils.so
+vendor/lib64/libeai_fixed.so
+vendor/lib64/libeai_float.so
+vendor/lib64/libeepromcutter.so
+vendor/lib64/libfastcrc.so
+vendor/lib64/libfastcvdsp_stub.so
+vendor/lib64/libfastcvopt.so
+vendor/lib64/libfeutils.so
+vendor/lib64/libgame_enhance.so
+vendor/lib64/libgpt.so
+vendor/lib64/libgsl.so
+vendor/lib64/libhdcp1prov.so
+vendor/lib64/libhdcp2p2prov.so
+vendor/lib64/libhdcpsrm.so
+vendor/lib64/libhdr10plus.so
+vendor/lib64/libhdr_backlight_adapter.so
+vendor/lib64/libhdr_stub.so
+vendor/lib64/libhdr_tm.so
+vendor/lib64/libhme.so
+vendor/lib64/libhotword_intf.so
+vendor/lib64/libhwfenceclient.so
+vendor/lib64/libhwliqinterface2.so
+vendor/lib64/libhwlispcffdump.so
+vendor/lib64/libiccprofile.so
+vendor/lib64/libidl.so
+vendor/lib64/libintervmipc.so
+vendor/lib64/libipebpsstriping.so
+vendor/lib64/libipebpsstriping170.so
+vendor/lib64/libipebpsstriping480.so
+vendor/lib64/libisphwsetting.so
+vendor/lib64/libjnihelper.so
+vendor/lib64/libjpege.so
+vendor/lib64/libkcl.so
+vendor/lib64/libkernelmanager.so
+vendor/lib64/liblearningmodule.so|9c393788a591143f5256d52129122d85ed3f85ea|8aced06f7b471acea5400bb2f1c526632212d465
+vendor/lib64/liblenovo_keyboard.so
+vendor/lib64/liblightninglaunches.so
+vendor/lib64/libllvm-glnext.so
+vendor/lib64/libllvm-qcom.so
+vendor/lib64/libllvm-qgl.so
+vendor/lib64/liblmutils-ns.so
+vendor/lib64/liblqe.so
+vendor/lib64/liblx-osal.so
+vendor/lib64/libmctfengine_stub.so
+vendor/lib64/libmdmdetect.so
+vendor/lib64/libmdsprpc.so
+vendor/lib64/libmemutils.so
+vendor/lib64/libmeters-ns.so
+vendor/lib64/libmeters.so
+vendor/lib64/libmfGhostDetection.so
+vendor/lib64/libmfec.so
+vendor/lib64/libminkdescriptor.so
+vendor/lib64/libminkipcbinder_vendor.so
+vendor/lib64/libminksocket_vendor.so
+vendor/lib64/libmlremosaicengine.so
+vendor/lib64/libmm-hdcpmgr.so
+vendor/lib64/libmmfp.so
+vendor/lib64/libmmosal_vendor.so
+vendor/lib64/libmmrtpdecoder_vendor.so
+vendor/lib64/libmmrtpencoder_vendor.so
+vendor/lib64/libnative-api.so
+vendor/lib64/libnicm.so
+vendor/lib64/libnicm_dsi.so
+vendor/lib64/libnicm_utils.so
+vendor/lib64/libnspdependencyservice.so
+vendor/lib64/libnspdescriptorhandlerservice.so
+vendor/lib64/libnspdiagservice.so
+vendor/lib64/libnspextensionloaderservice.so
+vendor/lib64/libnspextensionsuperresolutionservice.so
+vendor/lib64/libnspframework.so
+vendor/lib64/libnspframeworkcoreservice.so
+vendor/lib64/libnspframeworkcoreutilityservice.so
+vendor/lib64/libnspgraphingservice.so
+vendor/lib64/libnspipcservice.so
+vendor/lib64/libnsposalservice.so
+vendor/lib64/libnspresourceservice.so
+vendor/lib64/libnspsessionservice.so
+vendor/lib64/libnsptransactionservice.so
+vendor/lib64/liboem_specific.so
+vendor/lib64/liboemaids_vendor.so
+vendor/lib64/libofestriping.so
+vendor/lib64/libopencv.so
+vendor/lib64/libopencv3a.so
+vendor/lib64/libopencv_core.so
+vendor/lib64/libopencv_imgproc.so
+vendor/lib64/libopestriping.so
+vendor/lib64/libops.so|0ccf127d6797034e7ee98e7e82718d2ee4cda28c|5c1b2c4f4b2df888c0b10f06878433536803d441
+vendor/lib64/libos.so
+vendor/lib64/libpasrutils.so
+vendor/lib64/libpdmapper.so
+vendor/lib64/libpdnotifier.so
+vendor/lib64/libperipheral_client.so
+vendor/lib64/libplatformconfig.so
+vendor/lib64/libprefapps.so
+vendor/lib64/libprekill.so
+vendor/lib64/libprocomp.so
+vendor/lib64/libproj_qmot_tracker.so
+vendor/lib64/libproj_sot.so
+vendor/lib64/libqape_oem_ext.so
+vendor/lib64/libqapesdk.so
+vendor/lib64/libqasr.so;DISABLE_DEPS
+vendor/lib64/libqcbor.so
+vendor/lib64/libqconfigclient.so
+vendor/lib64/libqdi.so
+vendor/lib64/libqesdk2_0.so
+vendor/lib64/libqesdk_manager.so
+vendor/lib64/libqesdoem_query_sys.so
+vendor/lib64/libqfdadapter.so
+vendor/lib64/libqfdservice.so
+vendor/lib64/libqisl.so
+vendor/lib64/libqll.so
+vendor/lib64/libqllengine.so
+vendor/lib64/libqmi.so
+vendor/lib64/libqmi_cci.so
+vendor/lib64/libqmi_client_helper.so
+vendor/lib64/libqmi_client_qmux.so
+vendor/lib64/libqmi_common_so.so
+vendor/lib64/libqmi_csi.so
+vendor/lib64/libqmi_encdec.so
+vendor/lib64/libqmi_legacy.so
+vendor/lib64/libqmiservices.so
+vendor/lib64/libqrtr.so
+vendor/lib64/libqrtrclient.so
+vendor/lib64/libqseed3.so
+vendor/lib64/libqsegnet.so
+vendor/lib64/libqsh.so
+vendor/lib64/libqsh_ble_pb.so
+vendor/lib64/libqsocket.so
+vendor/lib64/libqspm-mem-utils-vendor.so
+vendor/lib64/libqtbase.so
+vendor/lib64/libqti-MemHal-client.so
+vendor/lib64/libqti-appclassifier.so
+vendor/lib64/libqti-jankrescue.so
+vendor/lib64/libqti-lllite.so
+vendor/lib64/libqti-qesdk-secure.so
+vendor/lib64/libqti-s3tf.so
+vendor/lib64/libqti-scenariod.so
+vendor/lib64/libqti-sslite.so
+vendor/lib64/libqti-util.so
+vendor/lib64/libqtigefar.so;DISABLE_DEPS
+vendor/lib64/libqtiidentitycredential.so
+vendor/lib64/libqwes.so
+vendor/lib64/librcmask.so
+vendor/lib64/libreffeature.so
+vendor/lib64/librpmb.so
+vendor/lib64/libsbprovision.so
+vendor/lib64/libscveCommon.so
+vendor/lib64/libscveCommon_stub.so
+vendor/lib64/libscveObjectSegmentation.so
+vendor/lib64/libscveObjectTracker.so
+vendor/lib64/libscveObjectTracker_stub.so
+vendor/lib64/libsdsprpc.so
+vendor/lib64/libseclog.so
+vendor/lib64/libshsc.so
+vendor/lib64/libsilkyscrolls.so
+vendor/lib64/libsiminputgenutil.so
+vendor/lib64/libskewknob.so
+vendor/lib64/libsmemlog.so
+vendor/lib64/libsnapdragoncolor-manager.so
+vendor/lib64/libsndcardparser.so
+vendor/lib64/libsns_device_mode_stub.so
+vendor/lib64/libsns_direct_channel_stub.so
+vendor/lib64/libsns_dynamic_loader_stub.so
+vendor/lib64/libsns_registry_skel.so
+vendor/lib64/libsns_remote_proc_state_stub.so
+vendor/lib64/libsnsapi-full.so
+vendor/lib64/libsnsapi.so
+vendor/lib64/libsnsdiaglog.so
+vendor/lib64/libsnsutils.so
+vendor/lib64/libsoc_helper.so
+vendor/lib64/libspcom.so
+vendor/lib64/libspectre.so
+vendor/lib64/libspl.so
+vendor/lib64/libsrc_jni_getPasrService.so
+vendor/lib64/libssd.so
+vendor/lib64/libstagefrighthw.so
+vendor/lib64/libstcMotoColor.so
+vendor/lib64/libstreamparser.so
+vendor/lib64/libstreamprocessor.so
+vendor/lib64/libsubsystem_control.so
+vendor/lib64/libswregistrationalgo.so
+vendor/lib64/libsysmon_cdsp_skel.so
+vendor/lib64/libtaautoload.so
+vendor/lib64/libtensorflowlite_c.so:vendor/lib64/libtensorflowlite_c_vendor.so;FIX_SONAME
+vendor/lib64/libtestutils.so
+vendor/lib64/libtfestriping.so
+vendor/lib64/libthreadutils.so
+vendor/lib64/libtime_genoff.so
+vendor/lib64/libtinyxml2_1.so
+vendor/lib64/libtlpd.so
+vendor/lib64/libtlpd_configmgr.so
+vendor/lib64/libtlpd_crypto.so
+vendor/lib64/libtlpd_internal.so
+vendor/lib64/libtlpd_logger.so
+vendor/lib64/libubifocus.so
+vendor/lib64/libubwcp.so
+vendor/lib64/libvideoml.so
+vendor/lib64/libvideotxr.so
+vendor/lib64/libvideoutils.so
+vendor/lib64/libvmfilexfer.so
+vendor/lib64/libvppclient.so
+vendor/lib64/libvppcommon.so
+vendor/lib64/libvpphcp.so
+vendor/lib64/libvpphvx.so
+vendor/lib64/libvppimmotion.so
+vendor/lib64/libvpplibrary.so
+vendor/lib64/libvui_dmgr.so
+vendor/lib64/libvui_dmgr_client.so
+vendor/lib64/libvui_intf.so
+vendor/lib64/libwfdcodecv4l2_proprietary.so
+vendor/lib64/libwfdcommonutils_proprietary.so
+vendor/lib64/libwfdconfigutils_proprietary.so
+vendor/lib64/libwfdhdcpcp.so
+vendor/lib64/libwfdhdcpservice_proprietary.so
+vendor/lib64/libwfdmminterface_proprietary.so
+vendor/lib64/libwfdmmservice_proprietary.so
+vendor/lib64/libwfdmmsrc_proprietary.so;DISABLE_DEPS
+vendor/lib64/libwfdmodulehdcpsession.so
+vendor/lib64/libwfdrtsp_vendor.so
+vendor/lib64/libwfdsessionmodule.so
+vendor/lib64/libwfdsourcesession_proprietary.so
+vendor/lib64/libwfdsourcesm_proprietary.so
+vendor/lib64/libwfduibcinterface_vendor.so
+vendor/lib64/libwfduibcsink_vendor.so
+vendor/lib64/libwfduibcsinkinterface_vendor.so
+vendor/lib64/libwfduibcsrc_vendor.so
+vendor/lib64/libwfduibcsrcinterface_vendor.so
+vendor/lib64/libwfdutils_proprietary.so
+vendor/lib64/libxml.so
+vendor/lib64/qsn1nrt430.bin
+vendor/lib64/qsn1nrt43180.bin
+vendor/lib64/qsn1nrt43270.bin
+vendor/lib64/qsn1nrt4390.bin
+vendor/lib64/qsn1rt1690.bin
+vendor/lib64/qsn1rt169180.bin
+vendor/lib64/qsn1rt169270.bin
+vendor/lib64/qsn1rt16990.bin
+vendor/lib64/qsn1rt430.bin
+vendor/lib64/qsn1rt43180.bin
+vendor/lib64/qsn1rt43270.bin
+vendor/lib64/qsn1rt4390.bin
+vendor/lib64/qsn1rtlp1690.bin
+vendor/lib64/qsn1rtlp169270.bin
+vendor/lib64/qsn1rtlp430.bin
+vendor/lib64/qsn1rtlp43270.bin
+vendor/lib64/qsn2all.bin
+vendor/lib64/qsn3all.bin
+vendor/lib64/qti.video.utils.videobufferlayout.so
+vendor/lib64/rfs/dsp/libVppAisQnnHtp.so
+vendor/lib64/rfs/dsp/libVppFrcQnnHtp.so
+vendor/lib64/rfs/dsp/libapn_dsp_skel.so
+vendor/lib64/rfs/dsp/libbitml_nsp_73na_skel.so
+vendor/lib64/rfs/dsp/libbitml_nsp_skel.so
+vendor/lib64/rfs/dsp/libdpp_engine_skel.so
+vendor/lib64/rfs/dsp/libdspCV_skel.so
+vendor/lib64/rfs/dsp/libfastcvdsp_skel.so
+vendor/lib64/rfs/dsp/libhdr_skel.so
+vendor/lib64/rfs/dsp/libmobilenet_dsp_frc.so
+vendor/lib64/rfs/dsp/libmobilenet_dsp_frc_networks.so
+vendor/lib64/rfs/dsp/libnsp_ipc_cdsp_skel.so
+vendor/lib64/rfs/dsp/libnspextensionsuperresolutionprovider.so
+vendor/lib64/rfs/dsp/libqsegnetengine_dsp_skel.so
+vendor/lib64/rfs/dsp/libscveT2T_skel.so
+vendor/lib64/rfs/dsp/libvpp_ais.so
+vendor/lib64/rfs/dsp/libvpp_ais_networks.so
+vendor/lib64/rfs/dsp/libvpp_frc.so
+vendor/lib64/rfs/dsp/libvpp_gfrc_networks.so
+vendor/lib64/rfs/dsp/libvpp_svc_skel.so
+vendor/lib64/rfs/dsp/libvpp_vqa_networks.so
+vendor/lib64/rfs/dsp/libworker_pool.so
+vendor/lib64/vendor.dolby.dms-V1-ndk.so
+vendor/lib64/vendor.dolby.hardware.dms@2.0.so
+vendor/lib64/vendor.lenovo.hardware.keyboard-V3-ndk_platform.so
+vendor/lib64/vendor.lenovo.hardware.misc-V1-ndk.so
+vendor/lib64/vendor.lenovo.hardware.touchscreen-V5-ndk.so
+vendor/lib64/vendor.qti.MemHal-V1-ndk.so
+vendor/lib64/vendor.qti.hardware.alarm-V1-ndk.so
+vendor/lib64/vendor.qti.hardware.bttpi-V3-ndk.so
+vendor/lib64/vendor.qti.hardware.cacertaidlservice-V1-ndk.so
+vendor/lib64/vendor.qti.hardware.capabilityconfigstore-V1-ndk.so
+vendor/lib64/vendor.qti.hardware.dsp-V1-ndk.so
+vendor/lib64/vendor.qti.hardware.fm-V1-ndk.so
+vendor/lib64/vendor.qti.hardware.fm@1.0.so
+vendor/lib64/vendor.qti.hardware.hexlp-V1-ndk.so
+vendor/lib64/vendor.qti.hardware.minkipcbinder-V1-ndk.so
+vendor/lib64/vendor.qti.hardware.qasr-V2-ndk.so
+vendor/lib64/vendor.qti.hardware.qconfig-V1-ndk.so
+vendor/lib64/vendor.qti.hardware.secureprocessor.common-V1-ndk.so
+vendor/lib64/vendor.qti.hardware.secureprocessor.common-helper.so
+vendor/lib64/vendor.qti.hardware.secureprocessor.config-V1-ndk.so
+vendor/lib64/vendor.qti.hardware.secureprocessor.device-V1-ndk.so
+vendor/lib64/vendor.qti.hardware.vpp-V1-ndk.so
+vendor/lib64/vendor.qti.hardware.vpp@1.1.so
+vendor/lib64/vendor.qti.hardware.vpp@1.2.so
+vendor/lib64/vendor.qti.hardware.vpp@1.3.so
+vendor/lib64/vendor.qti.memory.pasrmanager-V1-ndk.so
+vendor/lib64/vendor.qti.memory.pasrmanager@1.0.so
+vendor/lib64/vendor.qti.memory.pasrmanager@1.1.so
+vendor/lib64/vendor.qti.qesdhal-impl.so
+vendor/lib64/vendor.qti.qesdhal@1.0.so
+vendor/lib64/vendor.qti.qesdhal@1.1.so
+vendor/lib64/vendor.qti.qesdhal@1.2.so
+vendor/lib64/vendor.qti.qesdhal@1.3.so
+vendor/lib64/vendor.qti.qesdhalaidl-V2-ndk.so
+vendor/lib64/vendor.qti.qesdsys-V3-ndk.so
+vendor/lib64/vendor.qti.qesdsys-V4-ndk.so
+vendor/lib64/vendor.qti.qspmhal-V1-ndk.so
+vendor/lib64/vendor.qti.qspmhal-impl.so
+vendor/lib64/vendor.qti.snapdragonServices-V1-ndk.so
+vendor/lib64/vendor.qti.snapdragonServices.qape-V1-ndk.so
+vendor/lib64/vendor.qti.syshealthmon-V1-ndk.so
+vendor/lib64/soundfx/libquasar.so;DISABLE_DEPS
+vendor/lib64/soundfx/libdlbvolaidl.so;DISABLE_DEPS
+vendor/lib64/soundfx/libswgamedapaidl.so;DISABLE_DEPS

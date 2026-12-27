@@ -1,0 +1,62 @@
+{
+  "branch": "17.0",
+  "clone_url": "https://github.com/crdroidandroid/android_device_motorola_payton.git",
+  "codename": "payton",
+  "commit": "0f2ff3634c034a9e4e97753f2a40fa2d89e680dd",
+  "file_count": 9,
+  "files": [
+    {
+      "path": "Android.bp",
+      "sha256": "fe860ab25cba1683ff9fa1bebbfb1851e89dc948df0fe2dce6281a9cb1cad1db",
+      "size": 76
+    },
+    {
+      "path": "AndroidProducts.mk",
+      "sha256": "77606ea1db09fb5a091e86ebf491784ee242c81f6257bbc3f47e4f1037b5050c",
+      "size": 658
+    },
+    {
+      "path": "BoardConfig.mk",
+      "sha256": "eee73edd7772d6be4b7ab4938170ea5c361d87ade0fd4d794e83a1ff87ba0ae7",
+      "size": 2590
+    },
+    {
+      "path": "configs/thermal-engine.conf",
+      "sha256": "17d29adad4faa96bc0b8cdcefb83911a9163bc1f4bfdbab4aaa747c3a186f949",
+      "size": 3956
+    },
+    {
+      "path": "device.mk",
+      "sha256": "21a35b34a9f410c314910eeb5b18afc63d75c57ad34d85b8e8e6b73ae814e6dc",
+      "size": 3821
+    },
+    {
+      "path": "extract-files.py",
+      "sha256": "179fef62c4624f40b32b14405f7a3daf21cd9c2118ece7223b9534385c240956",
+      "size": 4962
+    },
+    {
+      "path": "lineage.dependencies",
+      "sha256": "775eeb04b4671067e1488d0483844e334a1f92af27be3b7bf6ea584b099f137f",
+      "size": 122
+    },
+    {
+      "path": "proprietary-files.txt",
+      "sha256": "a2d867c0fb7737a195187a2324bac485c0c5fdc0d68301dcc81c573c5cacf5da",
+      "size": 21006
+    },
+    {
+      "path": "vendor.prop",
+      "sha256": "7000300421163c72b24387fe2744aa69685e78266d990aa06f79df69c62a8940",
+      "size": 1565
+    }
+  ],
+  "kind": "device",
+  "repo": "android_device_motorola_payton",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [],
+  "skipped_large": [],
+  "source_id": "crdroid",
+  "upstream_pushed_at": "2026-12-27T05:04:34Z",
+  "vendor": "motorola"
+}

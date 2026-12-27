@@ -1,0 +1,67 @@
+{
+  "branch": "lineage-22.2",
+  "clone_url": "https://github.com/LineageOS/android_device_oppo_findx.git",
+  "codename": "findx",
+  "commit": "d22011ced7328ff5ad930204edea409a194efa02",
+  "file_count": 10,
+  "files": [
+    {
+      "path": "Android.bp",
+      "sha256": "5c8b3819fe986d60186923e5cc22e8ae2662cc8034805dedd0ffe70ca38b0700",
+      "size": 618
+    },
+    {
+      "path": "AndroidProducts.mk",
+      "sha256": "0f532a8655983ae7693e9e0b50098cea69e6e5f02055c291ef17637cde66f3b5",
+      "size": 150
+    },
+    {
+      "path": "BoardConfig.mk",
+      "sha256": "b65addee25433a2162afba40fa673100f5bef9254d4b186a385ed2173052d3ce",
+      "size": 5482
+    },
+    {
+      "path": "device.mk",
+      "sha256": "340ba6cf52343c6026f29db3890d60eea2dc6699b526417f20ba3a5b3cb28520",
+      "size": 16353
+    },
+    {
+      "path": "extract-files.py",
+      "sha256": "0f068338a2f5a19ce0b0be2627415e44acb5c9ee45dcd02b7579ecd61a2d98c1",
+      "size": 15015
+    },
+    {
+      "path": "lineage.dependencies",
+      "sha256": "0ad64adfe640c58f424c4bcdf7ea7b2a50cb94f99b2046ef111f2daa5ee88730",
+      "size": 189
+    },
+    {
+      "path": "proprietary-files.txt",
+      "sha256": "df78efa4e038ae93cc3c01274d22cdd81f7575f75ba4ac60f37827d1edb7c781",
+      "size": 59317
+    },
+    {
+      "path": "sepolicy/vendor/thermal-engine.te",
+      "sha256": "676ecafbaa47ebe586ecb9a67e7b87ec1ddf7d3c1724399f8728287dd9f4c71e",
+      "size": 372
+    },
+    {
+      "path": "system.prop",
+      "sha256": "2716b0ea1fb7db105a10ea732f669629ee5c74d277525806b1f70f95ade63a8a",
+      "size": 2478
+    },
+    {
+      "path": "vendor.prop",
+      "sha256": "7c416008f5d45d30cb2573a690fd7b773e9bd1bc5232f2466828f5f41c2e46e0",
+      "size": 6797
+    }
+  ],
+  "kind": "device",
+  "repo": "android_device_oppo_findx",
+  "schema": "hico.stock-device-source.v2",
+  "serves": [],
+  "skipped_large": [],
+  "source_id": "lineageos",
+  "upstream_pushed_at": "2026-12-18T17:03:24Z",
+  "vendor": "oppo"
+}
